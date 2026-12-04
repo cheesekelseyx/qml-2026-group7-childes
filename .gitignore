@@ -1,0 +1,11 @@
+.Rproj.user/
+.Rhistory
+.RData
+.quarto/
+*_files/
+submission.typ
+CHILDES_submission.typ
+*.log
+
+/.quarto/
+**/*.quarto_ipynb
