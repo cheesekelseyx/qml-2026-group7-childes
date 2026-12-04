@@ -1,0 +1,624 @@
+---
+title: "QML 2026 Data analysis report"
+author: "Group 7"
+date: "2026-12-04"
+date-format: "D MMMM YYYY"
+lang: en-GB
+bibliography: references.bib
+csl: apa.csl
+params:
+  corpus_dir: "Fletcher"
+format:
+  html:
+    output-file: submission.html
+    theme: cosmo
+    toc: true
+    toc-depth: 2
+    number-sections: true
+    embed-resources: true
+    code-fold: true
+    code-summary: "Show R code"
+    code-tools: true
+    code-overflow: wrap
+    css: report.css
+    html-math-method: mathml
+  typst:
+    output-file: submission.pdf
+    citeproc: true
+    toc: false
+    number-sections: true
+    section-numbering: "1.1.1"
+    papersize: a4
+    fontsize: 10.5pt
+    mainfont: "Times New Roman"
+    codefont: "Consolas"
+    margin:
+      x: 24mm
+      y: 22mm
+    include-in-header: print.typ
+    keep-typ: false
+
+execute:
+  echo: true
+  output: true
+  warning: false
+  message: false
+  error: false
+  freeze: false
+
+fig-format: png
+fig-dpi: 180
+---
+
+::: {.project-info}
+
+| | |
+|:----------------------|:--------------------------------------------------------------------------|
+| Group Project title | Age-group differences in children's mean length of utterance: A Bayesian analysis of the Fletcher Corpus |
+| Group members | B321519, B316104, B307940 |
+
+:::
+
+# Background
+
+Mean length of utterance (MLU) is commonly used to describe children's language production. It reflects the tendency for utterances to contain more linguistic elements as early grammar develops [@brown1973]. MLU can be measured in words (MLUw) or morphemes (MLUm). MLUw requires less morphological coding, and studies of English-speaking children have found that it is closely related to MLUm and generally increases with age [@parker2005; @rice2010]. We use MLUw to compare two age groups in the Fletcher Corpus.
+
+We use data from the Fletcher Corpus [@fletcher1988] in the Child Language Data Exchange System [CHILDES\; @macwhinney2000], which contains language samples from British English-speaking children aged three, five and seven. The scope of our analysis is restricted to a comparison of the three- and five-year-old age groups, comprising 48 children. Previous language sample research has considered sex as a potential source of individual variation [@zhang2024]. We therefore include sex as a covariate to account for potential variation in MLUw associated with sex when estimating age-group differences.
+
+## Research Question
+
+How does mean length of utterance in words (MLUw) differ between three- and five-year-old children in the Fletcher Corpus, after accounting for sex?
+
+# Methods
+
+We analyse one transcript per child from the Fletcher Corpus. The selected sample has 48 children: 24 in the three-year-old group and 24 in the five-year-old group, with 11 girls and 13 boys in each group. The seven-year-old group is excluded to focus on the difference between ages three and five. The corpus documentation describes interviews conducted by a female adult in a quiet part of the child's nursery or school, using a sticker game, conversation and a picture-story task [@fletcherCorpus].
+
+We adopt a cross-sectional corpus study design involving two stages: data processing and statistical analysis. First, we use R to extract, clean and filter the original CHAT transcripts, calculate MLUw for each child, and construct a child-level dataset. We then use descriptive statistics and data visualisation to examine the distribution of MLUw, individual variation and differences between groups.
+
+We fit a Bayesian lognormal regression with each child's MLUw as the response, age group as the main predictor, and sex as a covariate. We use a lognormal family because MLUw is strictly positive, and evaluate model fit with posterior predictive checks. Exponentiating the coefficients gives proportional differences on the original scale. We address the research question using:
+
+- **Direction:** The posterior probability that expected MLUw is higher in the five-year-old group than in the three-year-old group, holding sex constant.
+- **Magnitude and uncertainty:** The posterior median and 95% credible interval (CrI) of the ratio of expected MLUw between the five- and three-year-old groups.
+- **Expected values:** The posterior means and 95% CrIs of expected MLUw for each combination of age group and sex, allowing model estimates to be interpreted on the original measurement scale.
+
+## Open Research statement
+
+The source transcripts and corpus documentation are available from the [Fletcher Corpus in CHILDES](https://talkbank.org/childes/access/Eng-UK/Fletcher.html), with the persistent identifier <https://doi.org/10.21415/T51P55>. The materials for this analysis are supplied in `CHILDES_Group7_compendium.zip`. The project repository is [qml-2026-group7-childes](https://github.com/cheesekelseyx/qml-2026-group7-childes).
+
+The compendium contains the report source (`CHILDES_submission.qmd`), bibliography and styles, the 48 transcripts in `Fletcher/3/` and `Fletcher/5/`, and `fletcher_results/`. The results folder holds the child-level dataset, utterance cleaning table, fitted model and R session information. The report is available as `submission.pdf` and a self-contained `submission.html`.
+
+To reproduce the report, extract the archive, open `CHILDES_Group7.Rproj` in RStudio, install the packages listed in `README.md`, and run `quarto render`. Use the corpus material in accordance with TalkBank's terms.
+
+# Data
+
+The unit of analysis is the child. Each child's MLUw is the total number of countable words divided by the number of included utterance units. Each child contributes one observation to the regression.
+
+| Variable | Meaning |
+|:----------------------|:--------------------------------------------------------------------------|
+| `child_id` | Age-folder and transcript filename identifying one child. |
+| `age_group` | Three- or five-year-old group (reference: age three). |
+| `sex` | Sex recorded in the CHAT header (reference: female). |
+| `age_recorded` | Original recorded age, retained for the audit. |
+| `n_source_records` | Number of child speech records before continuation merging. |
+| `n_utterances` | Number of included utterance units after cleaning and merging. |
+| `total_words` | Countable words across the included utterances. |
+| `MLUw` | `total_words / n_utterances`, in words per utterance. |
+
+## Read and process the data
+
+We first load the R packages and identify the bundled transcript folders.
+
+```{r}
+#| label: setup
+
+library(tidyverse)
+library(brms)
+library(posterior)
+library(ggdist)
+library(tidybayes)
+theme_set(theme_light(base_size = 12))
+options(width = 72, tibble.width = 72)
+set.seed(1234)
+corpus_dir <- params$corpus_dir
+output_dir <- "fletcher_results"
+dir.create(output_dir, showWarnings = FALSE)
+fmt <- function(x, digits = 2) formatC(x, format = "f", digits = digits)
+```
+
+### Importing the transcripts
+
+We define `read_tiers()` to read CHAT transcripts in UTF-8 and convert them into a tibble with one row per tier. Lines beginning with special symbols mark the start of new tiers, while wrapped lines belonging to the same tier are combined. The tier number and starting line number are retained to enable traceability to the original transcript. We list the `.cha` files in the three- and five-year-old group folders, combine their paths into a single vector, and verify that each age group contains 24 files.
+
+```{r}
+#| label: read-chat-tiers
+
+read_tiers <- function(path) {
+  lines <- readLines(path, encoding = "UTF-8", warn = FALSE)
+  lines[1] <- str_remove(lines[1], "^\ufeff")
+  tibble(line = lines, source_line = seq_along(lines)) |>
+    mutate(source_tier = cumsum(str_detect(line, "^[@*%]"))) |>
+    group_by(source_tier) |>
+    summarise(source_line = first(source_line),
+              text = str_squish(paste(line, collapse = " ")),
+              .groups = "drop")
+}
+```
+
+```{r}
+#| label: select-transcripts
+
+files_3 <- list.files(file.path(corpus_dir, "3"), "\\.cha$", full.names = TRUE)
+files_5 <- list.files(file.path(corpus_dir, "5"), "\\.cha$", full.names = TRUE)
+paths <- c(files_3, files_5)
+stopifnot(length(files_3) == 24, length(files_5) == 24)
+```
+
+We apply `read_tiers()` to each selected transcript and combine the results into `all_tiers` for metadata and speech extraction.
+
+```{r}
+#| label: import-transcripts
+
+all_tiers <- map(paths, function(path) {
+  read_tiers(path) |>
+    mutate(filename = basename(path), age_group = basename(dirname(path)),
+           child_id = paste(age_group, filename, sep = "/"))
+}) |> list_rbind()
+```
+
+### Extracting child information and speech
+
+For each transcript, we locate the `@ID` entry corresponding to the target child (`CHI`) and extract the recorded age and sex. We then count the children by sex within each age group to summarise the sample composition.
+
+```{r}
+#| label: child-metadata
+
+metadata <- all_tiers |>
+  filter(str_detect(text, "^@ID:\\s*[^|]*\\|[^|]*\\|CHI\\|")) |>
+  mutate(fields = str_split(text, fixed("|")),
+         age_recorded = map_chr(fields, ~ .x[4]),
+         sex = map_chr(fields, ~ .x[5])) |>
+  select(child_id, filename, age_group, age_recorded, sex)
+metadata |>
+  count(age_group, sex) |>
+  mutate(sex = recode(sex, female = "Girls", male = "Boys")) |>
+  knitr::kable(col.names = c("Age (years)", "Sex", "Children"),
+               align = c("l", "l", "r"))
+```
+
+We select utterances labelled `*CHI:`, which identifies speech produced by the target child.
+
+```{r}
+#| label: extract-child-speech
+
+child_utterances_raw <- all_tiers |>
+  filter(str_detect(text, "^\\*CHI:")) |>
+  mutate(utterance_raw = str_remove(text, "^\\*CHI:\\s*")) |>
+  select(child_id, source_line, source_tier, utterance_raw) |>
+  left_join(metadata, by = "child_id")
+```
+
+### Cleaning transcription codes
+
+We use `clean_retracing()` to remove square-bracket annotations and handle repetitions and self-corrections. `clean_words()` removes nonword transcription codes, pauses, selected punctuation and standalone fillers such as *uh* and *um*, while retaining countable words. Parentheses are removed while the letters they enclose are kept, so `(be)cause` becomes `because`. Apostrophes are standardised and retained within words. A short preview of the cleaned corpus records is shown below.
+
+```{r}
+#| label: clean-retracing
+
+clean_retracing <- function(text) {
+  # Keep slash codes until their preceding repeated/retraced material is removed.
+  text <- str_replace_all(text, "\\[(?!\\s*/)[^\\[\\]]*\\]", " ")
+  repeat {
+    previous <- text
+    text <- str_replace_all(text, "<[^<>]*>\\s*\\[\\s*/{1,3}\\s*\\]", " ")
+    text <- str_replace_all(text,
+                           "[^\\s<>\\[\\]]+\\s*\\[\\s*/{1,3}\\s*\\]", " ")
+    if (identical(text, previous)) break
+  }
+  str_squish(text)
+}
+```
+
+```{r}
+#| label: clean-word-codes
+
+clean_words <- function(text) {
+  if (str_detect(text, "^\\s*[O0]\\s*[.!?]?\\s*$")) return("")
+  # Order matters: remove CHAT codes before their enclosing punctuation.
+  text |>
+    str_replace_all("(?<!\\S)\\+\\S*", " ") |>
+    str_remove_all("[<>]") |>
+    str_replace_all("(?<!\\S)[&0]\\S*", " ") |>
+    str_remove_all("@[^\\s<>\\[\\]]+") |>
+    str_replace_all("\\((?:\\.+|[0-9]+(?:\\.[0-9]+)?)\\)", " ") |>
+    str_remove_all("[()]") |>
+    str_remove_all("\u21ab[^\u21ab]*\u21ab") |>
+    str_remove_all(fixed("^")) |>
+    str_replace_all("[,.;:!?\"\u201c\u201d]", " ") |>
+    str_replace_all("\u2019", "'") |>
+    str_replace_all("(?i)\\b(?:uh|um)\\b", " ") |>
+    str_squish()
+}
+```
+
+### Reviewing continuations and excluding utterances
+
+We reviewed the 24 possible continuations in the original transcripts. Six clearly continued the same child's preceding unfinished utterance and were merged with it. The other cases were kept separate because they began a new answer or their connection was unclear. The six records are identified below by transcript and line number. We then clean the child speech records and check for remaining transcription symbols.
+
+```{r}
+#| label: continuation-decisions
+
+merge_keys <- c("3/flrob.cha:1180", "3/spcraf.cha:341",
+                "5/bireb.cha:1298", "5/bireb.cha:2150",
+                "5/bistub.cha:799", "5/hnclak.cha:134")
+```
+
+```{r}
+#| label: clean-records
+
+records <- child_utterances_raw |>
+  arrange(child_id, source_tier) |>
+  mutate(record_id = paste(child_id, source_line, sep = ":"),
+         merge_previous = record_id %in% merge_keys,
+         utterance_step1 = map_chr(utterance_raw, clean_retracing),
+         unintelligible = str_detect(utterance_step1, "\\b(xxx|yyy|www)\\b"),
+         no_verbal_response = str_detect(utterance_step1,
+                                        "^\\s*[O0]\\s*[.!?]?\\s*$"),
+         cleaned_text = map_chr(utterance_step1, clean_words))
+records |>
+  transmute(Raw = str_trunc(utterance_raw, 42),
+            Cleaned = str_trunc(cleaned_text, 42)) |>
+  slice_head(n = 6) |>
+  knitr::kable()
+```
+
+```{r}
+#| label: audit-tokens
+
+token_audit <- records |>
+  select(record_id, cleaned_text) |>
+  mutate(token = str_split(cleaned_text, "\\s+")) |>
+  unnest_longer(token) |>
+  filter(token != "", !str_detect(token, "^\\p{L}+(?:['_+\\-]\\p{L}+)*'?$"))
+if (nrow(token_audit) > 0) {
+  stop("Check token_audit for unrecognised transcription symbols.")
+}
+```
+
+After merging, we exclude an utterance if any part contains unintelligible or untranscribed speech, if all its records indicate no verbal response, or if no words remain after cleaning. Unfinished utterances are included if they meet the other criteria.
+
+```{r}
+#| label: define-utterance-units
+
+utterance_audit <- records |>
+  group_by(child_id) |>
+  arrange(source_tier, .by_group = TRUE) |>
+  mutate(unit_id = cumsum(!(merge_previous & row_number() > 1))) |>
+  group_by(child_id, unit_id) |>
+  summarise(filename = first(filename), age_group = first(age_group),
+            sex = first(sex), source_lines = paste(source_line, collapse = ";"),
+            n_source_records = n(),
+            raw_text = paste(utterance_raw, collapse = " || "),
+            cleaned_text = str_squish(paste(cleaned_text, collapse = " ")),
+            unintelligible = any(unintelligible),
+            no_verbal_response = all(no_verbal_response), .groups = "drop") |>
+  mutate(n_words = str_count(cleaned_text, "\\S+"),
+         exclusion_reason = case_when(
+           unintelligible ~ "unintelligible_or_untranscribed",
+           no_verbal_response ~ "no_verbal_response",
+           n_words == 0 ~ "no_countable_words",
+           TRUE ~ "included"),
+         included = exclusion_reason == "included")
+exclusion_summary <- utterance_audit |>
+  count(age_group, exclusion_reason, name = "n_units")
+exclusion_summary |>
+  mutate(exclusion_reason = str_replace_all(exclusion_reason, "_", " ")) |>
+  knitr::kable(col.names = c("Age (years)", "Utterance status", "Utterances"),
+               align = c("l", "l", "r"))
+```
+
+### Calculating child-level MLUw
+
+We calculate each child's MLUw by dividing the total word count across included utterances by the number of included utterances. The table below shows the first six children, including age group, sex, utterance count, total word count and MLUw. The complete 48-child dataset is saved as `fletcher_results/child_mluw.csv`.
+
+```{r}
+#| label: summarise-child-utterances
+
+fletcher <- utterance_audit |>
+  group_by(child_id, filename, age_group, sex) |>
+  summarise(n_source_records = sum(n_source_records),
+            n_units_before_exclusion = n(), n_utterances = sum(included),
+            n_excluded_units = sum(!included),
+            total_words = sum(n_words[included]),
+            MLUw = total_words / n_utterances, .groups = "drop") |>
+  left_join(select(metadata, child_id, age_recorded), by = "child_id") |>
+  mutate(age_group = factor(age_group, levels = c("3", "5")),
+         sex = factor(sex, levels = c("female", "male")))
+stopifnot(nrow(fletcher) == 48)
+```
+
+```{r}
+#| label: child-mluw-table
+
+fletcher |>
+  select(child_id, age_group, sex, n_utterances, total_words, MLUw) |>
+  slice_head(n = 6) |>
+  mutate(MLUw = fmt(MLUw), sex = recode(sex, female = "Girls", male = "Boys")) |>
+  knitr::kable(col.names = c("Child ID", "Age (years)", "Sex", "Utterances", "Words", "MLUw"),
+               align = c("l", "l", "l", "r", "r", "r"))
+```
+
+The child-level dataset and utterance cleaning table are saved using the code in the appendix.
+
+## Descriptive statistics
+
+The child-level data created above are used directly for the analysis. Age group and sex are categorical variables, with three-year-olds and girls as the reference levels. We calculate descriptive summaries by age group and by age group and sex.
+
+```{r}
+#| label: descriptive-summaries
+
+fletcher_age_summary <- fletcher |>
+  group_by(age_group) |>
+  summarise(n_children = n(), mean_MLUw = mean(MLUw), sd_MLUw = sd(MLUw),
+            median_MLUw = median(MLUw), min_MLUw = min(MLUw),
+            max_MLUw = max(MLUw), .groups = "drop")
+fletcher_age_summary |>
+  mutate(across(ends_with("MLUw"), fmt)) |>
+  knitr::kable(col.names = c("Age (years)", "Children", "Mean MLUw", "SD",
+                             "Median", "Minimum", "Maximum"),
+               align = c("l", rep("r", 6)))
+fletcher_group_summary <- fletcher |>
+  group_by(age_group, sex) |>
+  summarise(n_children = n(), mean_MLUw = mean(MLUw),
+            sd_MLUw = sd(MLUw), .groups = "drop")
+fletcher_group_summary |>
+  mutate(across(ends_with("MLUw"), fmt),
+         sex = recode(sex, female = "Girls", male = "Boys")) |>
+  knitr::kable(col.names = c("Age (years)", "Sex", "Children", "Mean MLUw", "SD"),
+               align = c("l", "l", "r", "r", "r"))
+```
+
+The observed mean MLUw is `r fmt(fletcher_age_summary$mean_MLUw[fletcher_age_summary$age_group == "3"])` words per utterance at age three (SD `r fmt(fletcher_age_summary$sd_MLUw[fletcher_age_summary$age_group == "3"])`) and `r fmt(fletcher_age_summary$mean_MLUw[fletcher_age_summary$age_group == "5"])` at age five (SD `r fmt(fletcher_age_summary$sd_MLUw[fletcher_age_summary$age_group == "5"])`). These are descriptive child-level averages, before accounting for sex.
+
+@fig-observed shows the distribution of MLUw by age group and sex. The horizontal axis shows age group, and the vertical axis shows words per utterance. Each point represents one child, with orange indicating girls and blue indicating boys.
+
+```{r}
+#| label: fig-observed
+#| fig-cap: "Mean length of utterance in words (MLUw) by age group and sex."
+#| fig-width: 7
+#| fig-height: 4.5
+
+fletcher |>
+  ggplot(aes(age_group, MLUw, colour = sex)) +
+  geom_point(position = position_jitterdodge(jitter.width = 0.15,
+                                           dodge.width = 0.5, seed = 123),
+             size = 2, alpha = 0.8) +
+  scale_colour_manual(values = c(female = "#D55E00", male = "#0072B2"),
+                      labels = c(female = "Girls", male = "Boys")) +
+  labs(x = "Age group (years)", y = "MLUw (words per utterance)", colour = "Sex")
+```
+
+There is considerable variability between children in both age groups. Most three-year-olds have MLUw values below 3.5, although a few reach approximately 3.8. In contrast, most five-year-olds have values above 3.5, with some reaching approximately 5. Despite the overall age difference, the two age groups show some overlap. MLUw values overlap considerably between girls and boys at age three, whereas girls generally have higher observed MLUw values than boys at age five.
+
+# Regression modelling
+
+## Model specification
+
+We fit a Bayesian regression model with **brms** [@burkner2017] in R [@rcoreteam2026]. The outcome is each child's MLUw, modelled using a lognormal distribution. Both predictors are categorical, with three-year-olds and girls as the reference levels. The model does not include an interaction between age group and sex, so it assumes the same proportional sex difference in both age groups.
+
+$$
+\begin{aligned}
+\mathrm{MLUw}_i &\sim \operatorname{Lognormal}(\mu_i,\sigma), \\
+\mu_i &= \beta_0 + \beta_{\mathrm{age}}\,\mathrm{age5}_i
+                   + \beta_{\mathrm{sex}}\,\mathrm{male}_i.
+\end{aligned}
+$$
+
+Here, $\mathrm{age5}_i$ is 0 for three-year-olds and 1 for five-year-olds, while $\mathrm{male}_i$ is 0 for girls and 1 for boys. The coefficients describe differences in the mean of log MLUw. On the original scale, $E(\mathrm{MLUw}_i)=\exp(\mu_i+\sigma^2/2)$. Because the model uses a common $\sigma$, exponentiating an age or sex coefficient gives the corresponding ratio of expected MLUw, holding the other predictor constant.
+
+We use the default **brms** priors: flat priors for the population-level slopes, a Student-*t*(3, 1.2, 2.5) prior for the internally centred intercept, and a Student-*t*(3, 0, 2.5) prior restricted to positive values for the residual scale. We sample four MCMC chains with 2,000 iterations each, including 1,000 warmup iterations per chain, giving 4,000 post-warmup draws. All intervals below are equal-tailed 95% credible intervals.
+
+```{r}
+#| label: fit-lognormal-model
+
+fletcher_bm <- brm(
+  MLUw ~ age_group + sex, data = fletcher, family = lognormal(),
+  chains = 4, iter = 2000, warmup = 1000, cores = 2, seed = 1234,
+  refresh = 0,
+  file = file.path(output_dir, "fletcher_model"), file_refit = "on_change"
+)
+```
+
+```{r}
+#| label: posterior-quantities
+
+fletcher_post <- as_tibble(as_draws_df(fletcher_bm))
+fletcher_age_effect <- fletcher_post |>
+  summarise(median_ratio = median(exp(b_age_group5)),
+            lower = quantile(exp(b_age_group5), 0.025),
+            upper = quantile(exp(b_age_group5), 0.975),
+            probability_positive = mean(b_age_group5 > 0))
+fletcher_sex_effect <- fletcher_post |>
+  summarise(median_ratio = median(exp(b_sexmale)),
+            lower = quantile(exp(b_sexmale), 0.025),
+            upper = quantile(exp(b_sexmale), 0.975),
+            probability_lower = mean(b_sexmale < 0))
+fletcher_diagnostics <- summarise_draws(
+  subset_draws(as_draws_array(fletcher_bm),
+               variable = c("b_Intercept", "b_age_group5", "b_sexmale", "sigma")),
+  mean, sd, ~ quantile(.x, c(0.025, 0.975)), rhat, ess_bulk, ess_tail
+)
+age_log <- filter(fletcher_diagnostics, variable == "b_age_group5")
+sex_log <- filter(fletcher_diagnostics, variable == "b_sexmale")
+n_divergences <- sum(subset(nuts_params(fletcher_bm), Parameter == "divergent__")$Value)
+```
+
+## Posterior estimates and model checks
+
+@tbl-model summarises the posterior distributions of the regression coefficients and residual scale parameter, including their means, standard deviations, 95% CrIs and convergence diagnostics.
+
+```{r}
+#| label: tbl-model
+#| tbl-cap: "Posterior summaries of model parameters, with 95% credible intervals and convergence diagnostics."
+
+fletcher_diagnostics |>
+  mutate(variable = recode(variable, b_Intercept = "Intercept",
+                          b_age_group5 = "Age: 5 vs 3 years",
+                          b_sexmale = "Sex: boys vs girls",
+                          sigma = "Residual scale (sigma)")) |>
+  mutate(across(c(mean, sd, `2.5%`, `97.5%`, rhat), fmt),
+         across(c(ess_bulk, ess_tail), ~ fmt(.x, 0))) |>
+  knitr::kable(align = c("l", rep("r", 7)),
+               col.names = c("Parameter", "Mean", "SD", "2.5%", "97.5%",
+                             "R-hat", "Bulk ESS", "Tail ESS"))
+```
+
+On the log scale, the posterior mean of the age-group coefficient is `r fmt(age_log$mean)`, with a 95% CrI of [`r fmt(age_log[["2.5%"]])`, `r fmt(age_log[["97.5%"]])`]. The interval lies entirely above zero, suggesting higher MLUw in five-year-olds than in three-year-olds of the same sex. The posterior mean of the sex coefficient is `r fmt(sex_log$mean)`, with a 95% CrI of [`r fmt(sex_log[["2.5%"]])`, `r fmt(sex_log[["97.5%"]])`], suggesting lower MLUw in boys than in girls of the same age group. The upper bound is close to zero, so the estimated sex difference could be small.
+
+The R-hat values round to `r fmt(max(fletcher_diagnostics$rhat))`, and the minimum bulk and tail effective sample sizes are `r round(min(fletcher_diagnostics$ess_bulk))` and `r round(min(fletcher_diagnostics$ess_tail))`, respectively. There were `r n_divergences` divergent transitions. The trace plots in @fig-chains show no sustained drifts or separation between chains, consistent with the R-hat and effective sample size diagnostics.
+
+```{r}
+#| label: fig-chains
+#| fig-cap: "Posterior densities and MCMC trace plots for the model parameters."
+#| fig-width: 8
+#| fig-height: 7
+
+plot(fletcher_bm, combo = c("dens", "trace"))
+```
+
+The posterior predictive check in @fig-ppc compares the observed distribution with 50 datasets simulated from the fitted model. The model broadly captures the empirical distribution, although it does not fully reproduce the dip between the two observed peaks.
+
+```{r}
+#| label: fig-ppc
+#| fig-cap: "Posterior predictive check comparing the observed distribution with 50 replicated datasets."
+#| fig-width: 7
+#| fig-height: 4.5
+
+set.seed(1234)
+pp_check(fletcher_bm, ndraws = 50) +
+  labs(x = "MLUw (words per utterance)", y = "Density")
+```
+
+## Posterior distributions of the coefficients
+
+@fig-coefficients shows the posterior distributions of the age-group and sex coefficients on the log scale, with posterior means and 95% CrIs. The age-group coefficient compares five- and three-year-olds of the same sex, while the sex coefficient compares boys and girls of the same age group.
+
+```{r}
+#| label: fig-coefficients
+#| fig-cap: "Posterior distributions of the age-group and sex coefficients on the log scale. Points show posterior means and intervals show 95% CrIs."
+#| fig-width: 7
+#| fig-height: 4
+
+fletcher_post |>
+  select(b_age_group5, b_sexmale) |>
+  pivot_longer(everything(), names_to = "coefficient", values_to = "value") |>
+  ggplot(aes(value, coefficient)) +
+  stat_halfeye(.width = 0.95, point_interval = mean_qi) +
+  geom_vline(xintercept = 0, linetype = "dashed") +
+  scale_y_discrete(labels = c(b_age_group5 = "Age: 5 vs 3 years",
+                              b_sexmale = "Sex: boys vs girls")) +
+  labs(x = "Coefficient on the log scale", y = NULL)
+```
+
+The posterior distribution of the age-group coefficient is concentrated above zero, whereas that of the sex coefficient is concentrated below zero. These distributions suggest higher MLUw in five-year-olds than in three-year-olds and lower MLUw in boys than in girls after accounting for the other predictor.
+
+## Expected MLUw
+
+We calculate posterior draws of the expected MLUw for each age-by-sex group. @tbl-expected reports the posterior means and 95% CrIs in words per utterance.
+
+```{r}
+#| label: calculate-expected-mluw
+
+fletcher_grid <- expand_grid(
+  age_group = factor(c("3", "5"), levels = c("3", "5")),
+  sex = factor(c("female", "male"), levels = c("female", "male"))
+)
+fletcher_epred <- epred_draws(fletcher_bm, newdata = fletcher_grid)
+fletcher_epred_summary <- fletcher_epred |>
+  group_by(age_group, sex) |>
+  summarise(mean = mean(.epred), lower = quantile(.epred, 0.025),
+            upper = quantile(.epred, 0.975), .groups = "drop")
+```
+
+```{r}
+#| label: tbl-expected
+#| tbl-cap: "Posterior summaries of expected MLUw by age group and sex (words per utterance)."
+
+fletcher_epred_summary |>
+  mutate(sex = recode(sex, female = "Girls", male = "Boys"),
+         across(c(mean, lower, upper), fmt)) |>
+  knitr::kable(align = c("l", "l", "r", "r", "r"),
+               col.names = c("Age (years)", "Sex", "Posterior mean", "2.5%", "97.5%"))
+```
+
+Expected MLUw is higher among five-year-olds for both sexes. For girls, the posterior mean is `r fmt(filter(fletcher_epred_summary, age_group == "3", sex == "female") |> pull(mean))` words per utterance at age three and `r fmt(filter(fletcher_epred_summary, age_group == "5", sex == "female") |> pull(mean))` at age five. The corresponding values for boys are `r fmt(filter(fletcher_epred_summary, age_group == "3", sex == "male") |> pull(mean))` and `r fmt(filter(fletcher_epred_summary, age_group == "5", sex == "male") |> pull(mean))`. Within both age groups, girls have higher expected MLUw than boys.
+
+@fig-expected illustrates these estimates. Points represent posterior means and vertical bars represent 95% CrIs. Uncertainty about the sex difference is assessed more directly from the coefficient distribution in @fig-coefficients than from overlap between the group intervals.
+
+```{r}
+#| label: fig-expected
+#| fig-cap: "Expected MLUw by age group and sex. Points show posterior means and vertical bars show 95% credible intervals."
+#| fig-width: 7
+#| fig-height: 4.5
+
+fletcher_epred_summary |>
+  ggplot(aes(age_group, mean, colour = sex)) +
+  geom_point(position = position_dodge(width = 0.3), size = 3) +
+  geom_errorbar(aes(ymin = lower, ymax = upper), width = 0.1,
+                position = position_dodge(width = 0.3)) +
+  scale_colour_manual(values = c(female = "#D55E00", male = "#0072B2"),
+                      labels = c(female = "Girls", male = "Boys")) +
+  labs(x = "Age group (years)", y = "Expected MLUw (words per utterance)",
+       colour = "Sex")
+```
+
+## Relative differences on the original scale
+
+Exponentiating the age and sex coefficients gives ratios of expected MLUw. @tbl-ratios compares the first group named with the second, holding the other predictor constant. The probability column gives the posterior probability of a ratio above 1 for age and below 1 for sex.
+
+```{r}
+#| label: tbl-ratios
+#| tbl-cap: "Posterior ratios of expected MLUw (median and 95% CrI), holding the other predictor constant."
+
+bind_rows(
+  mutate(fletcher_age_effect, comparison = "Age: 5 / 3 years",
+         probability = paste0("P(ratio > 1) = ",
+                              fmt(100 * probability_positive, 3), "%")),
+  mutate(fletcher_sex_effect, comparison = "Sex: boys / girls",
+         probability = paste0("P(ratio < 1) = ",
+                              fmt(100 * probability_lower, 3), "%"))
+) |>
+  transmute(Comparison = comparison, Median = fmt(median_ratio),
+            `2.5%` = fmt(lower), `97.5%` = fmt(upper), Probability = probability) |>
+  knitr::kable(align = c("l", "r", "r", "r", "r"))
+```
+
+The posterior median age ratio is `r fmt(fletcher_age_effect$median_ratio)`, with a 95% CrI of [`r fmt(fletcher_age_effect$lower)`, `r fmt(fletcher_age_effect$upper)`]. Holding sex constant, expected MLUw is approximately `r fmt(100 * (fletcher_age_effect$median_ratio - 1), 0)`% higher in five-year-olds, with a 95% CrI of approximately `r fmt(100 * (fletcher_age_effect$lower - 1), 0)`% to `r fmt(100 * (fletcher_age_effect$upper - 1), 0)`% higher. The estimated posterior probability of a positive age difference is `r fmt(100 * fletcher_age_effect$probability_positive, 3)`%.
+
+The posterior median sex ratio is `r fmt(fletcher_sex_effect$median_ratio)`, with a 95% CrI of [`r fmt(fletcher_sex_effect$lower)`, `r fmt(fletcher_sex_effect$upper)`]. Boys have approximately `r fmt(100 * (1 - fletcher_sex_effect$median_ratio), 0)`% lower expected MLUw than girls of the same age group, with a 95% CrI of approximately `r fmt(100 * (1 - fletcher_sex_effect$upper), 0)`% to `r fmt(100 * (1 - fletcher_sex_effect$lower), 0)`% lower.
+
+# Discussion
+
+This study compared MLUw in three- and five-year-old children in the Fletcher Corpus, accounting for sex. Five-year-olds had higher expected MLUw, consistent with previous findings that MLUw increases with age [@parker2005; @rice2010]. The posterior median ratio is `r fmt(fletcher_age_effect$median_ratio)`, or approximately `r fmt(100 * (fletcher_age_effect$median_ratio - 1), 0)`% higher expected MLUw at age five. Given the data, model and prior assumptions, there is a 95% posterior probability that the ratio lies between `r fmt(fletcher_age_effect$lower)` and `r fmt(fletcher_age_effect$upper)`. The estimated posterior probability of a positive age difference is `r fmt(100 * fletcher_age_effect$probability_positive, 3)`%.
+
+The model also suggests lower expected MLUw in boys after accounting for age group. The posterior median corresponds to approximately `r fmt(100 * (1 - fletcher_sex_effect$median_ratio), 0)`% lower expected MLUw, with a 95% CrI of approximately `r fmt(100 * (1 - fletcher_sex_effect$upper), 0)`% to `r fmt(100 * (1 - fletcher_sex_effect$lower), 0)`% lower. The estimated posterior probability of this direction is `r fmt(100 * fletcher_sex_effect$probability_lower, 3)`%. The interval includes values close to zero, so the difference may be small.
+
+The sample contains 24 children at each of two ages, so the results describe age-group differences in these interviews. Longitudinal data would be needed to examine individual changes over time. The additive model estimates a common proportional sex difference across age groups. With 11 girls and 13 boys in each group, the data provide limited information for estimating an interaction.
+
+MLUw also depends on how repetitions, fillers and unfinished utterances are counted. We used one set of cleaning rules and did not examine sensitivity to these rules or to the priors. Finally, MLUw captures utterance length in these interview tasks and provides only one aspect of grammatical development.
+
+# References {.unnumbered}
+
+::: {#refs}
+:::
+
+# Appendix: Reproduction files {.unnumbered}
+
+We save the child-level dataset, utterance cleaning table and R session information.
+
+```{r}
+#| label: save-analysis-outputs
+
+write_csv(fletcher, file.path(output_dir, "child_mluw.csv"))
+write_csv(utterance_audit, file.path(output_dir, "utterance_audit.csv"))
+capture.output(sessionInfo(), file = file.path(output_dir, "sessionInfo.txt"))
+```

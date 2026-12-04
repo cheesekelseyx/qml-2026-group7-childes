@@ -1,0 +1,2921 @@
+@UTF8
+@PID:	11312/c-00019115-1
+@Begin
+@Languages:	eng
+@Participants:	CHI Target_Child, INV Investigator
+@ID:	eng|Fletcher|CHI|3;|female|TD||Target_Child|||
+@ID:	eng|Fletcher|INV|||||Investigator|||
+@Comment:	batchalign3 8e6fa18 | morphosyntax: stanza:1.12.2:noretok:native-mwt9 | 2026-09-09T10:05:14Z
+@Comment:	[ba3 morphotag | engine=stanza-1.11.1 ; lang=eng | 2026-05-03T19:59:21-04:00]
+@Location:	Fetter Lane Nursery , York
+@Room Layout:	office
+@Situation:	unconstrained
+@Types:	cross, toyplay, TD
+*CHI:	my chair .
+%mor:	pron|my-Prs-Gen-S1 noun|chair .
+%gra:	1|2|NMOD-POSS 2|0|ROOT 3|2|PUNCT
+*INV:	do you wanna sit here ?
+%mor:	aux|do-Fin-Ind-Pres-S2 pron|you-Prs-Nom-S2 part|wana verb|sit-Inf-S adv|here ?
+%gra:	1|4|AUX 2|4|NSUBJ 3|4|ADVMOD 4|0|ROOT 5|4|ADVMOD 6|4|PUNCT
+*CHI:	<I got> [/] I got big chair .
+%mor:	pron|I-Prs-Nom-S1 verb|get-Fin-Ind-Past-S1-Irr adj|big-S1 noun|chair-Acc .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|4|AMOD 4|2|OBJ 5|2|PUNCT
+*CHI:	I get over here .
+%mor:	pron|I-Prs-Nom-S1 verb|get-Fin-Ind-Pres-S1 adp|over adv|here .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|4|CASE 4|2|ADVMOD 5|2|PUNCT
+*INV:	you get over there .
+%mor:	pron|you-Prs-Nom-S2 verb|get-Fin-Ind-Pres-S2 adp|over adv|there .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|4|CASE 4|2|OBL 5|2|PUNCT
+*INV:	I hope you won't fall down .
+%mor:	pron|I-Prs-Nom-S1 verb|hope-Fin-Ind-Pres-S1 pron|you-Prs-Nom-S2 aux|will-Fin-S~part|not verb|fall-Inf-S adp|down .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|6|NSUBJ 4|6|AUX 5|6|ADVMOD 6|2|CCOMP 7|6|ADVMOD 8|2|PUNCT
+*INV:	right .
+%mor:	adj|right-S1 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	look what a nice game we've got here , Kirsty .
+%mor:	verb|look-Fin-Imp-S det|what-Def-Int det|a-Ind-Art adj|nice-S1 noun|game-Acc pron|we-Prs-Nom-P1~aux|have-Fin-Ind-Pres-P1 verb|get-Part-Past-S-Irr adv|here cm|cm propn|Kirsty .
+%gra:	1|0|ROOT 2|5|DET-PREDET 3|5|DET 4|5|AMOD 5|1|OBJ 6|8|NSUBJ 7|8|AUX 8|5|ACL-RELCL 9|8|ADVMOD 10|11|PUNCT 11|1|PARATAXIS 12|1|PUNCT
+*INV:	look , this is a house .
+%mor:	verb|look-Fin-Imp-S cm|cm pron|this-Dem-S1 aux|be-Fin-Ind-Pres-S3 det|a-Ind-Art noun|house .
+%gra:	1|0|ROOT 2|6|PUNCT 3|6|NSUBJ 4|6|COP 5|6|DET 6|1|PARATAXIS 7|1|PUNCT
+*INV:	and you can take all these shapes off .
+%mor:	cconj|and pron|you-Prs-Nom-S2 aux|can-Fin-S verb|take-Inf-S det|all-Def-Tot det|this-Def-Dem-Plur noun|shape-Plur-Acc adp|off .
+%gra:	1|4|CC 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|7|DET-PREDET 6|7|DET 7|4|OBJ 8|4|COMPOUND-PRT 9|4|PUNCT
+*INV:	look .
+%mor:	verb|look-Fin-Imp-S .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	where do you wanna put the bed ?
+%mor:	adv|where aux|do-Fin-Ind-Pres-S2 pron|you-Prs-Nom-S2 intj|wanna verb|put-Inf-S det|the-Def-Art noun|bed-Acc ?
+%gra:	1|5|ADVMOD 2|5|AUX 3|5|NSUBJ 4|5|DISCOURSE 5|0|ROOT 6|7|DET 7|5|OBJ 8|5|PUNCT
+*CHI:	there .
+%mor:	adv|there .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	okay .
+%mor:	intj|okay .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	put the bed there .
+%mor:	verb|put-Fin-Imp-S det|the-Def-Art noun|bed-Acc adv|there .
+%gra:	1|0|ROOT 2|3|DET 3|1|OBJ 4|1|ADVMOD 5|1|PUNCT
+*CHI:	and I take this off there [?] .
+%mor:	cconj|and pron|I-Prs-Nom-S1 verb|take-Fin-Ind-Pres-S1 pron|this-Dem-S1 adp|off adv|there .
+%gra:	1|3|CC 2|3|NSUBJ 3|0|ROOT 4|3|OBJ 5|3|COMPOUND-PRT 6|3|ADVMOD 7|3|PUNCT
+*INV:	you take the door off , yes .
+%mor:	pron|you-Prs-Nom-S2 verb|take-Fin-Ind-Pres-S2 det|the-Def-Art noun|door-Acc adp|off cm|cm intj|yes .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|4|DET 4|2|OBJ 5|2|COMPOUND-PRT 6|7|PUNCT 7|2|DISCOURSE 8|2|PUNCT
+*CHI:	that's go there .
+%mor:	pron|that-Dem~aux|be-Fin-Ind-Pres-S3 verb|go-Inf-S adv|there .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|3|ADVMOD 5|3|PUNCT
+*INV:	yes .
+%mor:	intj|yes .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	I can take all these off , can't I ?
+%mor:	pron|I-Prs-Nom-S1 aux|can-Fin-S verb|take-Inf-S det|all-Def-Tot pron|this-Dem-P1 adp|off cm|cm aux|can-Fin-S~part|not pron|I-Prs-Nom-S1 ?
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|5|DET-PREDET 5|3|OBJ 6|3|COMPOUND-PRT 7|8|PUNCT 8|3|PARATAXIS 9|8|ADVMOD 10|8|NSUBJ 11|3|PUNCT
+*INV:	yes .
+%mor:	intj|yes .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	it's a nice game , isn't it ?
+%mor:	pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 det|a-Ind-Art adj|nice-S1 noun|game cm|cm aux|be-Fin-Ind-Pres-S3~part|not pron|it-Prs-Nom-S3 ?
+%gra:	1|5|NSUBJ 2|5|COP 3|5|DET 4|5|AMOD 5|0|ROOT 6|7|PUNCT 7|5|PARATAXIS 8|7|ADVMOD 9|7|NSUBJ 10|5|PUNCT
+*CHI:	look (.) that .
+%mor:	verb|look-Fin-Imp-S pron|that-Dem .
+%gra:	1|0|ROOT 2|1|OBJ 3|1|PUNCT
+*CHI:	two chairs , aren't they ?
+%mor:	num|two noun|chair-Plur cm|cm aux|be-Fin-Ind-Pres-P3~part|not pron|they-Prs-Nom-P3 ?
+%gra:	1|2|NUMMOD 2|6|NSUBJ 3|2|PUNCT 4|6|COP 5|6|ADVMOD 6|0|ROOT 7|6|PUNCT
+*INV:	yes .
+%mor:	intj|yes .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	I put that one there .
+%mor:	pron|I-Prs-Nom-S1 verb|put-Fin-Ind-Past-S1-Irr det|that-Def-Dem-Sing num|one adv|there .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|4|DET 4|2|OBJ 5|2|ADVMOD 6|2|PUNCT
+*INV:	yes .
+%mor:	intj|yes .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	and another chair .
+%mor:	cconj|and det|another-Def-Ind noun|chair .
+%gra:	1|3|CC 2|3|DET 3|0|ROOT 4|3|PUNCT
+*INV:	that's another chair .
+%mor:	pron|that-Dem~aux|be-Fin-Ind-Pres-S3 det|another-Def-Ind noun|chair .
+%gra:	1|4|NSUBJ 2|4|COP 3|4|DET 4|0|ROOT 5|4|PUNCT
+*INV:	that's right .
+%mor:	pron|that-Dem~aux|be-Fin-Ind-Pres-S3 adj|right-S1 .
+%gra:	1|3|NSUBJ 2|3|COP 3|0|ROOT 4|3|PUNCT
+*CHI:	thag [: that] has got a hole in it like thag [: that] .
+%mor:	pron|that-Dem aux|have-Fin-Ind-Pres-S3 verb|get-Part-Past-S-Irr det|a-Ind-Art noun|hole-Acc adp|in pron|it-Prs-Acc-S3 adp|like pron|that-Dem .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|5|DET 5|3|OBJ 6|7|CASE 7|5|NMOD 8|9|CASE 9|3|OBL 10|3|PUNCT
+*INV:	uhhuh .
+%mor:	intj|uhhuh .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	and the bike there .
+%mor:	cconj|and det|the-Def-Art noun|bike adv|there .
+%gra:	1|3|CC 2|3|DET 3|0|ROOT 4|3|ADVMOD 5|3|PUNCT
+*INV:	there's a bike , uhhuh .
+%mor:	pron|there-Int-S1~verb|be-Fin-Ind-Pres-S3 det|a-Ind-Art noun|bike cm|cm intj|uhhuh .
+%gra:	1|2|EXPL 2|0|ROOT 3|4|DET 4|2|NSUBJ 5|6|PUNCT 6|2|DISCOURSE 7|2|PUNCT
+*INV:	it's quite right .
+%mor:	pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 adv|quite adj|right-S1 .
+%gra:	1|4|NSUBJ 2|4|COP 3|4|ADVMOD 4|0|ROOT 5|4|PUNCT
+*CHI:	and another chair .
+%mor:	cconj|and det|another-Def-Ind noun|chair .
+%gra:	1|3|CC 2|3|DET 3|0|ROOT 4|3|PUNCT
+*INV:	and another chair .
+%mor:	cconj|and det|another-Def-Ind noun|chair .
+%gra:	1|3|CC 2|3|DET 3|0|ROOT 4|3|PUNCT
+*CHI:	that [/] that's the xxx that , don't it .
+%mor:	pron|that-Dem~aux|be-Fin-Ind-Pres-S3 det|the-Def-Art pron|that-Dem cm|cm aux|do-Fin-Imp-S~part|not pron|it-Prs-Nom-S3 .
+%gra:	1|4|NSUBJ 2|4|COP 3|4|DET 4|0|ROOT 5|6|PUNCT 6|4|PARATAXIS 7|6|ADVMOD 8|6|NSUBJ 9|4|PUNCT
+*INV:	uhhuh .
+%mor:	intj|uhhuh .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	I've done another chair .
+%mor:	pron|I-Prs-Nom-S1~aux|have-Fin-Ind-Pres-S1 verb|do-Part-Past-S-Irr det|another-Def-Ind noun|chair-Acc .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|5|DET 5|3|OBJ 6|3|PUNCT
+*INV:	and there's another chair .
+%mor:	cconj|and pron|there-Int-S1~verb|be-Fin-Ind-Pres-S3 det|another-Def-Ind noun|chair .
+%gra:	1|3|CC 2|3|EXPL 3|0|ROOT 4|5|DET 5|3|NSUBJ 6|3|PUNCT
+*CHI:	you got all [?] these chairs , <aren't> [?] you ?
+%mor:	pron|you-Prs-Nom-S2 verb|get-Fin-Ind-Past-S2-Irr det|all-Def-Tot det|this-Def-Dem-Plur noun|chair-Plur-Acc cm|cm aux|be-Fin-Ind-Pres-S2~part|not pron|you-Prs-Nom-S2 ?
+%gra:	1|2|NSUBJ 2|0|ROOT 3|5|DET-PREDET 4|5|DET 5|2|OBJ 6|7|PUNCT 7|2|PARATAXIS 8|7|ADVMOD 9|7|NSUBJ 10|2|PUNCT
+*INV:	uhhuh .
+%mor:	intj|uhhuh .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	got lots of chairs .
+%mor:	verb|get-Fin-Ind-Past-S1-Irr noun|lot-Plur-Acc adp|of noun|chair-Plur .
+%gra:	1|0|ROOT 2|1|OBJ 3|4|CASE 4|2|NMOD 5|1|PUNCT
+*INV:	and what color are they ?
+%mor:	cconj|and det|what-Def-Int noun|color aux|be-Fin-Ind-Pres-P3 pron|they-Prs-Nom-P3 ?
+%gra:	1|3|CC 2|3|DET 3|0|ROOT 4|3|COP 5|3|NSUBJ 6|3|PUNCT
+*CHI:	blue .
+%mor:	adj|blue-S1 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	they're blue chairs , aren't they ?
+%mor:	pron|they-Prs-Nom-P3~aux|be-Fin-Ind-Pres-P3 adj|blue-S1 noun|chair-Plur cm|cm aux|be-Fin-Ind-Pres-P3~part|not pron|they-Prs-Nom-P3 ?
+%gra:	1|4|NSUBJ 2|4|COP 3|4|AMOD 4|0|ROOT 5|6|PUNCT 6|4|PARATAXIS 7|6|ADVMOD 8|6|NSUBJ 9|4|PUNCT
+*CHI:	the [/] these two off .
+%mor:	det|this-Def-Dem-Plur num|two adp|off .
+%gra:	1|2|DET 2|3|NUMMOD 3|0|ROOT 4|3|PUNCT
+*INV:	we take the bicycle off .
+%mor:	pron|we-Prs-Nom-P1 verb|take-Fin-Ind-Pres-P1 det|the-Def-Art noun|bicycle-Acc adp|off .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|4|DET 4|2|OBJ 5|2|COMPOUND-PRT 6|2|PUNCT
+*CHI:	they sticky , aren't they ?
+%mor:	pron|they-Prs-Nom-P3 adj|sticky-S1 cm|cm aux|be-Fin-Ind-Pres-P3~part|not pron|they-Prs-Nom-P3 ?
+%gra:	1|2|NSUBJ 2|0|ROOT 3|4|PUNCT 4|2|COP 5|4|ADVMOD 6|4|NSUBJ 7|2|PUNCT
+*INV:	they're sticky , yes .
+%mor:	pron|they-Prs-Nom-P3~aux|be-Fin-Ind-Pres-P3 adj|sticky-S1 cm|cm intj|yes .
+%gra:	1|3|NSUBJ 2|3|COP 3|0|ROOT 4|5|PUNCT 5|3|DISCOURSE 6|3|PUNCT
+*CHI:	sticking <on my , on , on my> [/] on my fingers .
+%mor:	verb|stick-Part-Pres-S adp|on pron|my-Prs-Gen-S1 noun|finger-Plur .
+%gra:	1|0|ROOT 2|4|CASE 3|4|NMOD-POSS 4|1|OBL 5|1|PUNCT
+*INV:	they're sticking on your fingers , aren't they ?
+%mor:	pron|they-Prs-Nom-P3~aux|be-Fin-Ind-Pres-P3 verb|stick-Part-Pres-S adp|on pron|your-Prs-Gen-S2 noun|finger-Plur cm|cm aux|be-Fin-Ind-Pres-P3~part|not pron|they-Prs-Nom-P3 ?
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|6|CASE 5|6|NMOD-POSS 6|3|OBL 7|8|PUNCT 8|3|PARATAXIS 9|8|ADVMOD 10|8|NSUBJ 11|3|PUNCT
+*CHI:	<they're , they're not on> [/] they're not on my fingers .
+%mor:	pron|they-Prs-Nom-P3~aux|be-Fin-Ind-Pres-P3 part|not adp|on pron|my-Prs-Gen-S1 noun|finger-Plur .
+%gra:	1|6|NSUBJ 2|6|COP 3|6|ADVMOD 4|6|CASE 5|6|NMOD-POSS 6|0|ROOT 7|6|PUNCT
+*INV:	no , not on your fingers .
+%mor:	intj|no cm|cm part|not adp|on pron|your-Prs-Gen-S2 noun|finger-Plur .
+%gra:	1|0|ROOT 2|6|PUNCT 3|6|ADVMOD 4|6|CASE 5|6|NMOD-POSS 6|1|PARATAXIS 7|1|PUNCT
+*CHI:	<I'm o(ff) pg> [//] I'm taking the pillows &~o off now .
+%mor:	pron|I-Prs-Nom-S1~aux|be-Fin-Ind-Pres-S1 verb|take-Part-Pres-S det|the-Def-Art noun|pillow-Plur-Acc adp|off adv|now .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|5|DET 5|3|OBJ 6|3|COMPOUND-PRT 7|3|ADVMOD 8|3|PUNCT
+*INV:	you can get the pillows off .
+%mor:	pron|you-Prs-Nom-S2 aux|can-Fin-S verb|get-Inf-S det|the-Def-Art noun|pillow-Plur-Acc adp|off .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|5|DET 5|3|OBJ 6|3|COMPOUND-PRT 7|3|PUNCT
+*CHI:	<they're two> [//] they're pillows , aren't they ?
+%mor:	pron|they-Prs-Nom-P3~aux|be-Fin-Ind-Pres-P3 noun|pillow-Plur cm|cm aux|be-Fin-Ind-Pres-P3~part|not pron|they-Prs-Nom-P3 ?
+%gra:	1|3|NSUBJ 2|3|COP 3|0|ROOT 4|5|PUNCT 5|3|PARATAXIS 6|5|ADVMOD 7|5|NSUBJ 8|3|PUNCT
+*INV:	they're pillows , uhhuh .
+%mor:	pron|they-Prs-Nom-P3~aux|be-Fin-Ind-Pres-P3 noun|pillow-Plur cm|cm intj|uhhuh .
+%gra:	1|3|NSUBJ 2|3|COP 3|0|ROOT 4|5|PUNCT 5|3|DISCOURSE 6|3|PUNCT
+*CHI:	one asleep [?] there .
+%mor:	num|one adj|asleep-S1 adv|there .
+%gra:	1|0|ROOT 2|1|AMOD 3|1|ADVMOD 4|1|PUNCT
+*INV:	uhhuh .
+%mor:	intj|uhhuh .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	one sleeps there .
+%mor:	pron|one-Prs-S3 verb|sleep-Fin-Ind-Pres-S3 adv|there .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|ADVMOD 4|2|PUNCT
+*INV:	one sleeps there ?
+%mor:	pron|one-Prs-S3 verb|sleep-Fin-Ind-Pres-S3 adv|there ?
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|ADVMOD 4|2|PUNCT
+*CHI:	that [/] that one can go there .
+%mor:	sconj|that pron|one-Prs-S3 aux|can-Fin-S verb|go-Inf-S adv|there .
+%gra:	1|4|MARK 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|4|ADVMOD 6|4|PUNCT
+*INV:	right .
+%mor:	adj|right-S1 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	xxx .
+*INV:	uhhuh .
+%mor:	intj|uhhuh .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	can [?] take the pillows off , can't I ?
+%mor:	aux|can-Fin-S verb|take-Inf-S det|the-Def-Art noun|pillow-Plur-Acc adp|off cm|cm aux|can-Fin-S~part|not pron|I-Prs-Nom-S1 ?
+%gra:	1|2|AUX 2|0|ROOT 3|4|DET 4|2|OBJ 5|2|COMPOUND-PRT 6|7|PUNCT 7|2|PARATAXIS 8|7|ADVMOD 9|7|OBJ 10|2|PUNCT
+*INV:	yes , you can take the pillows off .
+%mor:	intj|yes cm|cm pron|you-Prs-Nom-S2 aux|can-Fin-S verb|take-Inf-S det|the-Def-Art noun|pillow-Plur-Acc adp|off .
+%gra:	1|5|DISCOURSE 2|1|PUNCT 3|5|NSUBJ 4|5|AUX 5|0|ROOT 6|7|DET 7|5|OBJ 8|5|COMPOUND-PRT 9|5|PUNCT
+*CHI:	dat [: that] doe [: go] dere [: there] .
+%mor:	pron|that-Dem verb|go-Fin-Ind-Pres-P3 adv|there .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|ADVMOD 4|2|PUNCT
+*CHI:	isn't it .
+%mor:	aux|be-Fin-Ind-Pres-S3~part|not pron|it-Prs-Nom-S3 .
+%gra:	1|0|ROOT 2|1|ADVMOD 3|1|NSUBJ 4|1|PUNCT
+*INV:	uhhuh .
+%mor:	intj|uhhuh .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	it isn't .
+%mor:	pron|it-Prs-S3 aux|be-Fin-Ind-Pres-S3~part|not .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|ADVMOD 4|2|PUNCT
+*INV:	isn't it ?
+%mor:	aux|be-Fin-Ind-Pres-S3~part|not pron|it-Prs-Nom-S3 ?
+%gra:	1|0|ROOT 2|1|ADVMOD 3|1|NSUBJ 4|1|PUNCT
+*INV:	can't you get it off ?
+%mor:	aux|can-Fin-S~part|not pron|you-Prs-Nom-S2 verb|get-Inf-S pron|it-Prs-Acc-S3 adp|off ?
+%gra:	1|4|AUX 2|4|ADVMOD 3|4|NSUBJ 4|0|ROOT 5|4|OBJ 6|4|COMPOUND-PRT 7|4|PUNCT
+*INV:	one is on that side .
+%mor:	num|one aux|be-Fin-Ind-Pres-S3 adp|on det|that-Def-Dem-Sing noun|side .
+%gra:	1|5|NSUBJ 2|5|COP 3|5|CASE 4|5|DET 5|0|ROOT 6|5|PUNCT
+*INV:	and one's on the other side now .
+%mor:	cconj|and pron|one-Prs-S3~aux|be-Fin-Ind-Pres-S3 adp|on det|the-Def-Art adj|other-S1 noun|side adv|now .
+%gra:	1|7|CC 2|7|NSUBJ 3|7|COP 4|7|CASE 5|7|DET 6|7|AMOD 7|0|ROOT 8|7|ADVMOD 9|7|PUNCT
+*CHI:	<let the , all the> [//] does [?] the boy sleep that side ?
+%mor:	aux|do-Fin-Ind-Pres-S3 det|the-Def-Art noun|boy verb|sleep-Inf-S det|that-Def-Dem-Sing noun|side-Acc ?
+%gra:	1|4|AUX 2|3|DET 3|4|NSUBJ 4|0|ROOT 5|6|DET 6|4|OBJ 7|4|PUNCT
+*INV:	uhhuh .
+%mor:	intj|uhhuh .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	<want [?]> [/] want [?] to go and sleep this side .
+%mor:	verb|want-Fin-Imp-S part|to verb|go-Inf-S cconj|and verb|sleep-Inf-S det|this-Def-Dem-Sing noun|side-Acc .
+%gra:	1|0|ROOT 2|3|MARK 3|1|XCOMP 4|5|CC 5|3|CONJ 6|7|DET 7|5|OBJ 8|1|PUNCT
+*INV:	do they both sleep in the same bed ?
+%mor:	aux|do-Fin-Ind-Pres-P3 pron|they-Prs-Nom-P3 det|both-Def-Tot verb|sleep-Inf-S adp|in det|the-Def-Art adj|same-S1 noun|bed ?
+%gra:	1|4|AUX 2|4|NSUBJ 3|4|ADVMOD 4|0|ROOT 5|8|CASE 6|8|DET 7|8|AMOD 8|4|OBL 9|4|PUNCT
+*CHI:	I [/] I got a bunk bed .
+%mor:	pron|I-Prs-Nom-S1 verb|get-Fin-Ind-Past-S1-Irr det|a-Ind-Art noun|bunk noun|bed-Acc .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|5|DET 4|5|COMPOUND 5|2|OBJ 6|2|PUNCT
+*INV:	uhhuh .
+%mor:	intj|uhhuh .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	that's the cot for the baby .
+%mor:	pron|that-Dem~aux|be-Fin-Ind-Pres-S3 det|the-Def-Art noun|cot adp|for det|the-Def-Art noun|baby .
+%gra:	1|4|NSUBJ 2|4|COP 3|4|DET 4|0|ROOT 5|7|CASE 6|7|DET 7|4|NMOD 8|4|PUNCT
+*INV:	that's right .
+%mor:	pron|that-Dem~aux|be-Fin-Ind-Pres-S3 adj|right-S1 .
+%gra:	1|3|NSUBJ 2|3|COP 3|0|ROOT 4|3|PUNCT
+*INV:	it's a cot for the baby .
+%mor:	pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 det|a-Ind-Art noun|cot adp|for det|the-Def-Art noun|baby .
+%gra:	1|4|NSUBJ 2|4|COP 3|4|DET 4|0|ROOT 5|7|CASE 6|7|DET 7|4|NMOD 8|4|PUNCT
+*CHI:	xxx not got a cot for the baby .
+%mor:	part|not verb|get-Part-Past-S-Irr det|a-Ind-Art noun|cot-Acc adp|for det|the-Def-Art noun|baby .
+%gra:	1|2|ADVMOD 2|0|ROOT 3|4|DET 4|2|OBJ 5|7|CASE 6|7|DET 7|4|NMOD 8|2|PUNCT
+*INV:	you had a cot when you were a baby , didn't you ?
+%mor:	pron|you-Prs-Nom-S2 verb|have-Fin-Ind-Past-S2-Irr det|a-Ind-Art noun|cot-Acc adv|when pron|you-Prs-Nom-S2 aux|be-Fin-Ind-Past-S2-Irr det|a-Ind-Art noun|baby cm|cm aux|do-Fin-Ind-Past-S2-Irr~part|not pron|you-Prs-Nom-S2 ?
+%gra:	1|2|NSUBJ 2|0|ROOT 3|4|DET 4|2|OBJ 5|9|ADVMOD 6|9|NSUBJ 7|9|COP 8|9|DET 9|2|ADVCL 10|11|PUNCT 11|2|PARATAXIS 12|11|ADVMOD 13|11|OBJ 14|2|PUNCT
+*CHI:	I got a cot now .
+%mor:	pron|I-Prs-Nom-S1 verb|get-Fin-Ind-Past-S1-Irr det|a-Ind-Art noun|cot-Acc adv|now .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|4|DET 4|2|OBJ 5|2|ADVMOD 6|2|PUNCT
+*INV:	have you ?
+%mor:	verb|have-Fin-Imp-S2 pron|you-Prs-Acc-S2 ?
+%gra:	1|0|ROOT 2|1|OBJ 3|1|PUNCT
+*CHI:	and that's no xxx got another door .
+%mor:	cconj|and pron|that-Dem~aux|be-Fin-Ind-Pres-S3 adv|no verb|get-Part-Past-S-Irr det|another-Def-Ind noun|door-Acc .
+%gra:	1|5|CC 2|5|NSUBJ 3|5|AUX 4|5|ADVMOD 5|0|ROOT 6|7|DET 7|5|OBJ 8|5|PUNCT
+*INV:	that's another door .
+%mor:	pron|that-Dem~aux|be-Fin-Ind-Pres-S3 det|another-Def-Ind noun|door .
+%gra:	1|4|NSUBJ 2|4|COP 3|4|DET 4|0|ROOT 5|4|PUNCT
+*CHI:	for that door .
+%mor:	adp|for det|that-Def-Dem-Sing noun|door .
+%gra:	1|3|CASE 2|3|DET 3|0|ROOT 4|3|PUNCT
+*INV:	&-um .
+*CHI:	I take those off .
+%mor:	pron|I-Prs-Nom-S1 verb|take-Fin-Ind-Pres-S1 pron|that-Dem-P1 adp|off .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|OBJ 4|2|COMPOUND-PRT 5|2|PUNCT
+*INV:	yes .
+%mor:	intj|yes .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	that's a table .
+%mor:	pron|that-Dem~aux|be-Fin-Ind-Pres-S3 det|a-Ind-Art noun|table .
+%gra:	1|4|NSUBJ 2|4|COP 3|4|DET 4|0|ROOT 5|4|PUNCT
+*CHI:	&-um <don't> [?] take these off .
+%mor:	aux|do-Fin-Imp-S~part|not verb|take-Fin-Imp-S pron|this-Dem-P1 adp|off .
+%gra:	1|3|AUX 2|3|ADVMOD 3|0|ROOT 4|3|OBJ 5|3|COMPOUND-PRT 6|3|PUNCT
+*INV:	where does the table go ?
+%mor:	adv|where aux|do-Fin-Ind-Pres-S3 det|the-Def-Art noun|table verb|go-Inf-S ?
+%gra:	1|5|ADVMOD 2|5|AUX 3|4|DET 4|5|NSUBJ 5|0|ROOT 6|5|PUNCT
+*INV:	there ?
+%mor:	adv|there ?
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	these are for dinner are +...
+%mor:	pron|this-Dem-P1 aux|be-Fin-Ind-Pres-P3 adp|for noun|dinner aux|be-Fin-Ind-Pres-P3 +...
+%gra:	1|4|NSUBJ 2|4|COP 3|4|CASE 4|0|ROOT 5|4|PUNCT 6|4|PUNCT
+*CHI:	these are for dinner , aren't they ?
+%mor:	pron|this-Dem-P1 aux|be-Fin-Ind-Pres-P3 adp|for noun|dinner cm|cm aux|be-Fin-Ind-Pres-P3~part|not pron|they-Prs-Nom-P3 ?
+%gra:	1|4|NSUBJ 2|4|COP 3|4|CASE 4|0|ROOT 5|6|PUNCT 6|4|PARATAXIS 7|6|ADVMOD 8|6|NSUBJ 9|4|PUNCT
+*INV:	that's for dinner , yes .
+%mor:	pron|that-Dem~aux|be-Fin-Ind-Pres-S3 adp|for noun|dinner cm|cm intj|yes .
+%gra:	1|4|NSUBJ 2|4|COP 3|4|CASE 4|0|ROOT 5|6|PUNCT 6|4|DISCOURSE 7|4|PUNCT
+*CHI:	and these .
+%mor:	cconj|and pron|this-Dem-P1 .
+%gra:	1|2|CC 2|0|ROOT 3|2|PUNCT
+*CHI:	got [//] they got two chairs , aren't they ?
+%mor:	pron|they-Prs-Nom-P3 verb|get-Fin-Ind-Past-P3-Irr num|two noun|chair-Plur-Acc cm|cm aux|be-Fin-Ind-Pres-P3~part|not pron|they-Prs-Nom-P3 ?
+%gra:	1|2|NSUBJ 2|0|ROOT 3|4|NUMMOD 4|2|OBJ 5|6|PUNCT 6|2|PARATAXIS 7|6|ADVMOD 8|6|NSUBJ 9|2|PUNCT
+*INV:	uhhuh .
+%mor:	intj|uhhuh .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	that [/] that's go there for the +...
+%mor:	pron|that-Dem~aux|be-Fin-Ind-Pres-S3 verb|go-Inf-S adv|there adp|for det|the-Def-Art +...
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|3|ADVMOD 5|6|CASE 6|3|OBL 7|3|PUNCT
+*INV:	that [/] that +...
+%mor:	pron|that-Dem +...
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	they're for tea , aren't they ?
+%mor:	pron|they-Prs-Nom-P3~aux|be-Fin-Ind-Pres-P3 adp|for noun|tea cm|cm aux|be-Fin-Ind-Pres-P3~part|not pron|they-Prs-Nom-P3 ?
+%gra:	1|4|NSUBJ 2|4|COP 3|4|CASE 4|0|ROOT 5|6|PUNCT 6|4|PARATAXIS 7|6|ADVMOD 8|6|NSUBJ 9|4|PUNCT
+*INV:	they're for tea ?
+%mor:	pron|they-Prs-Nom-P3~aux|be-Fin-Ind-Pres-P3 adp|for noun|tea ?
+%gra:	1|4|NSUBJ 2|4|COP 3|4|CASE 4|0|ROOT 5|4|PUNCT
+*INV:	uhhuh .
+%mor:	intj|uhhuh .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	I hafta get .
+%mor:	pron|I-Prs-Nom-S1 aux|hafta-Fin-Ind-Pres-S1 verb|get-Inf-S .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|3|PUNCT
+*CHI:	xxx look .
+%mor:	verb|look-Fin-Imp-S .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	uhhuh .
+%mor:	intj|uhhuh .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	can [?] go to sleep now .
+%mor:	aux|can-Fin-S verb|go-Inf-S part|to noun|sleep adv|now .
+%gra:	1|2|AUX 2|0|ROOT 3|4|CASE 4|2|OBL 5|2|ADVMOD 6|2|PUNCT
+*INV:	is he going to sleep now ?
+%mor:	aux|be-Fin-Ind-Pres-S3 pron|he-Prs-Nom-S3 verb|go-Part-Pres-S part|to verb|sleep-Inf-S adv|now ?
+%gra:	1|3|AUX 2|3|NSUBJ 3|0|ROOT 4|5|MARK 5|3|XCOMP 6|5|ADVMOD 7|3|PUNCT
+*CHI:	<he is> [/] he is xxx <on the f> [//] on the bed .
+%mor:	pron|he-Prs-Nom-S3 aux|be-Fin-Ind-Pres-S3 adp|on det|the-Def-Art noun|bed .
+%gra:	1|5|NSUBJ 2|5|COP 3|5|CASE 4|5|DET 5|0|ROOT 6|5|PUNCT
+*INV:	uhhuh .
+%mor:	intj|uhhuh .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	<that , that bed , that , he's> [//] he's lying on like that .
+%mor:	pron|he-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 verb|lie-Part-Pres-S adp|on adp|like pron|that-Dem .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|3|ADVMOD 5|6|CASE 6|3|OBL 7|3|PUNCT
+*CHI:	he does like that .
+%mor:	pron|he-Prs-Nom-S3 aux|do-Fin-Ind-Pres-S3 verb|like-Inf-S pron|that-Dem .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|3|OBJ 5|3|PUNCT
+*INV:	he does , doesn't he ?
+%mor:	pron|he-Prs-Nom-S3 aux|do-Fin-Ind-Pres-S3 cm|cm aux|do-Fin-Ind-Pres-S3~part|not pron|he-Prs-Nom-S3 ?
+%gra:	1|2|NSUBJ 2|0|ROOT 3|4|PUNCT 4|2|CONJ 5|4|ADVMOD 6|4|NSUBJ 7|2|PUNCT
+*INV:	do you +/.
+%mor:	aux|do-Fin-Ind-Pres-S2 pron|you-Prs-Nom-S2 +/.
+%gra:	1|0|ROOT 2|1|NSUBJ 3|1|PUNCT
+*CHI:	my [/] my xxx .
+%mor:	pron|my-Prs-Gen-S1 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	do you do that ?
+%mor:	aux|do-Fin-Ind-Pres-S2 pron|you-Prs-Nom-S2 verb|do-Inf-S pron|that-Dem ?
+%gra:	1|3|AUX 2|3|NSUBJ 3|0|ROOT 4|3|OBJ 5|3|PUNCT
+*CHI:	that [/] that sleeps like this side now .
+%mor:	pron|that-Dem verb|sleep-Fin-Ind-Pres-S3 adp|like det|this-Def-Dem-Sing noun|side adv|now .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|5|CASE 4|5|DET 5|2|OBL 6|2|ADVMOD 7|2|PUNCT
+*INV:	uhhuh .
+%mor:	intj|uhhuh .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	<he's getting on his> [/] he's getting on his .
+%mor:	pron|he-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 verb|get-Part-Pres-S adp|on pron|his-Prs-S3 .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|3|COMPOUND-PRT 5|3|OBL 6|3|PUNCT
+*CHI:	<he's> [/] he asleep .
+%mor:	pron|he-Prs-Nom-S3 verb|asleep-Fin-Ind-Past-S3 .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|PUNCT
+*INV:	he's asleep now .
+%mor:	pron|he-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 adj|asleep-S1 adv|now .
+%gra:	1|3|NSUBJ 2|3|COP 3|0|ROOT 4|3|ADVMOD 5|3|PUNCT
+*CHI:	and then [?] this is a settee .
+%mor:	cconj|and adv|then pron|this-Dem-S1 aux|be-Fin-Ind-Pres-S3 det|a-Ind-Art noun|settee .
+%gra:	1|6|CC 2|6|ADVMOD 3|6|NSUBJ 4|6|COP 5|6|DET 6|0|ROOT 7|6|PUNCT
+*INV:	this is a settee , that's quite right .
+%mor:	pron|this-Dem-S1 aux|be-Fin-Ind-Pres-S3 det|a-Ind-Art noun|settee cm|cm pron|that-Dem~aux|be-Fin-Ind-Pres-S3 adv|quite adj|right-S1 .
+%gra:	1|4|NSUBJ 2|4|COP 3|4|DET 4|0|ROOT 5|9|PUNCT 6|9|NSUBJ 7|9|COP 8|9|ADVMOD 9|4|PARATAXIS 10|4|PUNCT
+*CHI:	like that .
+%mor:	adp|like pron|that-Dem .
+%gra:	1|2|CASE 2|0|ROOT 3|2|PUNCT
+*INV:	that's where the settee was before .
+%mor:	pron|that-Dem~aux|be-Fin-Ind-Pres-S3 adv|where det|the-Def-Art noun|settee aux|be-Fin-Ind-Past-S3-Irr adv|before .
+%gra:	1|3|NSUBJ 2|3|COP 3|0|ROOT 4|5|DET 5|6|NSUBJ 6|3|ADVCL-RELCL 7|3|ADVMOD 8|3|PUNCT
+*CHI:	that's go there on the settee .
+%mor:	pron|that-Dem~aux|be-Fin-Ind-Pres-S3 verb|go-Inf-S adv|there adp|on det|the-Def-Art noun|settee .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|3|ADVMOD 5|7|CASE 6|7|DET 7|3|OBL 8|3|PUNCT
+*INV:	uhhuh .
+%mor:	intj|uhhuh .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	that's a room .
+%mor:	pron|that-Dem~aux|be-Fin-Ind-Pres-S3 det|a-Ind-Art noun|room .
+%gra:	1|4|NSUBJ 2|4|COP 3|4|DET 4|0|ROOT 5|4|PUNCT
+*INV:	that's a room , isn't it ?
+%mor:	pron|that-Dem~aux|be-Fin-Ind-Pres-S3 det|a-Ind-Art noun|room cm|cm aux|be-Fin-Ind-Pres-S3~part|not pron|it-Prs-Nom-S3 ?
+%gra:	1|4|NSUBJ 2|4|COP 3|4|DET 4|0|ROOT 5|6|PUNCT 6|4|PARATAXIS 7|6|ADVMOD 8|6|NSUBJ 9|4|PUNCT
+*CHI:	<that , that , that> [/] that's a bedroom .
+%mor:	pron|that-Dem~aux|be-Fin-Ind-Pres-S3 det|a-Ind-Art noun|bedroom .
+%gra:	1|4|NSUBJ 2|4|COP 3|4|DET 4|0|ROOT 5|4|PUNCT
+*INV:	uhhuh , because the children sleep in there .
+%mor:	intj|uhhuh cm|cm sconj|because det|the-Def-Art noun|child-Plur verb|sleep-Fin-Ind-Pres-P3 adp|in adv|there .
+%gra:	1|6|DISCOURSE 2|1|PUNCT 3|6|MARK 4|5|DET 5|6|NSUBJ 6|0|ROOT 7|8|CASE 8|6|OBL 9|6|PUNCT
+*CHI:	that is children .
+%mor:	pron|that-Dem aux|be-Fin-Ind-Pres-S3 noun|child-Plur .
+%gra:	1|3|NSUBJ 2|3|COP 3|0|ROOT 4|3|PUNCT
+*INV:	uhhuh .
+%mor:	intj|uhhuh .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	it's another boy .
+%mor:	pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 det|another-Def-Ind noun|boy .
+%gra:	1|4|NSUBJ 2|4|COP 3|4|DET 4|0|ROOT 5|4|PUNCT
+*CHI:	where does this sleep ?
+%mor:	adv|where aux|do-Fin-Ind-Pres-S3 det|this-Def-Dem-Sing noun|sleep ?
+%gra:	1|2|ADVMOD 2|0|ROOT 3|4|DET 4|2|NSUBJ 5|2|PUNCT
+*INV:	probably xxx +...
+%mor:	adv|probably +...
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	could he sleep on the settee d(o) you think ?
+%mor:	aux|could-Fin-S pron|he-Prs-Nom-S3 verb|sleep-Inf-S adp|on det|the-Def-Art noun|settee aux|do-Fin-Ind-Pres-S2 pron|you-Prs-Nom-S2 verb|think-Inf-S ?
+%gra:	1|3|AUX 2|3|NSUBJ 3|9|CCOMP 4|6|CASE 5|6|DET 6|3|OBL 7|9|AUX 8|9|NSUBJ 9|0|ROOT 10|9|PUNCT
+*CHI:	uhhuh .
+%mor:	intj|uhhuh .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	or in the cot .
+%mor:	cconj|or adp|in det|the-Def-Art noun|cot .
+%gra:	1|4|CC 2|4|CASE 3|4|DET 4|0|ROOT 5|4|PUNCT
+*CHI:	or in the cot .
+%mor:	cconj|or adp|in det|the-Def-Art noun|cot .
+%gra:	1|4|CC 2|4|CASE 3|4|DET 4|0|ROOT 5|4|PUNCT
+*CHI:	he's a baby .
+%mor:	pron|he-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 det|a-Ind-Art noun|baby .
+%gra:	1|4|NSUBJ 2|4|COP 3|4|DET 4|0|ROOT 5|4|PUNCT
+*INV:	he's a baby , uhhuh .
+%mor:	pron|he-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 det|a-Ind-Art noun|baby cm|cm intj|uhhuh .
+%gra:	1|4|NSUBJ 2|4|COP 3|4|DET 4|0|ROOT 5|6|PUNCT 6|4|DISCOURSE 7|4|PUNCT
+*CHI:	xxx he [= doll] can get in [= the car] .
+%mor:	pron|he-Prs-Nom-S3 aux|can-Fin-S verb|get-Inf-S adv|in .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|3|ADVMOD 5|3|PUNCT
+*INV:	he goes in the cot .
+%mor:	pron|he-Prs-Nom-S3 verb|go-Fin-Ind-Pres-S3 adp|in det|the-Def-Art noun|cot .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|5|CASE 4|5|DET 5|2|OBL 6|2|PUNCT
+*CHI:	&-um he sleeps in there now .
+%mor:	pron|he-Prs-Nom-S3 verb|sleep-Fin-Ind-Pres-S3 adp|in adv|there adv|now .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|CASE 4|2|ADVMOD 5|2|ADVMOD 6|2|PUNCT
+*INV:	does he sleep on the roof now ?
+%sit:	telephone rings .
+%mor:	aux|do-Fin-Ind-Pres-S3 pron|he-Prs-Nom-S3 verb|sleep-Inf-S adp|on det|the-Def-Art noun|roof adv|now ?
+%gra:	1|3|AUX 2|3|NSUBJ 3|0|ROOT 4|6|CASE 5|6|DET 6|3|OBL 7|3|ADVMOD 8|3|PUNCT
+*CHI:	that's a room .
+%mor:	pron|that-Dem~aux|be-Fin-Ind-Pres-S3 det|a-Ind-Art noun|room .
+%gra:	1|4|NSUBJ 2|4|COP 3|4|DET 4|0|ROOT 5|4|PUNCT
+*INV:	that's a room ?
+%mor:	pron|that-Dem~aux|be-Fin-Ind-Pres-S3 det|a-Ind-Art noun|room ?
+%gra:	1|4|NSUBJ 2|4|COP 3|4|DET 4|0|ROOT 5|4|PUNCT
+*CHI:	<they , they> [/] they're flowers .
+%mor:	pron|they-Prs-Nom-P3~aux|be-Fin-Ind-Pres-P3 noun|flower-Plur .
+%gra:	1|3|NSUBJ 2|3|COP 3|0|ROOT 4|3|PUNCT
+*INV:	they're flowers , yes .
+%mor:	pron|they-Prs-Nom-P3~aux|be-Fin-Ind-Pres-P3 noun|flower-Plur cm|cm intj|yes .
+%gra:	1|3|NSUBJ 2|3|COP 3|0|ROOT 4|5|PUNCT 5|3|DISCOURSE 6|3|PUNCT
+*INV:	and that's another armchair , isn't it ?
+%mor:	cconj|and pron|that-Dem~aux|be-Fin-Ind-Pres-S3 det|another-Def-Ind noun|armchair cm|cm aux|be-Fin-Ind-Pres-S3~part|not pron|it-Prs-Nom-S3 ?
+%gra:	1|5|CC 2|5|NSUBJ 3|5|COP 4|5|DET 5|0|ROOT 6|7|PUNCT 7|5|PARATAXIS 8|7|ADVMOD 9|7|NSUBJ 10|5|PUNCT
+*CHI:	that one .
+%mor:	det|that-Def-Dem-Sing num|one .
+%gra:	1|2|DET 2|0|ROOT 3|2|PUNCT
+*CHI:	that .
+%mor:	pron|that-Dem .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	that's another little boy , isn't it ?
+%mor:	pron|that-Dem~aux|be-Fin-Ind-Pres-S3 det|another-Def-Ind adj|little-S1 noun|boy cm|cm aux|be-Fin-Ind-Pres-S3~part|not pron|it-Prs-Nom-S3 ?
+%gra:	1|5|NSUBJ 2|5|COP 3|5|DET 4|5|AMOD 5|0|ROOT 6|7|PUNCT 7|5|PARATAXIS 8|7|ADVMOD 9|7|NSUBJ 10|5|PUNCT
+*CHI:	&-um .
+*CHI:	that's sleeping in the cot .
+%mor:	pron|that-Dem~aux|be-Fin-Ind-Pres-S3 verb|sleep-Part-Pres-S adp|in det|the-Def-Art noun|cot .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|6|CASE 5|6|DET 6|3|OBL 7|3|PUNCT
+*INV:	that's sleeping in the cot , quite right .
+%mor:	pron|that-Dem~aux|be-Fin-Ind-Pres-S3 verb|sleep-Part-Pres-S adp|in det|the-Def-Art noun|cot cm|cm adv|quite adj|right-S1 .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|6|CASE 5|6|DET 6|3|OBL 7|9|PUNCT 8|9|ADVMOD 9|3|PARATAXIS 10|3|PUNCT
+*CHI:	he's a baby boy , these two are .
+%mor:	pron|he-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 det|a-Ind-Art noun|baby noun|boy cm|cm det|this-Def-Dem-Plur num|two aux|be-Fin-Ind-Pres-P3 .
+%gra:	1|5|NSUBJ 2|5|COP 3|5|DET 4|5|COMPOUND 5|0|ROOT 6|9|PUNCT 7|8|DET 8|9|NSUBJ 9|5|PARATAXIS 10|5|PUNCT
+*INV:	they're baby boys , yes .
+%mor:	pron|they-Prs-Nom-P3~aux|be-Fin-Ind-Pres-P3 noun|baby noun|boy-Plur cm|cm intj|yes .
+%gra:	1|4|NSUBJ 2|4|COP 3|4|COMPOUND 4|0|ROOT 5|6|PUNCT 6|4|DISCOURSE 7|4|PUNCT
+*CHI:	<these , these> [/] these two asleep .
+%mor:	det|this-Def-Dem-Plur num|two adj|asleep-S1 .
+%gra:	1|2|DET 2|3|NUMMOD 3|0|ROOT 4|3|PUNCT
+*INV:	yes , they're asleep .
+%mor:	intj|yes cm|cm pron|they-Prs-Nom-P3~aux|be-Fin-Ind-Pres-P3 adj|asleep-S1 .
+%gra:	1|5|DISCOURSE 2|1|PUNCT 3|5|NSUBJ 4|5|COP 5|0|ROOT 6|5|PUNCT
+*CHI:	that [//] they make noises , these two .
+%mor:	pron|they-Prs-Nom-P3 verb|make-Fin-Ind-Pres-P3 noun|noise-Plur-Acc cm|cm det|this-Def-Dem-Plur num|two .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|OBJ 4|6|PUNCT 5|6|DET 6|2|PARATAXIS 7|2|PUNCT
+*INV:	do they ?
+%mor:	aux|do-Fin-Ind-Pres-P3 pron|they-Prs-Nom-P3 ?
+%gra:	1|0|ROOT 2|1|NSUBJ 3|1|PUNCT
+*INV:	do you make noises when you sleep ?
+%mor:	aux|do-Fin-Ind-Pres-S2 pron|you-Prs-Nom-S2 verb|make-Inf-S noun|noise-Plur-Acc adv|when pron|you-Prs-Nom-S2 verb|sleep-Fin-Ind-Pres-S2 ?
+%gra:	1|3|AUX 2|3|NSUBJ 3|0|ROOT 4|3|OBJ 5|7|ADVMOD 6|7|NSUBJ 7|3|ADVCL 8|3|PUNCT
+*CHI:	mum [//] my drum [?] make a noise but like [/] like that .
+%mor:	pron|my-Prs-Gen-S1 noun|drum verb|make-Fin-Ind-Pres-S det|a-Ind-Art noun|noise-Acc cconj|but adp|like pron|that-Dem .
+%gra:	1|2|NMOD-POSS 2|3|NSUBJ 3|0|ROOT 4|5|DET 5|3|OBJ 6|8|CC 7|8|CASE 8|5|CONJ 9|3|PUNCT
+*INV:	your tummy makes a noise ?
+%mor:	pron|your-Prs-Gen-S2 noun|tummy verb|make-Fin-Ind-Pres-S3 det|a-Ind-Art noun|noise-Acc ?
+%gra:	1|2|NMOD-POSS 2|3|NSUBJ 3|0|ROOT 4|5|DET 5|3|OBJ 6|3|PUNCT
+*CHI:	that goes there .
+%mor:	pron|that-Dem verb|go-Fin-Ind-Pres-S3 adv|there .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|ADVMOD 4|2|PUNCT
+*CHI:	and another chair .
+%mor:	cconj|and det|another-Def-Ind noun|chair .
+%gra:	1|3|CC 2|3|DET 3|0|ROOT 4|3|PUNCT
+*INV:	that's another chair .
+%mor:	pron|that-Dem~aux|be-Fin-Ind-Pres-S3 det|another-Def-Ind noun|chair .
+%gra:	1|4|NSUBJ 2|4|COP 3|4|DET 4|0|ROOT 5|4|PUNCT
+*CHI:	where [/] where they go ?
+%mor:	adv|where pron|they-Prs-Nom-P3 verb|go-Fin-Ind-Pres-P3 ?
+%gra:	1|3|ADVMOD 2|3|NSUBJ 3|0|ROOT 4|3|PUNCT
+*INV:	they go with the other chairs I think .
+%mor:	pron|they-Prs-Nom-P3 verb|go-Fin-Ind-Pres-P3 adp|with det|the-Def-Art adj|other-S1 noun|chair-Plur pron|I-Prs-Nom-S1 verb|think-Fin-Ind-Pres-S1 .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|6|CASE 4|6|DET 5|6|AMOD 6|2|OBL 7|8|NSUBJ 8|6|ACL-RELCL 9|2|PUNCT
+*CHI:	that's quite right that .
+%mor:	pron|that-Dem~aux|be-Fin-Ind-Pres-S3 adv|quite adj|right-S1 pron|that-Dem .
+%gra:	1|4|NSUBJ 2|4|COP 3|4|ADVMOD 4|0|ROOT 5|4|ADVMOD 6|4|PUNCT
+*CHI:	they're quite right .
+%mor:	pron|they-Prs-Nom-P3~aux|be-Fin-Ind-Pres-P3 adv|quite adj|right-S1 .
+%gra:	1|4|NSUBJ 2|4|COP 3|4|ADVMOD 4|0|ROOT 5|4|PUNCT
+*INV:	they're quite right , aren't they ?
+%mor:	pron|they-Prs-Nom-P3~aux|be-Fin-Ind-Pres-P3 adv|quite adj|right-S1 cm|cm aux|be-Fin-Ind-Pres-P3~part|not pron|they-Prs-Nom-P3 ?
+%gra:	1|4|NSUBJ 2|4|COP 3|4|ADVMOD 4|0|ROOT 5|6|PUNCT 6|4|PARATAXIS 7|6|ADVMOD 8|6|NSUBJ 9|4|PUNCT
+*CHI:	<they're> [/] they're for plates washing up , aren't they ?
+%mor:	pron|they-Prs-Nom-P3~aux|be-Fin-Ind-Pres-P3 adp|for noun|plate-Plur verb|wash-Part-Pres-S adp|up cm|cm aux|be-Fin-Ind-Pres-P3~part|not pron|they-Prs-Nom-P3 ?
+%gra:	1|4|NSUBJ 2|4|COP 3|4|CASE 4|0|ROOT 5|4|ACL 6|5|COMPOUND-PRT 7|8|PUNCT 8|4|PARATAXIS 9|8|ADVMOD 10|8|NSUBJ 11|4|PUNCT
+*INV:	yes , they're for plates washing up .
+%mor:	intj|yes cm|cm pron|they-Prs-Nom-P3~aux|be-Fin-Ind-Pres-P3 adp|for noun|plate-Plur verb|wash-Part-Pres-S adp|up .
+%gra:	1|6|DISCOURSE 2|1|PUNCT 3|6|NSUBJ 4|6|COP 5|6|CASE 6|0|ROOT 7|6|ACL 8|7|COMPOUND-PRT 9|6|PUNCT
+*CHI:	that's go when it night [//] uptime@c there .
+%mor:	pron|that-Dem~aux|be-Fin-Ind-Pres-S3 verb|go-Inf-S adv|when pron|it-Prs-Nom-S3 verb|uptime-Fin-Ind-Pres-S adv|there .
+%gra:	1|3|NSUBJ 2|3|COP 3|0|ROOT 4|6|ADVMOD 5|6|NSUBJ 6|3|ADVCL 7|6|ADVMOD 8|3|PUNCT
+*INV:	&-um that goes in the bedroom next to the cot .
+%mor:	pron|that-Dem verb|go-Fin-Ind-Pres-S3 adp|in det|the-Def-Art noun|bedroom adv|next adp|to det|the-Def-Art noun|cot .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|5|CASE 4|5|DET 5|2|OBL 6|2|ADVMOD 7|9|CASE 8|9|DET 9|6|OBL 10|2|PUNCT
+*CHI:	that [/] that's a clock when [/] when it's uptime@c don't it ?
+%mor:	pron|that-Dem~aux|be-Fin-Ind-Pres-S3 det|a-Ind-Art noun|clock adv|when pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 noun|uptime aux|do-Fin-Imp-S~part|not pron|it-Prs-Nom-S3 ?
+%gra:	1|4|NSUBJ 2|4|COP 3|4|DET 4|0|ROOT 5|8|ADVMOD 6|8|NSUBJ 7|8|COP 8|9|ADVCL 9|4|ADVCL 10|9|ADVMOD 11|9|NSUBJ 12|4|PUNCT
+*INV:	when it's what time ?
+%mor:	adv|when pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 det|what-Def-Int noun|time ?
+%gra:	1|5|ADVMOD 2|5|NSUBJ 3|5|COP 4|5|DET 5|0|ROOT 6|5|PUNCT
+*CHI:	that [/] that's up .
+%mor:	pron|that-Dem~aux|be-Fin-Ind-Pres-S3 adv|up .
+%gra:	1|3|NSUBJ 2|3|COP 3|0|ROOT 4|3|PUNCT
+*CHI:	that [/] that says up@q .
+%mor:	pron|that-Dem verb|say-Fin-Ind-Pres-S3 adp|up .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|COMPOUND-PRT 4|2|PUNCT
+*INV:	uhhuh .
+%mor:	intj|uhhuh .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	there are some more people .
+%mor:	pron|there-Int-S1 verb|be-Fin-Ind-Pres-P3 det|some-Def-Ind adj|more-Cmp-S1 noun|person-Plur .
+%gra:	1|2|EXPL 2|0|ROOT 3|5|DET 4|5|AMOD 5|2|NSUBJ 6|2|PUNCT
+*CHI:	they don't sleep , don't they ?
+%mor:	pron|they-Prs-Nom-P3 aux|do-Fin-Ind-Pres-P3~part|not verb|sleep-Inf-S cm|cm aux|do-Fin-Ind-Pres-P3~part|not pron|they-Prs-Nom-P3 ?
+%gra:	1|4|NSUBJ 2|4|AUX 3|4|ADVMOD 4|0|ROOT 5|6|PUNCT 6|4|PARATAXIS 7|6|ADVMOD 8|6|NSUBJ 9|4|PUNCT
+*INV:	no , that's mummie and daddy .
+%mor:	intj|no cm|cm pron|that-Dem~aux|be-Fin-Ind-Pres-S3 noun|mummie cconj|and noun|daddy .
+%gra:	1|5|DISCOURSE 2|1|PUNCT 3|5|NSUBJ 4|5|COP 5|0|ROOT 6|7|CC 7|5|CONJ 8|5|PUNCT
+*CHI:	he was xxx look .
+%mor:	pron|he-Prs-Nom-S3 aux|be-Fin-Ind-Past-S3-Irr verb|look-Part-Past-S .
+%gra:	1|3|NSUBJ 2|3|AUX-PASS 3|0|ROOT 4|3|PUNCT
+*INV:	uhhuh .
+%mor:	intj|uhhuh .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	xxx over there with the cooking .
+%mor:	adv|over adv|there adp|with det|the-Def-Art noun|cooking-Ger .
+%gra:	1|2|ADVMOD 2|0|ROOT 3|5|CASE 4|5|DET 5|2|OBL 6|2|PUNCT
+*INV:	is she cooking ?
+%mor:	aux|be-Fin-Ind-Pres-S3 pron|she-Prs-Nom-S3 verb|cook-Part-Pres-S ?
+%gra:	1|3|COP 2|3|NSUBJ 3|0|ROOT 4|3|PUNCT
+*CHI:	<he's , my mummie's> [//] this is my mummie .
+%mor:	pron|this-Dem-S1 aux|be-Fin-Ind-Pres-S3 pron|my-Prs-Gen-S1 noun|mummie .
+%gra:	1|4|NSUBJ 2|4|COP 3|4|NMOD-POSS 4|0|ROOT 5|4|PUNCT
+*INV:	is that your mummie ?
+%mor:	aux|be-Fin-Ind-Pres-S3 sconj|that pron|your-Prs-Gen-S2 noun|mummie ?
+%gra:	1|0|ROOT 2|4|MARK 3|4|NMOD-POSS 4|1|NSUBJ 5|1|PUNCT
+*INV:	what is your mummie doing ?
+%mor:	pron|what-Int-S1 aux|be-Fin-Ind-Pres-S3 pron|your-Prs-Gen-S2 noun|mummie verb|do-Part-Pres-S ?
+%gra:	1|0|ROOT 2|1|COP 3|4|NMOD-POSS 4|5|NSUBJ 5|1|ACL 6|1|PUNCT
+*CHI:	my mummie's sleeping on the flowers .
+%mor:	pron|my-Prs-Gen-S1 noun|mummie~aux|be-Fin-Ind-Pres-S3 verb|sleep-Part-Pres-S adp|on det|the-Def-Art noun|flower-Plur .
+%gra:	1|2|NMOD-POSS 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|7|CASE 6|7|DET 7|4|OBL 8|4|PUNCT
+*INV:	is she sleeping on the flowers ?
+%mor:	aux|be-Fin-Ind-Pres-S3 pron|she-Prs-Nom-S3 verb|sleep-Part-Pres-S adp|on det|the-Def-Art noun|flower-Plur ?
+%gra:	1|3|AUX 2|3|NSUBJ 3|0|ROOT 4|6|CASE 5|6|DET 6|3|OBL 7|3|PUNCT
+*CHI:	what [?] about my daddy ?
+%mor:	pron|what-Int-S1 adp|about pron|my-Prs-Gen-S1 noun|daddy ?
+%gra:	1|0|ROOT 2|4|CASE 3|4|NMOD-POSS 4|1|OBL 5|1|PUNCT
+*INV:	is that your daddy ?
+%mor:	aux|be-Fin-Ind-Pres-S3 sconj|that pron|your-Prs-Gen-S2 noun|daddy ?
+%gra:	1|0|ROOT 2|4|MARK 3|4|NMOD-POSS 4|1|NSUBJ 5|1|PUNCT
+*CHI:	uhhuh .
+%mor:	intj|uhhuh .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	what is your daddy doing ?
+%mor:	pron|what-Int-S1 aux|be-Fin-Ind-Pres-S3 pron|your-Prs-Gen-S2 noun|daddy verb|do-Part-Pres-S ?
+%gra:	1|0|ROOT 2|1|COP 3|4|NMOD-POSS 4|5|NSUBJ 5|1|ACL-RELCL 6|1|PUNCT
+*CHI:	&-um .
+*CHI:	look at that .
+%mor:	verb|look-Fin-Imp-S adp|at pron|that-Dem .
+%gra:	1|0|ROOT 2|3|CASE 3|1|OBL 4|1|PUNCT
+*CHI:	look .
+%mor:	verb|look-Fin-Imp-S .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	like that .
+%mor:	adp|like pron|that-Dem .
+%gra:	1|2|CASE 2|0|ROOT 3|2|PUNCT
+*INV:	yes .
+%mor:	intj|yes .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	can wake [?] this up .
+%mor:	aux|can-Fin-S verb|wake-Inf-S pron|this-Dem-S1 adp|up .
+%gra:	1|2|AUX 2|0|ROOT 3|2|OBJ 4|2|COMPOUND-PRT 5|2|PUNCT
+*CHI:	he's got a jumper .
+%mor:	pron|he-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 verb|get-Part-Past-S-Irr det|a-Ind-Art noun|jumper-Acc .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|5|DET 5|3|OBJ 6|3|PUNCT
+*INV:	he's got a jumper , uhhuh .
+%mor:	pron|he-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 verb|get-Part-Past-S-Irr det|a-Ind-Art noun|jumper-Acc cm|cm intj|uhhuh .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|5|DET 5|3|OBJ 6|7|PUNCT 7|3|DISCOURSE 8|3|PUNCT
+*CHI:	he sleeps on the settee .
+%mor:	pron|he-Prs-Nom-S3 verb|sleep-Fin-Ind-Pres-S3 adp|on det|the-Def-Art noun|settee .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|5|CASE 4|5|DET 5|2|OBL 6|2|PUNCT
+*INV:	he sleeps on the settee , okay .
+%mor:	pron|he-Prs-Nom-S3 verb|sleep-Fin-Ind-Pres-S3 adp|on det|the-Def-Art noun|settee cm|cm intj|okay .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|5|CASE 4|5|DET 5|2|OBL 6|7|PUNCT 7|2|DISCOURSE 8|2|PUNCT
+*INV:	and your daddy +/.
+%mor:	cconj|and pron|your-Prs-Gen-S2 noun|daddy +/.
+%gra:	1|3|CC 2|3|NMOD-POSS 3|0|ROOT 4|3|PUNCT
+*CHI:	he [/] he sleeps on armchair .
+%mor:	pron|he-Prs-Nom-S3 verb|sleep-Fin-Ind-Pres-S3 adp|on noun|armchair .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|4|CASE 4|2|OBL 5|2|PUNCT
+*INV:	he sleeps on the armchair ?
+%mor:	pron|he-Prs-Nom-S3 verb|sleep-Fin-Ind-Pres-S3 adp|on det|the-Def-Art noun|armchair ?
+%gra:	1|2|NSUBJ 2|0|ROOT 3|5|CASE 4|5|DET 5|2|OBL 6|2|PUNCT
+*CHI:	and some more people .
+%mor:	cconj|and det|some-Def-Ind adj|more-Cmp-S1 noun|person-Plur .
+%gra:	1|4|CC 2|4|DET 3|4|AMOD 4|0|ROOT 5|4|PUNCT
+*INV:	yes .
+%mor:	intj|yes .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	he sleeps on the door .
+%mor:	pron|he-Prs-Nom-S3 verb|sleep-Fin-Ind-Pres-S3 adp|on det|the-Def-Art noun|door .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|5|CASE 4|5|DET 5|2|OBL 6|2|PUNCT
+*INV:	she sleeps on the door .
+%mor:	pron|she-Prs-Nom-S3 verb|sleep-Fin-Ind-Pres-S3 adp|on det|the-Def-Art noun|door .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|5|CASE 4|5|DET 5|2|OBL 6|2|PUNCT
+*INV:	who is that ?
+%mor:	pron|who-Int aux|be-Fin-Ind-Pres-S3 pron|that-Dem ?
+%gra:	1|3|NSUBJ 2|3|COP 3|0|ROOT 4|3|PUNCT
+*INV:	is that your mummie ?
+%mor:	aux|be-Fin-Ind-Pres-S3 sconj|that pron|your-Prs-Gen-S2 noun|mummie ?
+%gra:	1|0|ROOT 2|4|MARK 3|4|NMOD-POSS 4|1|NSUBJ 5|1|PUNCT
+*CHI:	he is my daddy .
+%mor:	pron|he-Prs-Nom-S3 aux|be-Fin-Ind-Pres-S3 pron|my-Prs-Gen-S1 noun|daddy .
+%gra:	1|4|NSUBJ 2|4|COP 3|4|NMOD-POSS 4|0|ROOT 5|4|PUNCT
+*INV:	&-um .
+*CHI:	<he's> [/] he sleeps on there .
+%mor:	pron|he-Prs-Nom-S3 verb|sleep-Fin-Ind-Pres-S3 adp|on adv|there .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|4|CASE 4|2|OBL 5|2|PUNCT
+*INV:	does he sleep on the table ?
+%mor:	aux|do-Fin-Ind-Pres-S3 pron|he-Prs-Nom-S3 verb|sleep-Inf-S adp|on det|the-Def-Art noun|table ?
+%gra:	1|3|AUX 2|3|NSUBJ 3|0|ROOT 4|6|CASE 5|6|DET 6|3|OBL 7|3|PUNCT
+*CHI:	and that's a window .
+%mor:	cconj|and pron|that-Dem~aux|be-Fin-Ind-Pres-S3 det|a-Ind-Art noun|window .
+%gra:	1|5|CC 2|5|NSUBJ 3|5|COP 4|5|DET 5|0|ROOT 6|5|PUNCT
+*INV:	that's a window , isn't it ?
+%mor:	pron|that-Dem~aux|be-Fin-Ind-Pres-S3 det|a-Ind-Art noun|window cm|cm aux|be-Fin-Ind-Pres-S3~part|not pron|it-Prs-Nom-S3 ?
+%gra:	1|4|NSUBJ 2|4|COP 3|4|DET 4|0|ROOT 5|6|PUNCT 6|4|PARATAXIS 7|6|ADVMOD 8|6|NSUBJ 9|4|PUNCT
+*INV:	where does the window go ?
+%mor:	adv|where aux|do-Fin-Ind-Pres-S3 det|the-Def-Art noun|window verb|go-Inf-S ?
+%gra:	1|5|ADVMOD 2|5|AUX 3|4|DET 4|5|NSUBJ 5|0|ROOT 6|5|PUNCT
+*CHI:	on there .
+%mor:	adp|on adv|there .
+%gra:	1|2|CASE 2|0|ROOT 3|2|PUNCT
+*INV:	on the roof ?
+%mor:	adp|on det|the-Def-Art noun|roof ?
+%gra:	1|3|CASE 2|3|DET 3|0|ROOT 4|3|PUNCT
+*CHI:	window always go on the roof .
+%mor:	noun|window adv|always verb|go-Fin-Imp-S adp|on det|the-Def-Art noun|roof .
+%gra:	1|3|NSUBJ 2|3|ADVMOD 3|0|ROOT 4|6|CASE 5|6|DET 6|3|OBL 7|3|PUNCT
+*INV:	do they ?
+%mor:	aux|do-Fin-Ind-Pres-P3 pron|they-Prs-Nom-P3 ?
+%gra:	1|0|ROOT 2|1|NSUBJ 3|1|PUNCT
+*INV:	yes .
+%mor:	intj|yes .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	&-um .
+*CHI:	xxx .
+*CHI:	that's go on [/] on that .
+%mor:	pron|that-Dem~aux|be-Fin-Ind-Pres-S3 verb|go-Inf-S adp|on pron|that-Dem .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|5|CASE 5|3|OBL 6|3|PUNCT
+*CHI:	<he's> [//] that's go on the door .
+%mor:	pron|that-Dem~aux|be-Fin-Ind-Pres-S3 verb|go-Inf-S adp|on det|the-Def-Art noun|door .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|6|CASE 5|6|DET 6|3|OBL 7|3|PUNCT
+*INV:	&-um .
+*INV:	the wardrobe goes on the door .
+%mor:	det|the-Def-Art noun|wardrobe verb|go-Fin-Ind-Pres-S3 adp|on det|the-Def-Art noun|door .
+%gra:	1|2|DET 2|3|NSUBJ 3|0|ROOT 4|6|CASE 5|6|DET 6|3|OBL 7|3|PUNCT
+*INV:	can the people get in then ?
+%mor:	aux|can-Fin-S det|the-Def-Art noun|person-Plur verb|get-Inf-S adp|in adv|then ?
+%gra:	1|4|AUX 2|3|DET 3|4|NSUBJ 4|0|ROOT 5|6|CASE 6|4|ADVMOD 7|4|PUNCT
+*CHI:	they're dressing up clothes for the [//] these .
+%mor:	pron|they-Prs-Nom-P3~aux|be-Fin-Ind-Pres-P3 verb|dress-Part-Pres-S adp|up noun|clothes-Ptan-Acc adp|for pron|this-Dem-P1 .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|3|COMPOUND-PRT 5|3|OBJ 6|7|CASE 7|3|OBL 8|3|PUNCT
+*INV:	&-um they're clothes for all these .
+%mor:	pron|they-Prs-Nom-P3~aux|be-Fin-Ind-Pres-P3 noun|clothes-Ptan adp|for det|all-Def-Tot pron|this-Dem-P1 .
+%gra:	1|3|NSUBJ 2|3|COP 3|0|ROOT 4|6|CASE 5|6|DET-PREDET 6|3|NMOD 7|3|PUNCT
+*INV:	oh dear .
+%mor:	intj|oh adj|dear-S1 .
+%gra:	1|2|DISCOURSE 2|0|ROOT 3|2|PUNCT
+*CHI:	and <they , they're for , they> [//] they're for these .
+%mor:	cconj|and pron|they-Prs-Nom-P3~aux|be-Fin-Ind-Pres-P3 adp|for pron|this-Dem-P1 .
+%gra:	1|5|CC 2|5|NSUBJ 3|5|COP 4|5|CASE 5|0|ROOT 6|5|PUNCT
+*INV:	&-um .
+*CHI:	crisp now .
+%mor:	adj|crisp-S1 adv|now .
+%gra:	1|0|ROOT 2|1|ADVMOD 3|1|PUNCT
+*INV:	you have another crisp now .
+%mor:	pron|you-Prs-Nom-S2 verb|have-Fin-Ind-Pres-S2 det|another-Def-Ind noun|crisp-Acc adv|now .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|4|DET 4|2|OBJ 5|2|ADVMOD 6|2|PUNCT
+*INV:	it's another little boy .
+%mor:	pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 det|another-Def-Ind adj|little-S1 noun|boy .
+%gra:	1|5|NSUBJ 2|5|COP 3|5|DET 4|5|AMOD 5|0|ROOT 6|5|PUNCT
+*CHI:	and that goes on there .
+%mor:	cconj|and pron|that-Dem verb|go-Fin-Ind-Pres-S3 adp|on adv|there .
+%gra:	1|3|CC 2|3|NSUBJ 3|0|ROOT 4|3|COMPOUND-PRT 5|3|ADVMOD 6|3|PUNCT
+*INV:	that goes on there ?
+%mor:	pron|that-Dem verb|go-Fin-Ind-Pres-S3 adp|on adv|there ?
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|COMPOUND-PRT 4|2|ADVMOD 5|2|PUNCT
+*CHI:	that doesn't stick , that boy .
+%mor:	pron|that-Dem aux|do-Fin-Ind-Pres-S3~part|not verb|stick-Inf-S cm|cm det|that-Def-Dem-Sing noun|boy .
+%gra:	1|4|NSUBJ 2|4|AUX 3|4|ADVMOD 4|0|ROOT 5|7|PUNCT 6|7|DET 7|4|PARATAXIS 8|4|PUNCT
+*CHI:	that [/] that's xxx .
+%mor:	pron|that-Dem~aux|be-Fin-Ind-Pres-S3 .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|PUNCT
+*INV:	that's what ?
+%mor:	pron|that-Dem~aux|be-Fin-Ind-Pres-S3 pron|what-Int-S1 ?
+%gra:	1|3|NSUBJ 2|3|COP 3|0|ROOT 4|3|PUNCT
+*INV:	what is that ?
+%mor:	pron|what-Int-S1 aux|be-Fin-Ind-Pres-S3 pron|that-Dem ?
+%gra:	1|0|ROOT 2|3|COP 3|1|NSUBJ 4|1|PUNCT
+*CHI:	that's go on there .
+%mor:	pron|that-Dem~aux|be-Fin-Ind-Pres-S3 verb|go-Inf-S adp|on adv|there .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|5|CASE 5|3|OBL 6|3|PUNCT
+*INV:	that goes on there .
+%mor:	pron|that-Dem verb|go-Fin-Ind-Pres-S3 adp|on adv|there .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|COMPOUND-PRT 4|2|ADVMOD 5|2|PUNCT
+*CHI:	for the pictures .
+%mor:	adp|for det|the-Def-Art noun|picture-Plur .
+%gra:	1|3|CASE 2|3|DET 3|0|ROOT 4|3|PUNCT
+*INV:	that's for the pictures , right .
+%mor:	pron|that-Dem~aux|be-Fin-Ind-Pres-S3 adp|for det|the-Def-Art noun|picture-Plur cm|cm adj|right-S1 .
+%gra:	1|5|NSUBJ 2|5|COP 3|5|CASE 4|5|DET 5|0|ROOT 6|7|PUNCT 7|5|DISCOURSE 8|5|PUNCT
+*CHI:	what dat [: that] hor [: for] ?
+%mor:	det|what-Def-Int pron|that-Dem adp|for ?
+%gra:	1|2|DET-PREDET 2|0|ROOT 3|2|NMOD 4|2|PUNCT
+*INV:	that was for the bicycle .
+%mor:	pron|that-Dem aux|be-Fin-Ind-Past-S3-Irr adp|for det|the-Def-Art noun|bicycle .
+%gra:	1|5|NSUBJ 2|5|COP 3|5|CASE 4|5|DET 5|0|ROOT 6|5|PUNCT
+*CHI:	that's a television .
+%mor:	pron|that-Dem~aux|be-Fin-Ind-Pres-S3 det|a-Ind-Art noun|television .
+%gra:	1|4|NSUBJ 2|4|COP 3|4|DET 4|0|ROOT 5|4|PUNCT
+*INV:	that's a television , you're quite right .
+%mor:	pron|that-Dem~aux|be-Fin-Ind-Pres-S3 det|a-Ind-Art noun|television cm|cm pron|you-Prs-Nom-S2~aux|be-Fin-Ind-Pres-S2 adv|quite adj|right-S1 .
+%gra:	1|4|NSUBJ 2|4|COP 3|4|DET 4|0|ROOT 5|9|PUNCT 6|9|NSUBJ 7|9|COP 8|9|ADVMOD 9|4|PARATAXIS 10|4|PUNCT
+*CHI:	that's go on to that side .
+%mor:	pron|that-Dem~aux|be-Fin-Ind-Pres-S3 verb|go-Inf-S adp|on adp|to det|that-Def-Dem-Sing noun|side .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|3|COMPOUND-PRT 5|7|CASE 6|7|DET 7|3|OBL 8|3|PUNCT
+*INV:	the television goes on the roof ?
+%mor:	det|the-Def-Art noun|television verb|go-Fin-Ind-Pres-S3 adp|on det|the-Def-Art noun|roof ?
+%gra:	1|2|DET 2|3|NSUBJ 3|0|ROOT 4|6|CASE 5|6|DET 6|3|OBL 7|3|PUNCT
+*CHI:	for the watch .
+%mor:	adp|for det|the-Def-Art noun|watch .
+%gra:	1|3|CASE 2|3|DET 3|0|ROOT 4|3|PUNCT
+*INV:	the watch .
+%mor:	det|the-Def-Art noun|watch .
+%gra:	1|2|DET 2|0|ROOT 3|2|PUNCT
+*CHI:	that's go there .
+%mor:	pron|that-Dem~aux|be-Fin-Ind-Pres-S3 verb|go-Inf-S adv|there .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|3|ADVMOD 5|3|PUNCT
+*INV:	uhhuh .
+%mor:	intj|uhhuh .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	that's go on the lion there .
+%mor:	pron|that-Dem~aux|be-Fin-Ind-Pres-S3 verb|go-Inf-S adp|on det|the-Def-Art noun|lion adv|there .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|6|CASE 5|6|DET 6|3|OBL 7|6|ADVMOD 8|3|PUNCT
+*INV:	on the lion ?
+%mor:	adp|on det|the-Def-Art noun|lion ?
+%gra:	1|3|CASE 2|3|DET 3|0|ROOT 4|3|PUNCT
+*CHI:	that's another flowers .
+%mor:	pron|that-Dem~aux|be-Fin-Ind-Pres-S3 det|another-Def-Ind noun|flower-Plur .
+%gra:	1|4|NSUBJ 2|4|COP 3|4|DET 4|0|ROOT 5|4|PUNCT
+*INV:	that's another flower .
+%mor:	pron|that-Dem~aux|be-Fin-Ind-Pres-S3 det|another-Def-Ind noun|flower .
+%gra:	1|4|NSUBJ 2|4|COP 3|4|DET 4|0|ROOT 5|4|PUNCT
+*CHI:	he sleeps on the flower , don't he ?
+%mor:	pron|he-Prs-Nom-S3 verb|sleep-Fin-Ind-Pres-S3 adp|on det|the-Def-Art noun|flower cm|cm aux|do-Fin-Ind-Pres-S3~part|not pron|he-Prs-Nom-S3 ?
+%gra:	1|2|NSUBJ 2|0|ROOT 3|5|CASE 4|5|DET 5|2|OBL 6|7|PUNCT 7|2|PARATAXIS 8|7|ADVMOD 9|7|NSUBJ 10|2|PUNCT
+*INV:	yes .
+%mor:	intj|yes .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	<that doesn't> [/] that doesn't stick , that bike does .
+%mor:	pron|that-Dem aux|do-Fin-Ind-Pres-S3~part|not verb|stick-Inf-S cm|cm det|that-Def-Dem-Sing noun|bike aux|do-Fin-Ind-Pres-S3 .
+%gra:	1|4|NSUBJ 2|4|AUX 3|4|ADVMOD 4|0|ROOT 5|8|PUNCT 6|7|DET 7|8|NSUBJ 8|4|PARATAXIS 9|4|PUNCT
+*INV:	uhhuh .
+%mor:	intj|uhhuh .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	<that , that's> [/] that's the bike's .
+%mor:	pron|that-Dem~aux|be-Fin-Ind-Pres-S3 det|the-Def-Art noun|bike~part|s .
+%gra:	1|4|NSUBJ 2|4|COP 3|4|DET 4|0|ROOT 5|4|CASE 6|4|PUNCT
+*INV:	that's for the bike , isn't it ?
+%mor:	pron|that-Dem~aux|be-Fin-Ind-Pres-S3 adp|for det|the-Def-Art noun|bike cm|cm aux|be-Fin-Ind-Pres-S3~part|not pron|it-Prs-Nom-S3 ?
+%gra:	1|5|NSUBJ 2|5|COP 3|5|CASE 4|5|DET 5|0|ROOT 6|7|PUNCT 7|5|PARATAXIS 8|7|ADVMOD 9|7|NSUBJ 10|5|PUNCT
+*CHI:	what is this for ?
+%mor:	pron|what-Int-S1 aux|be-Fin-Ind-Pres-S3 pron|this-Dem-S1 adp|for ?
+%gra:	1|0|ROOT 2|3|COP 3|1|NSUBJ 4|1|CASE 5|1|PUNCT
+*INV:	that's a little lamp .
+%mor:	pron|that-Dem~aux|be-Fin-Ind-Pres-S3 det|a-Ind-Art adj|little-S1 noun|lamp .
+%gra:	1|5|NSUBJ 2|5|COP 3|5|DET 4|5|AMOD 5|0|ROOT 6|5|PUNCT
+*CHI:	&-um .
+*CHI:	<it , it's in a> [/] it's in a pot , isn't it ?
+%mor:	pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 adp|in det|a-Ind-Art noun|pot cm|cm aux|be-Fin-Ind-Pres-S3~part|not pron|it-Prs-Nom-S3 ?
+%gra:	1|5|NSUBJ 2|5|COP 3|5|CASE 4|5|DET 5|0|ROOT 6|7|PUNCT 7|5|PARATAXIS 8|7|ADVMOD 9|7|NSUBJ 10|5|PUNCT
+*INV:	it's in a pot .
+%mor:	pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 adp|in det|a-Ind-Art noun|pot .
+%gra:	1|5|NSUBJ 2|5|COP 3|5|CASE 4|5|DET 5|0|ROOT 6|5|PUNCT
+*CHI:	xxx that goes .
+%mor:	pron|that-Dem verb|go-Fin-Ind-Pres-S3 .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|PUNCT
+*CHI:	that's go there .
+%mor:	pron|that-Dem~aux|be-Fin-Ind-Pres-S3 verb|go-Inf-S adv|there .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|3|ADVMOD 5|3|PUNCT
+*CHI:	I'm sticking on the ta [//] nother@n table now .
+%mor:	pron|I-Prs-Nom-S1~aux|be-Fin-Ind-Pres-S1 verb|stick-Part-Pres-S adp|on det|the-Def-Art adj|nother-S1 noun|table adv|now .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|7|CASE 5|7|DET 6|7|AMOD 7|3|OBL 8|3|ADVMOD 9|3|PUNCT
+*INV:	you're sticking on another table now .
+%mor:	pron|you-Prs-Nom-S2~aux|be-Fin-Ind-Pres-S2 verb|stick-Part-Pres-S adp|on det|another-Def-Ind noun|table adv|now .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|6|CASE 5|6|DET 6|3|OBL 7|3|ADVMOD 8|3|PUNCT
+*CHI:	<this is , these are> [/] these are big table , aren't they ?
+%mor:	pron|this-Dem-P1 aux|be-Fin-Ind-Pres-P3 adj|big-S1 noun|table cm|cm aux|be-Fin-Ind-Pres-P3~part|not pron|they-Prs-Nom-P3 ?
+%gra:	1|4|NSUBJ 2|4|COP 3|4|AMOD 4|0|ROOT 5|6|PUNCT 6|4|PARATAXIS 7|6|ADVMOD 8|6|NSUBJ 9|4|PUNCT
+*INV:	they're big tables , yes .
+%mor:	pron|they-Prs-Nom-P3~aux|be-Fin-Ind-Pres-P3 adj|big-S1 noun|table-Plur cm|cm intj|yes .
+%gra:	1|4|NSUBJ 2|4|COP 3|4|AMOD 4|0|ROOT 5|6|PUNCT 6|4|DISCOURSE 7|4|PUNCT
+*CHI:	the [/] these are the plates .
+%mor:	pron|this-Dem-P1 aux|be-Fin-Ind-Pres-P3 det|the-Def-Art noun|plate-Plur .
+%gra:	1|4|NSUBJ 2|4|COP 3|4|DET 4|0|ROOT 5|4|PUNCT
+*INV:	they are the plates .
+%mor:	pron|they-Prs-Nom-P3 aux|be-Fin-Ind-Pres-P3 det|the-Def-Art noun|plate-Plur .
+%gra:	1|4|NSUBJ 2|4|COP 3|4|DET 4|0|ROOT 5|4|PUNCT
+*CHI:	I'm getting these windows off .
+%mor:	pron|I-Prs-Nom-S1~aux|be-Fin-Ind-Pres-S1 verb|get-Part-Pres-S det|this-Def-Dem-Plur noun|window-Plur-Acc adp|off .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|5|DET 5|3|OBJ 6|3|COMPOUND-PRT 7|3|PUNCT
+*INV:	can you get them off ?
+%mor:	aux|can-Fin-S pron|you-Prs-Nom-S2 verb|get-Inf-S pron|they-Prs-Acc-P3 adp|off ?
+%gra:	1|3|AUX 2|3|NSUBJ 3|0|ROOT 4|3|OBJ 5|3|COMPOUND-PRT 6|3|PUNCT
+*CHI:	that one .
+%mor:	det|that-Def-Dem-Sing num|one .
+%gra:	1|2|DET 2|0|ROOT 3|2|PUNCT
+*CHI:	<that is , that , that> [/] that's go on that win +...
+%mor:	pron|that-Dem~aux|be-Fin-Ind-Pres-S3 verb|go-Inf-S adp|on det|that-Def-Dem-Sing noun|win +...
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|6|CASE 5|6|DET 6|3|OBL 7|3|PUNCT
+*INV:	on the door .
+%mor:	adp|on det|the-Def-Art noun|door .
+%gra:	1|3|CASE 2|3|DET 3|0|ROOT 4|3|PUNCT
+*CHI:	on the door .
+%mor:	adp|on det|the-Def-Art noun|door .
+%gra:	1|3|CASE 2|3|DET 3|0|ROOT 4|3|PUNCT
+*CHI:	that one .
+%mor:	det|that-Def-Dem-Sing num|one .
+%gra:	1|2|DET 2|0|ROOT 3|2|PUNCT
+*CHI:	I'm gonna xxx now .
+%mor:	pron|I-Prs-Nom-S1~aux|be-Fin-Ind-Pres-S1 adv|gonna adv|now .
+%gra:	1|4|NSUBJ 2|4|COP 3|4|ADVMOD 4|0|ROOT 5|4|PUNCT
+*INV:	uhhuh .
+%mor:	intj|uhhuh .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	look at this one .
+%mor:	verb|look-Fin-Imp-S adp|at det|this-Def-Dem-Sing noun|one .
+%gra:	1|0|ROOT 2|4|CASE 3|4|DET 4|1|OBL 5|1|PUNCT
+*INV:	uhhuh .
+%mor:	intj|uhhuh .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	that's go on the wardrobe .
+%mor:	pron|that-Dem~aux|be-Fin-Ind-Pres-S3 verb|go-Inf-S adp|on det|the-Def-Art noun|wardrobe .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|6|CASE 5|6|DET 6|3|OBL 7|3|PUNCT
+*INV:	does it go on the wardrobe ?
+%mor:	aux|do-Fin-Ind-Pres-S3 pron|it-Prs-Nom-S3 verb|go-Inf-S adp|on det|the-Def-Art noun|wardrobe ?
+%gra:	1|3|AUX 2|3|NSUBJ 3|0|ROOT 4|6|CASE 5|6|DET 6|3|OBL 7|3|PUNCT
+*CHI:	and another window .
+%mor:	cconj|and det|another-Def-Ind noun|window .
+%gra:	1|3|CC 2|3|DET 3|0|ROOT 4|3|PUNCT
+*INV:	there's another window , uhhuh .
+%mor:	pron|there-Int-S1~verb|be-Fin-Ind-Pres-S3 det|another-Def-Ind noun|window cm|cm intj|uhhuh .
+%gra:	1|2|EXPL 2|0|ROOT 3|4|DET 4|2|NSUBJ 5|6|PUNCT 6|2|DISCOURSE 7|2|PUNCT
+*CHI:	that one .
+%mor:	det|that-Def-Dem-Sing num|one .
+%gra:	1|2|DET 2|0|ROOT 3|2|PUNCT
+*INV:	uhhuh .
+%mor:	intj|uhhuh .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	that's go on the chair .
+%mor:	pron|that-Dem~aux|be-Fin-Ind-Pres-S3 verb|go-Inf-S adp|on det|the-Def-Art noun|chair .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|6|CASE 5|6|DET 6|3|OBL 7|3|PUNCT
+*INV:	the window goes on the chair ?
+%mor:	det|the-Def-Art noun|window verb|go-Fin-Ind-Pres-S3 adp|on det|the-Def-Art noun|chair ?
+%gra:	1|2|DET 2|3|NSUBJ 3|0|ROOT 4|6|CASE 5|6|DET 6|3|OBL 7|3|PUNCT
+*CHI:	that one's go on the daddy .
+%mor:	sconj|that pron|one-Prs-S3~aux|be-Fin-Ind-Pres-S3 verb|go-Inf-S adp|on det|the-Def-Art noun|daddy .
+%gra:	1|4|MARK 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|7|CASE 6|7|DET 7|4|OBL 8|4|PUNCT
+*CHI:	xxx .
+*CHI:	xxx .
+*CHI:	and the pan .
+%mor:	cconj|and det|the-Def-Art noun|pan .
+%gra:	1|3|CC 2|3|DET 3|0|ROOT 4|3|PUNCT
+*INV:	where does the pan go ?
+%mor:	adv|where aux|do-Fin-Ind-Pres-S3 det|the-Def-Art noun|pan verb|go-Inf-S ?
+%gra:	1|5|ADVMOD 2|5|AUX 3|4|DET 4|5|NSUBJ 5|0|ROOT 6|5|PUNCT
+*CHI:	xxx on the light .
+%mor:	adp|on det|the-Def-Art noun|light .
+%gra:	1|3|CASE 2|3|DET 3|0|ROOT 4|3|PUNCT
+*INV:	the pan goes on the light .
+%mor:	det|the-Def-Art noun|pan verb|go-Fin-Ind-Pres-S3 adp|on det|the-Def-Art noun|light .
+%gra:	1|2|DET 2|3|NSUBJ 3|0|ROOT 4|6|CASE 5|6|DET 6|3|OBL 7|3|PUNCT
+*CHI:	he's sleeping on the flower , that one is .
+%mor:	pron|he-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 verb|sleep-Part-Pres-S adp|on det|the-Def-Art noun|flower cm|cm sconj|that noun|one aux|be-Fin-Ind-Pres-S3 .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|6|CASE 5|6|DET 6|3|OBL 7|10|PUNCT 8|10|MARK 9|10|NSUBJ 10|3|PARATAXIS 11|3|PUNCT
+*INV:	that one's sleeping on the flower , right .
+%mor:	sconj|that pron|one-Prs-S3~aux|be-Fin-Ind-Pres-S3 verb|sleep-Part-Pres-S adp|on det|the-Def-Art noun|flower cm|cm adj|right-S1 .
+%gra:	1|4|MARK 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|7|CASE 6|7|DET 7|4|OBL 8|9|PUNCT 9|4|DISCOURSE 10|4|PUNCT
+*CHI:	<that's> [/] that's xxx .
+%mor:	pron|that-Dem~aux|be-Fin-Ind-Pres-S3 .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|PUNCT
+*CHI:	can do all of them , can't we ?
+%mor:	aux|can-Fin-S verb|do-Inf-S det|all-Def-Tot adp|of pron|they-Prs-Acc-P3 cm|cm aux|can-Fin-S~part|not pron|we-Prs-Nom-P1 ?
+%gra:	1|2|AUX 2|0|ROOT 3|2|OBJ 4|5|CASE 5|3|NMOD 6|7|PUNCT 7|2|PARATAXIS 8|7|ADVMOD 9|7|NSUBJ 10|2|PUNCT
+*INV:	we can do all of them , yes .
+%mor:	pron|we-Prs-Nom-P1 aux|can-Fin-S verb|do-Inf-S det|all-Def-Tot adp|of pron|they-Prs-Acc-P3 cm|cm intj|yes .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|3|OBJ 5|6|CASE 6|4|NMOD 7|8|PUNCT 8|3|DISCOURSE 9|3|PUNCT
+*CHI:	<and an> [//] this is another light .
+%mor:	pron|this-Dem-S1 aux|be-Fin-Ind-Pres-S3 det|another-Def-Ind noun|light .
+%gra:	1|4|NSUBJ 2|4|COP 3|4|DET 4|0|ROOT 5|4|PUNCT
+*INV:	yes .
+%mor:	intj|yes .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	that one .
+%mor:	det|that-Def-Dem-Sing num|one .
+%gra:	1|2|DET 2|0|ROOT 3|2|PUNCT
+*INV:	uhhuh .
+%mor:	intj|uhhuh .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	it's bendy , isn't he ?
+%mor:	pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 adj|bendy-S1 cm|cm aux|be-Fin-Ind-Pres-S3~part|not pron|he-Prs-Nom-S3 ?
+%gra:	1|3|NSUBJ 2|3|COP 3|0|ROOT 4|5|PUNCT 5|3|PARATAXIS 6|5|ADVMOD 7|5|NSUBJ 8|3|PUNCT
+*INV:	he's what ?
+%mor:	pron|he-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 pron|what-Int-S1 ?
+%gra:	1|3|NSUBJ 2|3|COP 3|0|ROOT 4|3|PUNCT
+*CHI:	that one's bendy .
+%mor:	sconj|that pron|one-Prs-S3~part|s noun|bendy .
+%gra:	1|4|MARK 2|4|NMOD-POSS 3|2|CASE 4|0|ROOT 5|4|PUNCT
+*INV:	it's bendy , yes .
+%mor:	pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 adj|bendy-S1 cm|cm intj|yes .
+%gra:	1|3|NSUBJ 2|3|COP 3|0|ROOT 4|5|PUNCT 5|3|DISCOURSE 6|3|PUNCT
+*CHI:	<that one , the , this is , that's go> [//] that one's go on the windows .
+%mor:	sconj|that pron|one-Prs-S3~aux|be-Fin-Ind-Pres-S3 verb|go-Inf-S adp|on det|the-Def-Art noun|window-Plur .
+%gra:	1|4|MARK 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|7|CASE 6|7|DET 7|4|OBL 8|4|PUNCT
+*CHI:	and that's a toilet .
+%mor:	cconj|and pron|that-Dem~aux|be-Fin-Ind-Pres-S3 det|a-Ind-Art noun|toilet .
+%gra:	1|5|CC 2|5|NSUBJ 3|5|COP 4|5|DET 5|0|ROOT 6|5|PUNCT
+*INV:	that's a toilet , isn't it ?
+%mor:	pron|that-Dem~aux|be-Fin-Ind-Pres-S3 det|a-Ind-Art noun|toilet cm|cm aux|be-Fin-Ind-Pres-S3~part|not pron|it-Prs-Nom-S3 ?
+%gra:	1|4|NSUBJ 2|4|COP 3|4|DET 4|0|ROOT 5|6|PUNCT 6|4|PARATAXIS 7|6|ADVMOD 8|6|NSUBJ 9|4|PUNCT
+*CHI:	xxx that .
+%mor:	pron|that-Dem .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	<that is> [//] these are flush ones .
+%mor:	pron|this-Dem-P1 aux|be-Fin-Ind-Pres-P3 noun|flush noun|one-Plur .
+%gra:	1|4|NSUBJ 2|4|COP 3|4|COMPOUND 4|0|ROOT 5|4|PUNCT
+*CHI:	these are flush .
+%mor:	pron|this-Dem-P1 aux|be-Fin-Ind-Pres-P3 adj|flush-S1 .
+%gra:	1|3|NSUBJ 2|3|COP 3|0|ROOT 4|3|PUNCT
+*INV:	uhhuh .
+%mor:	intj|uhhuh .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	that's go there , don't it ?
+%mor:	pron|that-Dem~aux|be-Fin-Ind-Pres-S3 verb|go-Inf-S adv|there cm|cm aux|do-Fin-Imp-S~part|not pron|it-Prs-Nom-S3 ?
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|3|ADVMOD 5|6|PUNCT 6|3|PARATAXIS 7|6|ADVMOD 8|6|NSUBJ 9|3|PUNCT
+*INV:	uhhuh .
+%mor:	intj|uhhuh .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	xxx that .
+%mor:	pron|that-Dem .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	that's a wash .
+%mor:	pron|that-Dem~aux|be-Fin-Ind-Pres-S3 det|a-Ind-Art noun|wash .
+%gra:	1|4|NSUBJ 2|4|COP 3|4|DET 4|0|ROOT 5|4|PUNCT
+*INV:	that's a wash , isn't it ?
+%mor:	pron|that-Dem~aux|be-Fin-Ind-Pres-S3 det|a-Ind-Art noun|wash cm|cm aux|be-Fin-Ind-Pres-S3~part|not pron|it-Prs-Nom-S3 ?
+%gra:	1|4|NSUBJ 2|4|COP 3|4|DET 4|0|ROOT 5|6|PUNCT 6|4|PARATAXIS 7|6|ADVMOD 8|6|NSUBJ 9|4|PUNCT
+*CHI:	&-um .
+*CHI:	that's go on that flo [/] flower [*] .
+%err:	slower = flower $PHO;
+%mor:	pron|that-Dem~aux|be-Fin-Ind-Pres-S3 verb|go-Inf-S adp|on det|that-Def-Dem-Sing noun|flower .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|6|CASE 5|6|DET 6|3|OBL 7|3|PUNCT
+*INV:	uhhuh .
+%mor:	intj|uhhuh .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	and what is that ?
+%mor:	cconj|and pron|what-Int-S1 aux|be-Fin-Ind-Pres-S3 pron|that-Dem ?
+%gra:	1|2|CC 2|0|ROOT 3|4|COP 4|2|NSUBJ 5|2|PUNCT
+*CHI:	&-um that's go in there .
+%mor:	pron|that-Dem~aux|be-Fin-Ind-Pres-S3 verb|go-Inf-S adp|in adv|there .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|5|CASE 5|3|OBL 6|3|PUNCT
+*INV:	uhhuh .
+%mor:	intj|uhhuh .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	and another one , look .
+%mor:	cconj|and det|another-Def-Ind noun|one cm|cm verb|look-Fin-Imp-S .
+%gra:	1|3|CC 2|3|DET 3|0|ROOT 4|5|PUNCT 5|3|PARATAXIS 6|3|PUNCT
+*INV:	yes , is another flower .
+%mor:	intj|yes cm|cm aux|be-Fin-Ind-Pres-S3 det|another-Def-Ind noun|flower .
+%gra:	1|5|DISCOURSE 2|1|PUNCT 3|5|COP 4|5|DET 5|0|ROOT 6|5|PUNCT
+*CHI:	xxx .
+*CHI:	that's go there .
+%mor:	pron|that-Dem~aux|be-Fin-Ind-Pres-S3 verb|go-Inf-S adv|there .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|3|ADVMOD 5|3|PUNCT
+*CHI:	I doing all of them , aren't I ?
+%mor:	pron|I-Prs-Nom-S1 verb|do-Part-Pres-S det|all-Def-Tot adp|of pron|they-Prs-Acc-P3 cm|cm aux|be-Fin-Ind-Pres-P1~part|not pron|I-Prs-Nom-S1 ?
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|OBJ 4|5|CASE 5|3|NMOD 6|2|PUNCT 7|2|PARATAXIS 8|7|ADVMOD 9|7|NSUBJ 10|2|PUNCT
+*INV:	yes , you're doing all of them .
+%mor:	intj|yes cm|cm pron|you-Prs-Nom-S2~aux|be-Fin-Ind-Pres-S2 verb|do-Part-Pres-S det|all-Def-Tot adp|of pron|they-Prs-Acc-P3 .
+%gra:	1|5|DISCOURSE 2|1|PUNCT 3|5|NSUBJ 4|5|AUX 5|0|ROOT 6|5|OBJ 7|8|CASE 8|6|NMOD 9|5|PUNCT
+*INV:	you're a clever little girl , aren't you ?
+%mor:	pron|you-Prs-Nom-S2~aux|be-Fin-Ind-Pres-S2 det|a-Ind-Art adj|clever-S1 adj|little-S1 noun|girl cm|cm aux|be-Fin-Ind-Pres-S2~part|not pron|you-Prs-Nom-S2 ?
+%gra:	1|6|NSUBJ 2|6|COP 3|6|DET 4|6|AMOD 5|6|AMOD 6|0|ROOT 7|8|PUNCT 8|6|PARATAXIS 9|8|ADVMOD 10|8|NSUBJ 11|6|PUNCT
+*CHI:	more now .
+%mor:	adj|more-Cmp-S1 adv|now .
+%gra:	1|2|ADVMOD 2|0|ROOT 3|2|PUNCT
+*INV:	no , we haven't got any more now .
+%mor:	intj|no cm|cm pron|we-Prs-Nom-P1 aux|have-Fin-Ind-Pres-P1~part|not verb|get-Part-Past-S-Irr det|any-Def-Ind adj|more-Cmp-S1 adv|now .
+%gra:	1|6|DISCOURSE 2|1|PUNCT 3|6|NSUBJ 4|6|AUX 5|6|ADVMOD 6|0|ROOT 7|8|DET 8|9|ADVMOD 9|6|ADVMOD 10|6|PUNCT
+*INV:	we hafta play another game now .
+%mor:	pron|we-Prs-Nom-P1 aux|hafta-Fin-Ind-Pres-P1 verb|play-Inf-S det|another-Def-Ind noun|game-Acc adv|now .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|5|DET 5|3|OBJ 6|3|ADVMOD 7|3|PUNCT
+*INV:	shall I show you another nice game now ?
+%mor:	aux|shall-Fin-S pron|I-Prs-Nom-S1 verb|show-Inf-S pron|you-Prs-Acc-S2 det|another-Def-Ind adj|nice-S1 noun|game-Acc adv|now ?
+%gra:	1|3|AUX 2|3|NSUBJ 3|0|ROOT 4|3|IOBJ 5|7|DET 6|7|AMOD 7|3|OBJ 8|3|ADVMOD 9|3|PUNCT
+*CHI:	uhhuh .
+%mor:	intj|uhhuh .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	do you want another crisp ?
+%mor:	aux|do-Fin-Ind-Pres-S2 pron|you-Prs-Nom-S2 verb|want-Inf-S det|another-Def-Ind noun|crisp-Acc ?
+%gra:	1|3|AUX 2|3|NSUBJ 3|0|ROOT 4|5|DET 5|3|OBJ 6|3|PUNCT
+*CHI:	uhhuh .
+%mor:	intj|uhhuh .
+%gra:	1|0|ROOT 2|1|PUNCT
+@Situation:	house game/constrained
+*CHI:	what that one for ?
+%mor:	det|what-Def-Int det|that-Def-Dem-Sing noun|one adp|for ?
+%gra:	1|3|DET-PREDET 2|3|DET 3|0|ROOT 4|3|NMOD 5|3|PUNCT
+*INV:	look , that's a house .
+%mor:	verb|look-Fin-Imp-S cm|cm pron|that-Dem~aux|be-Fin-Ind-Pres-S3 det|a-Ind-Art noun|house .
+%gra:	1|0|ROOT 2|6|PUNCT 3|6|NSUBJ 4|6|COP 5|6|DET 6|1|PARATAXIS 7|1|PUNCT
+*CHI:	xxx .
+*CHI:	where do these go ?
+%mor:	adv|where aux|do-Fin-Ind-Pres-P3 det|this-Def-Dem-Plur verb|go-Inf-S ?
+%gra:	1|4|ADVMOD 2|4|AUX 3|4|DET 4|0|ROOT 5|4|PUNCT
+*INV:	I'll show you in a minute .
+%mor:	pron|I-Prs-Nom-S1~aux|will-Fin-S verb|show-Inf-S pron|you-Prs-Acc-S2 adp|in det|a-Ind-Art noun|minute .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|3|IOBJ 5|7|CASE 6|7|DET 7|3|OBL 8|3|PUNCT
+*INV:	I'll show you how to play this game , Kirsty .
+%mor:	pron|I-Prs-Nom-S1~aux|will-Fin-S verb|show-Inf-S pron|you-Prs-Acc-S2 adv|how part|to verb|play-Inf-S det|this-Def-Dem-Sing noun|game-Acc cm|cm propn|Kirsty .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|3|IOBJ 5|3|OBJ 6|7|MARK 7|5|ACL 8|9|DET 9|7|OBJ 10|11|PUNCT 11|3|PARATAXIS 12|3|PUNCT
+*CHI:	where the other children go ?
+%mor:	adv|where det|the-Def-Art adj|other-S1 noun|child-Plur verb|go-Fin-Ind-Pres-P3 ?
+%gra:	1|5|ADVMOD 2|4|DET 3|4|AMOD 4|5|NSUBJ 5|0|ROOT 6|5|PUNCT
+*INV:	where the other children go ?
+%mor:	adv|where det|the-Def-Art adj|other-S1 noun|child-Plur verb|go-Fin-Ind-Pres-P3 ?
+%gra:	1|5|ADVMOD 2|4|DET 3|4|AMOD 4|5|NSUBJ 5|0|ROOT 6|5|PUNCT
+*INV:	I don't know .
+%mor:	pron|I-Prs-Nom-S1 aux|do-Fin-Ind-Pres-S1~part|not verb|know-Inf-S .
+%gra:	1|4|NSUBJ 2|4|AUX 3|4|ADVMOD 4|0|ROOT 5|4|PUNCT
+*CHI:	children here .
+%mor:	noun|child-Plur adv|here .
+%gra:	1|0|ROOT 2|1|ADVMOD 3|1|PUNCT
+*INV:	look , I'll show you the people now .
+%mor:	verb|look-Fin-Imp-S cm|cm pron|I-Prs-Nom-S1~aux|will-Fin-S verb|show-Inf-S pron|you-Prs-Acc-S2 det|the-Def-Art noun|person-Plur-Acc adv|now .
+%gra:	1|0|ROOT 2|5|PUNCT 3|5|NSUBJ 4|5|AUX 5|1|PARATAXIS 6|5|IOBJ 7|8|DET 8|5|OBJ 9|5|ADVMOD 10|1|PUNCT
+*INV:	and you hafta guess them , right ?
+%mor:	cconj|and pron|you-Prs-Nom-S2 aux|hafta-Fin-Ind-Pres-S2 verb|guess-Inf-S pron|they-Prs-Acc-P3 cm|cm adj|right-S1 ?
+%gra:	1|4|CC 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|4|OBJ 6|7|PUNCT 7|4|DISCOURSE 8|4|PUNCT
+*INV:	I show you some men first .
+%mor:	pron|I-Prs-Nom-S1 verb|show-Fin-Ind-Pres-S1 pron|you-Prs-Acc-S2 det|some-Def-Ind noun|man-Plur-Acc adv|first .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|IOBJ 4|5|DET 5|2|OBJ 6|2|ADVMOD 7|2|PUNCT
+*CHI:	<and that , and , and , that's> [//] that's the mummie .
+%mor:	pron|that-Dem~aux|be-Fin-Ind-Pres-S3 det|the-Def-Art noun|mummie .
+%gra:	1|4|NSUBJ 2|4|COP 3|4|DET 4|0|ROOT 5|4|PUNCT
+*INV:	that's the mummie , isn't she ?
+%mor:	pron|that-Dem~aux|be-Fin-Ind-Pres-S3 det|the-Def-Art noun|mummie cm|cm aux|be-Fin-Ind-Pres-S3~part|not pron|she-Prs-Nom-S3 ?
+%gra:	1|4|NSUBJ 2|4|COP 3|4|DET 4|0|ROOT 5|6|PUNCT 6|4|PARATAXIS 7|8|ADVMOD 8|6|NSUBJ 9|4|PUNCT
+*INV:	this man is carrying some milk bottles .
+%mor:	det|this-Def-Dem-Sing noun|man aux|be-Fin-Ind-Pres-S3 verb|carry-Part-Pres-S det|some-Def-Ind noun|milk noun|bottle-Plur-Acc .
+%gra:	1|2|DET 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|7|DET 6|7|COMPOUND 7|4|OBJ 8|4|PUNCT
+*INV:	this man has got a blue bag over his shoulder .
+%mor:	det|this-Def-Dem-Sing noun|man aux|have-Fin-Ind-Pres-S3 verb|get-Part-Past-S-Irr det|a-Ind-Art adj|blue-S1 noun|bag-Acc adp|over pron|his-Prs-Gen-S3 noun|shoulder .
+%gra:	1|2|DET 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|7|DET 6|7|AMOD 7|4|OBJ 8|10|CASE 9|10|NMOD-POSS 10|4|OBL 11|4|PUNCT
+*INV:	can you tell me which man you want ?
+%mor:	aux|can-Fin-S pron|you-Prs-Nom-S2 verb|tell-Inf-S pron|I-Prs-Acc-S1 det|which-Def-Int noun|man-Acc pron|you-Prs-Nom-S2 verb|want-Fin-Ind-Pres-S2 ?
+%gra:	1|3|AUX 2|3|NSUBJ 3|0|ROOT 4|3|IOBJ 5|6|DET 6|8|OBJ 7|8|NSUBJ 8|3|CCOMP 9|3|PUNCT
+*INV:	I'm hiding them .
+%mor:	pron|I-Prs-Nom-S1~aux|be-Fin-Ind-Pres-S1 verb|hide-Part-Pres-S pron|they-Prs-Acc-P3 .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|3|OBJ 5|3|PUNCT
+*CHI:	&-um blue one .
+%mor:	adj|blue-S1 noun|one .
+%gra:	1|2|AMOD 2|0|ROOT 3|2|PUNCT
+*INV:	right .
+%mor:	adj|right-S1 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	you can put him on here .
+%mor:	pron|you-Prs-Nom-S2 aux|can-Fin-S verb|put-Inf-S pron|he-Prs-Acc-S3 adp|on adv|here .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|3|OBJ 5|6|CASE 6|3|OBL 7|3|PUNCT
+*CHI:	xxx .
+*CHI:	that's go there .
+%mor:	pron|that-Dem~aux|be-Fin-Ind-Pres-S3 verb|go-Inf-S adv|there .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|3|ADVMOD 5|3|PUNCT
+*INV:	that's right .
+%mor:	pron|that-Dem~aux|be-Fin-Ind-Pres-S3 adj|right-S1 .
+%gra:	1|3|NSUBJ 2|3|COP 3|0|ROOT 4|3|PUNCT
+*CHI:	he's going in the house now .
+%mor:	pron|he-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 verb|go-Part-Pres-S adp|in det|the-Def-Art noun|house adv|now .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|6|CASE 5|6|DET 6|3|OBL 7|3|ADVMOD 8|3|PUNCT
+*INV:	he's going in the house , isn't he ?
+%mor:	pron|he-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 verb|go-Part-Pres-S adp|in det|the-Def-Art noun|house cm|cm aux|be-Fin-Ind-Pres-S3~part|not pron|he-Prs-Nom-S3 ?
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|6|CASE 5|6|DET 6|3|OBL 7|8|PUNCT 8|3|PARATAXIS 9|8|ADVMOD 10|8|NSUBJ 11|3|PUNCT
+*CHI:	he's knock on the door first .
+%mor:	pron|he-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 verb|knock-Inf-S adp|on det|the-Def-Art noun|door adv|first .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|6|CASE 5|6|DET 6|3|OBL 7|3|ADVMOD 8|3|PUNCT
+*INV:	dock [: knock] dock [: knock] .
+%mor:	verb|knock-Fin-Imp-S noun|knock-Acc .
+%gra:	1|0|ROOT 2|1|OBJ 3|1|PUNCT
+*CHI:	&-um .
+*CHI:	can I come in ?
+%mor:	aux|can-Fin-S pron|I-Prs-Nom-S1 verb|come-Inf-S adp|in ?
+%gra:	1|3|AUX 2|3|NSUBJ 3|0|ROOT 4|3|ADVMOD 5|3|PUNCT
+*CHI:	no .
+%mor:	intj|no .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	he says no@q , that man .
+%mor:	pron|he-Prs-Nom-S3 verb|say-Fin-Ind-Pres-S3 intj|no cm|cm det|that-Def-Dem-Sing noun|man .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|CCOMP 4|6|PUNCT 5|6|DET 6|2|CCOMP 7|2|PUNCT
+*INV:	that's not nice of him to say no@q .
+%mor:	pron|that-Dem~aux|be-Fin-Ind-Pres-S3 part|not adj|nice-S1 adp|of pron|he-Prs-Acc-S3 part|to verb|say-Inf-S intj|no .
+%gra:	1|4|NSUBJ 2|4|COP 3|4|ADVMOD 4|0|ROOT 5|6|CASE 6|4|OBL 7|8|MARK 8|4|CSUBJ 9|8|OBJ 10|4|PUNCT
+*CHI:	I want that man now .
+%mor:	pron|I-Prs-Nom-S1 verb|want-Fin-Ind-Pres-S1 det|that-Def-Dem-Sing noun|man-Acc adv|now .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|4|DET 4|2|OBJ 5|2|ADVMOD 6|2|PUNCT
+*INV:	right .
+%mor:	adj|right-S1 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	which other man do we have here ?
+%mor:	det|which-Def-Int adj|other-S1 noun|man-Acc aux|do-Fin-Ind-Pres-P1 pron|we-Prs-Nom-P1 verb|have-Inf-S adv|here ?
+%gra:	1|3|DET 2|3|AMOD 3|6|OBJ 4|6|AUX 5|6|NSUBJ 6|0|ROOT 7|6|ADVMOD 8|6|PUNCT
+*INV:	which other one do you wanna have ?
+%mor:	det|which-Def-Int adj|other-S1 noun|one-Acc aux|do-Fin-Ind-Pres-S2 pron|you-Prs-Nom-S2 verb|wanna-Inf-S verb|have-Inf-S ?
+%gra:	1|3|DET 2|3|AMOD 3|6|OBJ 4|6|AUX 5|6|NSUBJ 6|0|ROOT 7|6|XCOMP 8|6|PUNCT
+*INV:	Kirsty ?
+%mor:	propn|Kirsty ?
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	<I want> [/] I want that one .
+%mor:	pron|I-Prs-Nom-S1 verb|want-Fin-Ind-Pres-S1 det|that-Def-Dem-Sing noun|one-Acc .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|4|DET 4|2|OBJ 5|2|PUNCT
+*INV:	which one is he ?
+%mor:	det|which-Def-Int noun|one aux|be-Fin-Ind-Pres-S3 pron|he-Prs-Nom-S3 ?
+%gra:	1|2|DET 2|4|NSUBJ 3|4|COP 4|0|ROOT 5|4|PUNCT
+*CHI:	milk one .
+%mor:	noun|milk num|one .
+%gra:	1|0|ROOT 2|1|FLAT 3|1|PUNCT
+*INV:	the milk one , that's right .
+%mor:	det|the-Def-Art noun|milk noun|one cm|cm pron|that-Dem~aux|be-Fin-Ind-Pres-S3 adj|right-S1 .
+%gra:	1|3|DET 2|3|COMPOUND 3|0|ROOT 4|7|PUNCT 5|7|NSUBJ 6|7|COP 7|3|PARATAXIS 8|3|PUNCT
+*CHI:	he like [?] to go in there .
+%mor:	pron|he-Prs-Nom-S3 verb|like-Fin-Ind-Pres-S part|to verb|go-Inf-S adp|in adv|there .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|4|MARK 4|2|XCOMP 5|6|CASE 6|4|OBL 7|2|PUNCT
+*INV:	he wants to go in there , doesn't he ?
+%mor:	pron|he-Prs-Nom-S3 verb|want-Fin-Ind-Pres-S3 part|to verb|go-Inf-S adp|in adv|there cm|cm aux|do-Fin-Ind-Pres-S3~part|not pron|he-Prs-Nom-S3 ?
+%gra:	1|2|NSUBJ 2|0|ROOT 3|4|MARK 4|2|XCOMP 5|6|CASE 6|4|ADVMOD 7|8|PUNCT 8|2|PARATAXIS 9|8|ADVMOD 10|8|NSUBJ 11|2|PUNCT
+*CHI:	he's carrying the milk there in his hand .
+%mor:	pron|he-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 verb|carry-Part-Pres-S det|the-Def-Art noun|milk-Acc adv|there adp|in pron|his-Prs-Gen-S3 noun|hand .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|5|DET 5|3|OBJ 6|3|ADVMOD 7|9|CASE 8|9|NMOD-POSS 9|3|OBL 10|3|PUNCT
+*INV:	where does the postman go .
+%mor:	adv|where aux|do-Fin-Ind-Pres-S3 det|the-Def-Art noun|postman verb|go-Inf-S .
+%gra:	1|5|ADVMOD 2|5|AUX 3|4|DET 4|5|NSUBJ 5|0|ROOT 6|5|PUNCT
+*CHI:	like there .
+%mor:	intj|like adv|there .
+%gra:	1|2|DISCOURSE 2|0|ROOT 3|2|PUNCT
+*INV:	look , they can stand up .
+%mor:	verb|look-Fin-Imp-S cm|cm pron|they-Prs-Nom-P3 aux|can-Fin-S verb|stand-Inf-S adp|up .
+%gra:	1|0|ROOT 2|5|PUNCT 3|5|NSUBJ 4|5|AUX 5|1|PARATAXIS 6|5|COMPOUND-PRT 7|1|PUNCT
+*CHI:	I get them [?] off first .
+%mor:	pron|I-Prs-Nom-S1 verb|get-Fin-Ind-Pres-S1 pron|they-Prs-Acc-P3 adp|off adv|first .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|OBJ 4|2|COMPOUND-PRT 5|2|ADVMOD 6|2|PUNCT
+*CHI:	xxx there .
+%mor:	adv|there .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	look , here we've got a milk bottle .
+%mor:	verb|look-Fin-Imp-S cm|cm adv|here pron|we-Prs-Nom-P1~aux|have-Fin-Ind-Pres-P1 verb|get-Part-Past-S-Irr det|a-Ind-Art noun|milk noun|bottle-Acc .
+%gra:	1|0|ROOT 2|3|PUNCT 3|6|ADVMOD 4|6|NSUBJ 5|6|AUX 6|1|PARATAXIS 7|9|DET 8|9|COMPOUND 9|6|OBJ 10|1|PUNCT
+*CHI:	where's that go ?
+%mor:	adv|where~aux|be-Fin-Ind-Pres-S3 det|that-Def-Dem-Sing noun|go ?
+%gra:	1|0|ROOT 2|1|COP 3|4|DET 4|1|NSUBJ 5|1|PUNCT
+*INV:	where does the milkman put the milk ?
+%mor:	adv|where aux|do-Fin-Ind-Pres-S3 det|the-Def-Art noun|milkman verb|put-Inf-S det|the-Def-Art noun|milk-Acc ?
+%gra:	1|5|ADVMOD 2|5|AUX 3|4|DET 4|5|NSUBJ 5|0|ROOT 6|7|DET 7|5|OBJ 8|5|PUNCT
+*CHI:	there .
+%mor:	adv|there .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	right .
+%mor:	adj|right-S1 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	that's go there .
+%mor:	pron|that-Dem~aux|be-Fin-Ind-Pres-S3 verb|go-Inf-S adv|there .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|3|ADVMOD 5|3|PUNCT
+*INV:	that's right .
+%mor:	pron|that-Dem~aux|be-Fin-Ind-Pres-S3 adj|right-S1 .
+%gra:	1|3|NSUBJ 2|3|COP 3|0|ROOT 4|3|PUNCT
+*INV:	now , Kirsty , I show you some other men .
+%mor:	adv|now cm|cm propn|Kirsty cm|cm pron|I-Prs-Nom-S1 verb|show-Fin-Ind-Pres-S1 pron|you-Prs-Acc-S2 det|some-Def-Ind adj|other-S1 noun|man-Plur-Acc .
+%gra:	1|6|ADVMOD 2|1|PUNCT 3|6|VOCATIVE 4|3|PUNCT 5|6|NSUBJ 6|0|ROOT 7|6|IOBJ 8|10|DET 9|10|AMOD 10|6|OBJ 11|6|PUNCT
+*INV:	this is a man that's kneeling on the floor .
+%mor:	pron|this-Dem-S1 aux|be-Fin-Ind-Pres-S3 det|a-Ind-Art noun|man pron|that-Rel~aux|be-Fin-Ind-Pres-S3 verb|kneel-Part-Pres-S adp|on det|the-Def-Art noun|floor .
+%gra:	1|4|NSUBJ 2|4|COP 3|4|DET 4|0|ROOT 5|7|NSUBJ 6|7|AUX 7|4|ACL-RELCL 8|10|CASE 9|10|DET 10|7|OBL 11|4|PUNCT
+*INV:	this man has got a brown suit on .
+%mor:	det|this-Def-Dem-Sing noun|man aux|have-Fin-Ind-Pres-S3 verb|get-Part-Past-S-Irr det|a-Ind-Art adj|brown-S1 noun|suit-Acc adp|on .
+%gra:	1|2|DET 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|7|DET 6|7|AMOD 7|4|OBJ 8|4|ADVMOD 9|4|PUNCT
+*INV:	which one do you want ?
+%mor:	det|which-Def-Int noun|one-Acc aux|do-Fin-Ind-Pres-S2 pron|you-Prs-Nom-S2 verb|want-Inf-S ?
+%gra:	1|2|DET 2|5|OBJ 3|5|AUX 4|5|NSUBJ 5|0|ROOT 6|5|PUNCT
+*CHI:	&-um .
+*INV:	huh ?
+%mor:	intj|huh ?
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	which one ?
+%mor:	det|which-Def-Int noun|one ?
+%gra:	1|2|DET 2|0|ROOT 3|2|PUNCT
+*CHI:	with the suit on it .
+%mor:	adp|with det|the-Def-Art noun|suit adp|on pron|it-Prs-Acc-S3 .
+%gra:	1|3|CASE 2|3|DET 3|0|ROOT 4|5|CASE 5|3|NMOD 6|3|PUNCT
+*INV:	uhhuh .
+%mor:	intj|uhhuh .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	that's there .
+%mor:	pron|that-Dem~aux|be-Fin-Ind-Pres-S3 adv|there .
+%gra:	1|3|NSUBJ 2|3|COP 3|0|ROOT 4|3|PUNCT
+*CHI:	that's go there .
+%mor:	pron|that-Dem~aux|be-Fin-Ind-Pres-S3 verb|go-Inf-S adv|there .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|3|ADVMOD 5|3|PUNCT
+*INV:	right .
+%mor:	adj|right-S1 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	I want (.) that one .
+%mor:	pron|I-Prs-Nom-S1 verb|want-Fin-Ind-Pres-S1 det|that-Def-Dem-Sing noun|one-Acc .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|4|DET 4|2|OBJ 5|2|PUNCT
+*INV:	which one is he ?
+%mor:	det|which-Def-Int noun|one aux|be-Fin-Ind-Pres-S3 pron|he-Prs-Nom-S3 ?
+%gra:	1|2|DET 2|4|NSUBJ 3|4|COP 4|0|ROOT 5|4|PUNCT
+*CHI:	on [/] on his shoulders .
+%mor:	adp|on pron|his-Prs-Gen-S3 noun|shoulder-Plur .
+%gra:	1|3|CASE 2|3|NMOD-POSS 3|0|ROOT 4|3|PUNCT
+*INV:	pardon ?
+%mor:	noun|pardon ?
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	like that .
+%mor:	adp|like pron|that-Dem .
+%gra:	1|2|CASE 2|0|ROOT 3|2|PUNCT
+*CHI:	dat [: that] doe [: go] dere [: there] .
+%mor:	pron|that-Dem verb|go-Fin-Ind-Pres-P3 adv|there .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|ADVMOD 4|2|PUNCT
+*INV:	this lady is sweeping the floor .
+%mor:	det|this-Def-Dem-Sing noun|lady aux|be-Fin-Ind-Pres-S3 verb|sweep-Part-Pres-S det|the-Def-Art noun|floor-Acc .
+%gra:	1|2|DET 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|6|DET 6|4|OBJ 7|4|PUNCT
+*INV:	this lady is holding a baby .
+%mor:	det|this-Def-Dem-Sing noun|lady aux|be-Fin-Ind-Pres-S3 verb|hold-Part-Pres-S det|a-Ind-Art noun|baby-Acc .
+%gra:	1|2|DET 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|6|DET 6|4|OBJ 7|4|PUNCT
+*INV:	this is the lady with the green coat on .
+%mor:	pron|this-Dem-S1 aux|be-Fin-Ind-Pres-S3 det|the-Def-Art noun|lady adp|with det|the-Def-Art adj|green-S1 noun|coat adp|on .
+%gra:	1|4|NSUBJ 2|4|COP 3|4|DET 4|0|ROOT 5|8|CASE 6|8|DET 7|8|AMOD 8|4|NMOD 9|4|NMOD 10|4|PUNCT
+*INV:	which lady do you want ?
+%mor:	det|which-Def-Int noun|lady-Acc aux|do-Fin-Ind-Pres-S2 pron|you-Prs-Nom-S2 verb|want-Inf-S ?
+%gra:	1|2|DET 2|5|OBJ 3|5|AUX 4|5|NSUBJ 5|0|ROOT 6|5|PUNCT
+*CHI:	&-um green coat on with it .
+%mor:	adj|green-S1 noun|coat adp|on adp|with pron|it-Prs-Acc-S3 .
+%gra:	1|2|AMOD 2|0|ROOT 3|2|ADVMOD 4|5|CASE 5|2|NMOD 6|2|PUNCT
+*CHI:	goes there .
+%mor:	verb|go-Fin-Ind-Pres-S3 adv|there .
+%gra:	1|0|ROOT 2|1|ADVMOD 3|1|PUNCT
+*CHI:	I want +...
+%mor:	pron|I-Prs-Nom-S1 verb|want-Fin-Ind-Pres-S1 +...
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|PUNCT
+*INV:	which other one ?
+%mor:	det|which-Def-Int adj|other-S1 noun|one ?
+%gra:	1|3|DET 2|3|AMOD 3|0|ROOT 4|3|PUNCT
+*CHI:	one is sweeping .
+%mor:	num|one aux|be-Fin-Ind-Pres-S3 verb|sweep-Part-Pres-S .
+%gra:	1|3|NSUBJ 2|3|COP 3|0|ROOT 4|3|PUNCT
+*CHI:	that's go there .
+%mor:	pron|that-Dem~aux|be-Fin-Ind-Pres-S3 verb|go-Inf-S adv|there .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|3|ADVMOD 5|3|PUNCT
+*INV:	right .
+%mor:	adj|right-S1 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	I want one <with the ba> [//] baby with carrying with it .
+%mor:	pron|I-Prs-Nom-S1 verb|want-Fin-Ind-Pres-S1 num|one noun|baby-Acc sconj|with verb|carry-Ger-S adp|with pron|it-Prs-Acc-S3 .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|4|NUMMOD 4|2|OBJ 5|6|MARK 6|2|ADVCL 7|8|CASE 8|6|OBL 9|2|PUNCT
+*CHI:	xxx .
+*INV:	pardon ?
+%mor:	noun|pardon ?
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	got dress on it .
+%mor:	verb|get-Fin-Ind-Past-S1-Irr noun|dress-Acc adp|on pron|it-Prs-Acc-S3 .
+%gra:	1|0|ROOT 2|1|OBJ 3|4|CASE 4|1|OBL 5|1|PUNCT
+*INV:	she's got a dress on , hasn't she ?
+%mor:	pron|she-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 verb|get-Part-Past-S-Irr det|a-Ind-Art noun|dress-Acc adp|on cm|cm aux|have-Fin-Ind-Pres-S3~part|not pron|she-Prs-Nom-S3 ?
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|5|DET 5|3|OBJ 6|3|ADVMOD 7|8|PUNCT 8|3|PARATAXIS 9|8|ADVMOD 10|8|OBJ 11|3|PUNCT
+*INV:	that's right .
+%mor:	pron|that-Dem~aux|be-Fin-Ind-Pres-S3 adj|right-S1 .
+%gra:	1|3|NSUBJ 2|3|COP 3|0|ROOT 4|3|PUNCT
+*CHI:	xxx .
+*INV:	now we're going to put some girls on .
+%mor:	adv|now pron|we-Prs-Nom-P1~aux|be-Fin-Ind-Pres-P1 verb|go-Part-Pres-S part|to verb|put-Inf-S det|some-Def-Ind noun|girl-Plur-Acc adp|on .
+%gra:	1|4|ADVMOD 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|6|MARK 6|4|XCOMP 7|8|DET 8|6|OBJ 9|6|COMPOUND-PRT 10|4|PUNCT
+*INV:	this girl is putting a dolly in her pram .
+%mor:	det|this-Def-Dem-Sing noun|girl aux|be-Fin-Ind-Pres-S3 verb|put-Part-Pres-S det|a-Ind-Art noun|dolly-Acc adp|in pron|her-Prs-Gen-S3 noun|pram .
+%gra:	1|2|DET 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|6|DET 6|4|OBJ 7|9|CASE 8|9|NMOD-POSS 9|4|OBL 10|4|PUNCT
+*INV:	this little girl is kneeling on the floor .
+%mor:	det|this-Def-Dem-Sing adj|little-S1 noun|girl aux|be-Fin-Ind-Pres-S3 verb|kneel-Part-Pres-S adp|on det|the-Def-Art noun|floor .
+%gra:	1|3|DET 2|3|AMOD 3|5|NSUBJ 4|5|AUX 5|0|ROOT 6|8|CASE 7|8|DET 8|5|OBL 9|5|PUNCT
+*CHI:	<that's got a , that> [//] that one's got a dolly in it .
+%mor:	sconj|that pron|one-Prs-S3~aux|be-Fin-Ind-Pres-S3 verb|get-Part-Past-S-Irr det|a-Ind-Art noun|dolly-Acc adp|in pron|it-Prs-Acc-S3 .
+%gra:	1|4|MARK 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|6|DET 6|4|OBJ 7|8|CASE 8|4|OBL 9|4|PUNCT
+*INV:	yes , it has , hasn't it ?
+%mor:	intj|yes cm|cm pron|it-Prs-Nom-S3 aux|have-Fin-Ind-Pres-S3 cm|cm aux|have-Fin-Ind-Pres-S3~part|not pron|it-Prs-Nom-S3 ?
+%gra:	1|6|DISCOURSE 2|1|PUNCT 3|4|NSUBJ 4|6|REPARANDUM 5|4|PUNCT 6|0|ROOT 7|6|ADVMOD 8|6|NSUBJ 9|6|PUNCT
+*INV:	this is the girl that's running .
+%mor:	pron|this-Dem-S1 aux|be-Fin-Ind-Pres-S3 det|the-Def-Art noun|girl pron|that-Rel~aux|be-Fin-Ind-Pres-S3 verb|run-Part-Pres-S .
+%gra:	1|4|NSUBJ 2|4|COP 3|4|DET 4|0|ROOT 5|7|NSUBJ 6|7|AUX 7|4|ACL-RELCL 8|4|PUNCT
+*INV:	which girl do you want ?
+%mor:	det|which-Def-Int noun|girl-Acc aux|do-Fin-Ind-Pres-S2 pron|you-Prs-Nom-S2 verb|want-Inf-S ?
+%gra:	1|2|DET 2|5|OBJ 3|5|AUX 4|5|NSUBJ 5|0|ROOT 6|5|PUNCT
+*CHI:	&-um <one , one> [//] the running .
+%mor:	det|the-Def-Art noun|running-Ger .
+%gra:	1|2|DET 2|0|ROOT 3|2|PUNCT
+*CHI:	that [/] that there .
+%mor:	pron|that-Dem adv|there .
+%gra:	1|0|ROOT 2|1|ADVMOD 3|1|PUNCT
+*INV:	which other one shall we put on ?
+%mor:	det|which-Def-Int adj|other-S1 noun|one-Acc aux|shall-Fin-S pron|we-Prs-Nom-P1 verb|put-Inf-S adp|on ?
+%gra:	1|3|DET 2|3|AMOD 3|6|OBJ 4|6|AUX 5|6|NSUBJ 6|0|ROOT 7|3|CASE 8|6|PUNCT
+*CHI:	&-um <one , that> [/] that one .
+%mor:	det|that-Def-Dem-Sing num|one .
+%gra:	1|2|DET 2|0|ROOT 3|2|PUNCT
+*INV:	which one is that ?
+%mor:	det|which-Def-Int noun|one aux|be-Fin-Ind-Pres-S3 pron|that-Dem ?
+%gra:	1|2|DET 2|4|NSUBJ 3|4|COP 4|0|ROOT 5|4|PUNCT
+*CHI:	one [//] that one there .
+%mor:	sconj|that num|one adv|there .
+%gra:	1|2|MARK 2|0|ROOT 3|2|ADVMOD 4|2|PUNCT
+*INV:	what .
+%mor:	pron|what-Int-S1 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	one [/] one like this .
+%mor:	num|one adp|like pron|this-Dem-S1 .
+%gra:	1|0|ROOT 2|3|CASE 3|1|NMOD 4|1|PUNCT
+*INV:	that one ?
+%mor:	det|that-Def-Dem-Sing num|one ?
+%gra:	1|2|DET 2|0|ROOT 3|2|PUNCT
+*CHI:	dat [: that] doe [: go] dere [: there] .
+%mor:	pron|that-Dem verb|go-Fin-Ind-Pres-P3 adv|there .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|ADVMOD 4|2|PUNCT
+*INV:	which other girl is here ?
+%mor:	det|which-Def-Int adj|other-S1 noun|girl aux|be-Fin-Ind-Pres-S3 adv|here ?
+%gra:	1|3|DET 2|3|AMOD 3|5|NSUBJ 4|5|COP 5|0|ROOT 6|5|PUNCT
+*CHI:	like that one again .
+%mor:	adp|like det|that-Def-Dem-Sing noun|one adv|again .
+%gra:	1|3|CASE 2|3|DET 3|0|ROOT 4|3|ADVMOD 5|3|PUNCT
+*CHI:	like that one .
+%mor:	adp|like det|that-Def-Dem-Sing noun|one .
+%gra:	1|3|CASE 2|3|DET 3|0|ROOT 4|3|PUNCT
+*CHI:	xxx isn't it , look .
+%mor:	aux|be-Fin-Ind-Pres-S3~part|not pron|it-Prs-Nom-S3 cm|cm verb|look-Fin-Imp-S .
+%gra:	1|3|COP 2|3|ADVMOD 3|0|ROOT 4|5|PUNCT 5|3|PARATAXIS 6|3|PUNCT
+*INV:	uhhuh .
+%mor:	intj|uhhuh .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	that's go over there .
+%mor:	pron|that-Dem~aux|be-Fin-Ind-Pres-S3 verb|go-Inf-S adp|over adv|there .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|5|CASE 5|3|OBL 6|3|PUNCT
+*INV:	this is the ball that the boy is kicking .
+%mor:	pron|this-Dem-S1 aux|be-Fin-Ind-Pres-S3 det|the-Def-Art noun|ball pron|that-Rel det|the-Def-Art noun|boy aux|be-Fin-Ind-Pres-S3 verb|kick-Part-Pres-S .
+%gra:	1|4|NSUBJ 2|4|COP 3|4|DET 4|0|ROOT 5|9|OBJ 6|7|DET 7|9|NSUBJ 8|9|AUX 9|4|ACL-RELCL 10|4|PUNCT
+*INV:	these are the balls that the girl is holding .
+%mor:	pron|this-Dem-P1 aux|be-Fin-Ind-Pres-P3 det|the-Def-Art noun|ball-Plur pron|that-Rel det|the-Def-Art noun|girl aux|be-Fin-Ind-Pres-S3 verb|hold-Part-Pres-S .
+%gra:	1|4|NSUBJ 2|4|COP 3|4|DET 4|0|ROOT 5|9|OBJ 6|7|DET 7|9|NSUBJ 8|9|AUX 9|4|ACL-RELCL 10|4|PUNCT
+*INV:	this ball has got red spots .
+%mor:	det|this-Def-Dem-Sing noun|ball aux|have-Fin-Ind-Pres-S3 verb|get-Part-Past-S-Irr adj|red-S1 noun|spot-Plur-Acc .
+%gra:	1|2|DET 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|6|AMOD 6|4|OBJ 7|4|PUNCT
+*INV:	which ball do you want ?
+%mor:	det|which-Def-Int noun|ball-Acc aux|do-Fin-Ind-Pres-S2 pron|you-Prs-Nom-S2 verb|want-Inf-S ?
+%gra:	1|2|DET 2|5|OBJ 3|5|AUX 4|5|NSUBJ 5|0|ROOT 6|5|PUNCT
+*CHI:	with the spots on it .
+%mor:	adp|with det|the-Def-Art noun|spot-Plur adp|on pron|it-Prs-Acc-S3 .
+%gra:	1|3|CASE 2|3|DET 3|0|ROOT 4|5|CASE 5|3|NMOD 6|3|PUNCT
+*INV:	uhhuh .
+%mor:	intj|uhhuh .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	da [: that] de [: there] .
+%mor:	pron|that-Dem adv|there .
+%gra:	1|0|ROOT 2|1|ADVMOD 3|1|PUNCT
+*CHI:	which +...
+%mor:	pron|which-Int-S1 +...
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	with the boy kicking a [//] the ball .
+%mor:	sconj|with det|the-Def-Art noun|boy verb|kick-Part-Pres-S det|the-Def-Art noun|ball-Acc .
+%gra:	1|4|MARK 2|3|DET 3|4|NSUBJ 4|0|ROOT 5|6|DET 6|4|OBJ 7|4|PUNCT
+*INV:	uhhuh .
+%mor:	intj|uhhuh .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	that goes with that .
+%mor:	pron|that-Dem verb|go-Fin-Ind-Pres-S3 adp|with pron|that-Dem .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|4|CASE 4|2|OBL 5|2|PUNCT
+*INV:	which other one was there ?
+%mor:	det|which-Def-Int adj|other-S1 noun|one aux|be-Fin-Ind-Past-S3-Irr adv|there ?
+%gra:	1|3|DET 2|3|AMOD 3|5|NSUBJ 4|5|COP 5|0|ROOT 6|5|PUNCT
+*CHI:	&-um that one .
+%mor:	det|that-Def-Dem-Sing num|one .
+%gra:	1|2|DET 2|0|ROOT 3|2|PUNCT
+*INV:	which one is that ?
+%mor:	det|which-Def-Int noun|one aux|be-Fin-Ind-Pres-S3 pron|that-Dem ?
+%gra:	1|2|DET 2|4|NSUBJ 3|4|COP 4|0|ROOT 5|4|PUNCT
+*CHI:	with the green coat on it .
+%mor:	adp|with det|the-Def-Art adj|green-S1 noun|coat adp|on pron|it-Prs-Acc-S3 .
+%gra:	1|6|MARK 2|4|DET 3|4|AMOD 4|6|NSUBJ 5|6|CASE 6|0|ROOT 7|6|PUNCT
+*INV:	uhhuh .
+%mor:	intj|uhhuh .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	with two balls .
+%mor:	adp|with num|two noun|ball-Plur .
+%gra:	1|3|CASE 2|3|NUMMOD 3|0|ROOT 4|3|PUNCT
+*INV:	right .
+%mor:	adj|right-S1 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	now we've got some cars , look .
+%mor:	adv|now pron|we-Prs-Nom-P1~aux|have-Fin-Ind-Pres-P1 verb|get-Part-Past-S-Irr det|some-Def-Ind noun|car-Plur-Acc cm|cm verb|look-Inf-S .
+%gra:	1|4|ADVMOD 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|6|DET 6|4|OBJ 7|8|PUNCT 8|4|PARATAXIS 9|4|PUNCT
+*INV:	this is the car that the boy is pulling .
+%mor:	pron|this-Dem-S1 aux|be-Fin-Ind-Pres-S3 det|the-Def-Art noun|car pron|that-Rel det|the-Def-Art noun|boy aux|be-Fin-Ind-Pres-S3 verb|pull-Part-Pres-S .
+%gra:	1|4|NSUBJ 2|4|COP 3|4|DET 4|0|ROOT 5|9|OBJ 6|7|DET 7|9|NSUBJ 8|9|AUX 9|4|ACL-RELCL 10|4|PUNCT
+*INV:	this is a blue car .
+%mor:	pron|this-Dem-S1 aux|be-Fin-Ind-Pres-S3 det|a-Ind-Art adj|blue-S1 noun|car .
+%gra:	1|5|NSUBJ 2|5|COP 3|5|DET 4|5|AMOD 5|0|ROOT 6|5|PUNCT
+*INV:	this car has got green wheels .
+%mor:	det|this-Def-Dem-Sing noun|car aux|have-Fin-Ind-Pres-S3 verb|get-Part-Past-S-Irr adj|green-S1 noun|wheel-Plur-Acc .
+%gra:	1|2|DET 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|6|AMOD 6|4|OBJ 7|4|PUNCT
+*CHI:	I want the [/] the green wheels on it .
+%mor:	pron|I-Prs-Nom-S1 verb|want-Fin-Ind-Pres-S1 det|the-Def-Art adj|green-S1 noun|wheel-Plur-Acc adp|on pron|it-Prs-Acc-S3 .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|5|DET 4|5|AMOD 5|2|OBJ 6|7|CASE 7|2|OBL 8|2|PUNCT
+*INV:	uhhuh .
+%mor:	intj|uhhuh .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	that [/] that's go on there .
+%mor:	pron|that-Dem~aux|be-Fin-Ind-Pres-S3 verb|go-Inf-S adp|on adv|there .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|5|CASE 5|3|OBL 6|3|PUNCT
+*CHI:	that's xxx [=! buhl] [=! pointing] .
+%mor:	pron|that-Dem~aux|be-Fin-Ind-Pres-S3 .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|PUNCT
+*CHI:	that's go over there now .
+%mor:	pron|that-Dem~aux|be-Fin-Ind-Pres-S3 verb|go-Inf-S adp|over adv|there adv|now .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|5|CASE 5|3|OBL 6|3|ADVMOD 7|3|PUNCT
+*INV:	uhhuh .
+%mor:	intj|uhhuh .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	do you remember which other car there was ?
+%mor:	aux|do-Fin-Ind-Pres-S2 pron|you-Prs-Nom-S2 verb|remember-Inf-S det|which-Def-Int adj|other-S1 noun|car-Acc pron|there-Dem-S1 aux|be-Fin-Ind-Past-S3-Irr ?
+%gra:	1|3|AUX 2|3|NSUBJ 3|0|ROOT 4|6|DET 5|6|AMOD 6|3|OBJ 7|6|ADVMOD 8|3|CCOMP 9|3|PUNCT
+*CHI:	I want that car .
+%mor:	pron|I-Prs-Nom-S1 verb|want-Fin-Ind-Pres-S1 det|that-Def-Dem-Sing noun|car-Acc .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|4|DET 4|2|OBJ 5|2|PUNCT
+*CHI:	the blue car .
+%mor:	det|the-Def-Art adj|blue-S1 noun|car .
+%gra:	1|3|DET 2|3|AMOD 3|0|ROOT 4|3|PUNCT
+*INV:	right .
+%mor:	adj|right-S1 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	that go over here .
+%mor:	pron|that-Dem verb|go-Fin-Ind-Pres-P3 adp|over adv|here .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|4|CASE 4|2|OBL 5|2|PUNCT
+*CHI:	that's go there now .
+%mor:	pron|that-Dem~aux|be-Fin-Ind-Pres-S3 verb|go-Inf-S adv|there adv|now .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|3|ADVMOD 5|3|ADVMOD 6|3|PUNCT
+*CHI:	I want the with +...
+%mor:	pron|I-Prs-Nom-S1 verb|want-Fin-Ind-Pres-S1 det|the-Def-Art noun|with-Acc +...
+%gra:	1|2|NSUBJ 2|0|ROOT 3|4|DET 4|2|OBJ 5|2|PUNCT
+*INV:	that one there with +...
+%mor:	det|that-Def-Dem-Sing noun|one adv|there adp|with +...
+%gra:	1|2|DET 2|0|ROOT 3|2|ADVMOD 4|2|NMOD 5|2|PUNCT
+*INV:	that .
+%mor:	pron|that-Dem .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	what car was that ?
+%mor:	det|what-Def-Int noun|car aux|be-Fin-Ind-Past-S3-Irr pron|that-Dem ?
+%gra:	1|2|DET 2|4|NSUBJ 3|4|COP 4|0|ROOT 5|4|PUNCT
+*CHI:	with the girl on it .
+%mor:	adp|with det|the-Def-Art noun|girl adp|on pron|it-Prs-Acc-S3 .
+%gra:	1|3|CASE 2|3|DET 3|0|ROOT 4|5|CASE 5|3|NMOD 6|3|PUNCT
+*INV:	with the what ?
+%mor:	adp|with det|the-Def-Art pron|what-Int-S1 ?
+%gra:	1|3|CASE 2|3|DET 3|0|ROOT 4|3|PUNCT
+*CHI:	that one .
+%mor:	det|that-Def-Dem-Sing num|one .
+%gra:	1|2|DET 2|0|ROOT 3|2|PUNCT
+*INV:	&-um .
+*CHI:	that goes there .
+%mor:	pron|that-Dem verb|go-Fin-Ind-Pres-S3 adv|there .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|ADVMOD 4|2|PUNCT
+*INV:	look , we've got two cats now , Kirsty .
+%mor:	verb|look-Fin-Imp-S cm|cm pron|we-Prs-Nom-P1~aux|have-Fin-Ind-Pres-P1 verb|get-Part-Past-S-Irr num|two noun|cat-Plur-Acc adv|now cm|cm propn|Kirsty .
+%gra:	1|0|ROOT 2|5|PUNCT 3|5|NSUBJ 4|5|AUX 5|1|PARATAXIS 6|7|NUMMOD 7|5|OBJ 8|5|ADVMOD 9|10|PUNCT 10|5|VOCATIVE 11|1|PUNCT
+*INV:	this is a brown cat that's standing up .
+%mor:	pron|this-Dem-S1 aux|be-Fin-Ind-Pres-S3 det|a-Ind-Art adj|brown-S1 noun|cat pron|that-Rel~aux|be-Fin-Ind-Pres-S3 verb|stand-Part-Pres-S adp|up .
+%gra:	1|5|NSUBJ 2|5|COP 3|5|DET 4|5|AMOD 5|0|ROOT 6|8|NSUBJ 7|8|AUX 8|5|ACL-RELCL 9|8|COMPOUND-PRT 10|5|PUNCT
+*INV:	this grey cat is lying down .
+%mor:	det|this-Def-Dem-Sing adj|grey-S1 noun|cat aux|be-Fin-Ind-Pres-S3 verb|lie-Part-Pres-S adv|down .
+%gra:	1|3|DET 2|3|AMOD 3|5|NSUBJ 4|5|AUX 5|0|ROOT 6|5|ADVMOD 7|5|PUNCT
+*INV:	which pussy cat would you like ?
+%mor:	det|which-Def-Int noun|pussy noun|cat-Acc aux|would-Fin-S pron|you-Prs-Nom-S2 verb|like-Inf-S ?
+%gra:	1|3|DET 2|3|COMPOUND 3|6|OBJ 4|6|AUX 5|6|NSUBJ 6|0|ROOT 7|6|PUNCT
+*CHI:	&-um the brown one .
+%mor:	det|the-Def-Art adj|brown-S1 noun|one .
+%gra:	1|3|DET 2|3|AMOD 3|0|ROOT 4|3|PUNCT
+*CHI:	that's go there .
+%mor:	pron|that-Dem~aux|be-Fin-Ind-Pres-S3 verb|go-Inf-S adv|there .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|3|ADVMOD 5|3|PUNCT
+*INV:	right .
+%mor:	adj|right-S1 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	I want the one lying down .
+%mor:	pron|I-Prs-Nom-S1 verb|want-Fin-Ind-Pres-S1 det|the-Def-Art noun|one-Acc verb|lie-Ger-S adp|down .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|4|DET 4|2|OBJ 5|4|ACL 6|5|ADVMOD 7|2|PUNCT
+*INV:	there you are .
+%mor:	pron|there-Dem-S1 pron|you-Prs-Nom-S2 aux|be-Fin-Ind-Pres-S2 .
+%gra:	1|0|ROOT 2|1|NSUBJ 3|1|COP 4|1|PUNCT
+*INV:	very well done .
+%mor:	adv|very adv|well verb|do-Part-Past-S-Irr .
+%gra:	1|2|ADVMOD 2|3|ADVMOD 3|0|ROOT 4|3|PUNCT
+*CHI:	and that one's go there .
+%mor:	cconj|and sconj|that pron|one-Prs-S3~aux|be-Fin-Ind-Pres-S3 verb|go-Inf-S adv|there .
+%gra:	1|5|CC 2|5|MARK 3|5|NSUBJ 4|5|AUX 5|0|ROOT 6|5|ADVMOD 7|5|PUNCT
+*CHI:	by the milk one .
+%mor:	adp|by det|the-Def-Art noun|milk noun|one .
+%gra:	1|4|CASE 2|4|DET 3|4|COMPOUND 4|0|ROOT 5|4|PUNCT
+*CHI:	there .
+%mor:	adv|there .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	xxx .
+*INV:	and the milk is standing there , isn't it ?
+%mor:	cconj|and det|the-Def-Art noun|milk aux|be-Fin-Ind-Pres-S3 verb|stand-Part-Pres-S adv|there cm|cm aux|be-Fin-Ind-Pres-S3~part|not pron|it-Prs-Nom-S3 ?
+%gra:	1|5|CC 2|3|DET 3|5|NSUBJ 4|5|AUX 5|0|ROOT 6|5|ADVMOD 7|8|PUNCT 8|5|PARATAXIS 9|8|ADVMOD 10|8|NSUBJ 11|5|PUNCT
+*CHI:	that's the milk there .
+%mor:	pron|that-Dem~aux|be-Fin-Ind-Pres-S3 det|the-Def-Art noun|milk adv|there .
+%gra:	1|4|NSUBJ 2|4|COP 3|4|DET 4|0|ROOT 5|4|ADVMOD 6|4|PUNCT
+*INV:	uhhuh .
+%mor:	intj|uhhuh .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	and that's another milk .
+%mor:	cconj|and pron|that-Dem~aux|be-Fin-Ind-Pres-S3 det|another-Def-Ind noun|milk .
+%gra:	1|5|CC 2|5|NSUBJ 3|5|COP 4|5|DET 5|0|ROOT 6|5|PUNCT
+*INV:	and that's another milk .
+%mor:	cconj|and pron|that-Dem~aux|be-Fin-Ind-Pres-S3 det|another-Def-Ind noun|milk .
+%gra:	1|5|CC 2|5|NSUBJ 3|5|COP 4|5|DET 5|0|ROOT 6|5|PUNCT
+*INV:	this is a dog that's jumping up .
+%mor:	pron|this-Dem-S1 aux|be-Fin-Ind-Pres-S3 det|a-Ind-Art noun|dog pron|that-Rel~aux|be-Fin-Ind-Pres-S3 verb|jump-Part-Pres-S adp|up .
+%gra:	1|4|NSUBJ 2|4|COP 3|4|DET 4|0|ROOT 5|7|NSUBJ 6|7|AUX 7|4|ACL-RELCL 8|7|COMPOUND-PRT 9|4|PUNCT
+*CHI:	[^ shaking his head] I want +/.
+%mor:	pron|I-Prs-Nom-S1 verb|want-Fin-Ind-Pres-S1 +/.
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|PUNCT
+*CHI:	and that doggie is +/.
+%mor:	cconj|and det|that-Def-Dem-Sing noun|doggie aux|be-Fin-Ind-Pres-S3 +/.
+%gra:	1|4|CC 2|3|DET 3|4|NSUBJ 4|0|ROOT 5|4|PUNCT
+*CHI:	I want that one .
+%mor:	pron|I-Prs-Nom-S1 verb|want-Fin-Ind-Pres-S1 det|that-Def-Dem-Sing noun|one-Acc .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|4|DET 4|2|OBJ 5|2|PUNCT
+*INV:	which one do you want ?
+%mor:	det|which-Def-Int noun|one-Acc aux|do-Fin-Ind-Pres-S2 pron|you-Prs-Nom-S2 verb|want-Inf-S ?
+%gra:	1|2|DET 2|5|OBJ 3|5|AUX 4|5|NSUBJ 5|0|ROOT 6|5|PUNCT
+*CHI:	doggie jumping up .
+%mor:	noun|doggie verb|jump-Ger-S adp|up .
+%gra:	1|2|COMPOUND 2|0|ROOT 3|2|COMPOUND-PRT 4|2|PUNCT
+*INV:	right .
+%mor:	adj|right-S1 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	where that go ?
+%mor:	adv|where det|that-Def-Dem-Sing verb|go-Fin-Ind-Pres-S ?
+%gra:	1|3|ADVMOD 2|3|DET 3|0|ROOT 4|3|PUNCT
+*INV:	I do(n)'t know .
+%mor:	pron|I-Prs-Nom-S1 aux|do-Fin-Ind-Pres-S1~part|not verb|know-Inf-S .
+%gra:	1|4|NSUBJ 2|4|AUX 3|4|ADVMOD 4|0|ROOT 5|4|PUNCT
+*INV:	have we got enough room ?
+%mor:	aux|have-Fin-Ind-Pres-P1 pron|we-Prs-Nom-P1 verb|get-Part-Past-S-Irr adj|enough-S1 noun|room-Acc ?
+%gra:	1|3|AUX 2|3|NSUBJ 3|0|ROOT 4|5|AMOD 5|3|OBJ 6|3|PUNCT
+*CHI:	no .
+%mor:	intj|no .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	xxx goes over there now .
+%mor:	verb|go-Fin-Ind-Pres-S3 adp|over adv|there adv|now .
+%gra:	1|0|ROOT 2|1|COMPOUND-PRT 3|1|ADVMOD 4|1|ADVMOD 5|1|PUNCT
+*CHI:	now that [/] that xxx goes like that .
+%mor:	adv|now pron|that-Dem verb|go-Fin-Ind-Pres-S3 adp|like pron|that-Dem .
+%gra:	1|3|ADVMOD 2|3|NSUBJ 3|0|ROOT 4|5|CASE 5|3|OBL 6|3|PUNCT
+*INV:	which doggie is left now ?
+%mor:	det|which-Def-Int noun|doggie aux|be-Fin-Ind-Pres-S3 verb|leave-Part-Past-S-Irr adv|now ?
+%gra:	1|2|DET 2|4|NSUBJ-PASS 3|4|AUX-PASS 4|0|ROOT 5|4|ADVMOD 6|4|PUNCT
+*CHI:	that doggie .
+%mor:	det|that-Def-Dem-Sing noun|doggie .
+%gra:	1|2|DET 2|0|ROOT 3|2|PUNCT
+*INV:	which one is that ?
+%mor:	det|which-Def-Int noun|one aux|be-Fin-Ind-Pres-S3 pron|that-Dem ?
+%gra:	1|2|DET 2|4|NSUBJ 3|4|COP 4|0|ROOT 5|4|PUNCT
+*CHI:	that 0aux [*] brown [?] .
+%mor:	det|that-Def-Dem-Sing adj|brown-S1 .
+%gra:	1|2|DET 2|0|ROOT 3|2|PUNCT
+*INV:	is it a brown doggie ?
+%mor:	aux|be-Fin-Ind-Pres-S3 pron|it-Prs-Nom-S3 det|a-Ind-Art adj|brown-S1 noun|doggie ?
+%gra:	1|5|COP 2|5|NSUBJ 3|5|DET 4|5|AMOD 5|0|ROOT 6|5|PUNCT
+*CHI:	<that's> [/] that's go with that doggie .
+%mor:	pron|that-Dem~aux|be-Fin-Ind-Pres-S3 verb|go-Inf-S adp|with det|that-Def-Dem-Sing noun|doggie .
+%gra:	1|3|NSUBJ 2|3|COP 3|0|ROOT 4|6|CASE 5|6|DET 6|3|OBL 7|3|PUNCT
+*INV:	uhhuh .
+%mor:	intj|uhhuh .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	now we've got a little bush here .
+%mor:	adv|now pron|we-Prs-Nom-P1~aux|have-Fin-Ind-Pres-P1 verb|get-Part-Past-S-Irr det|a-Ind-Art adj|little-S1 noun|bush-Acc adv|here .
+%gra:	1|4|ADVMOD 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|7|DET 6|7|AMOD 7|4|OBJ 8|4|ADVMOD 9|4|PUNCT
+*CHI:	I want that one .
+%mor:	pron|I-Prs-Nom-S1 verb|want-Fin-Ind-Pres-S1 det|that-Def-Dem-Sing noun|one-Acc .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|4|DET 4|2|OBJ 5|2|PUNCT
+*INV:	uhhuh .
+%mor:	intj|uhhuh .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	where that go ?
+%mor:	adv|where det|that-Def-Dem-Sing verb|go-Fin-Ind-Pres-S ?
+%gra:	1|3|ADVMOD 2|3|DET 3|0|ROOT 4|3|PUNCT
+*INV:	I don't know .
+%mor:	pron|I-Prs-Nom-S1 aux|do-Fin-Ind-Pres-S1~part|not verb|know-Inf-S .
+%gra:	1|4|NSUBJ 2|4|AUX 3|4|ADVMOD 4|0|ROOT 5|4|PUNCT
+*INV:	and that's all Kirsty .
+%mor:	cconj|and pron|that-Dem~aux|be-Fin-Ind-Pres-S3 det|all-Def-Tot propn|Kirsty .
+%gra:	1|5|CC 2|5|NSUBJ 3|5|COP 4|5|ADVMOD 5|0|ROOT 6|5|PUNCT
+*INV:	we haven't got any more now .
+%mor:	pron|we-Prs-Nom-P1 aux|have-Fin-Ind-Pres-P1~part|not verb|get-Part-Past-S-Irr det|any-Def-Ind adj|more-Cmp-S1 adv|now .
+%gra:	1|4|NSUBJ 2|4|AUX 3|4|ADVMOD 4|0|ROOT 5|6|DET 6|7|ADVMOD 7|4|ADVMOD 8|4|PUNCT
+*INV:	shall we put them back now ?
+%mor:	aux|shall-Fin-S pron|we-Prs-Nom-P1 verb|put-Inf-S pron|they-Prs-Acc-P3 adv|back adv|now ?
+%gra:	1|3|AUX 2|3|NSUBJ 3|0|ROOT 4|3|OBJ 5|3|ADVMOD 6|3|ADVMOD 7|3|PUNCT
+*CHI:	yes .
+%mor:	intj|yes .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	where this goes ?
+%mor:	adv|where pron|this-Dem-S1 verb|go-Fin-Ind-Pres-S3 ?
+%gra:	1|3|ADVMOD 2|3|NSUBJ 3|0|ROOT 4|3|PUNCT
+*INV:	huh ?
+%mor:	intj|huh ?
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	that's a nice game , isn't it ?
+%mor:	pron|that-Dem~aux|be-Fin-Ind-Pres-S3 det|a-Ind-Art adj|nice-S1 noun|game cm|cm aux|be-Fin-Ind-Pres-S3~part|not pron|it-Prs-Nom-S3 ?
+%gra:	1|5|NSUBJ 2|5|COP 3|5|DET 4|5|AMOD 5|0|ROOT 6|7|PUNCT 7|5|PARATAXIS 8|7|ADVMOD 9|7|NSUBJ 10|5|PUNCT
+*CHI:	shall we do [?] another game .
+%mor:	aux|shall-Fin-S pron|we-Prs-Nom-P1 verb|do-Inf-S det|another-Def-Ind noun|game-Acc .
+%gra:	1|3|AUX 2|3|NSUBJ 3|0|ROOT 4|5|DET 5|3|OBJ 6|3|PUNCT
+*INV:	yes , we're going to play another game .
+%mor:	intj|yes cm|cm pron|we-Prs-Nom-P1~aux|be-Fin-Ind-Pres-P1 verb|go-Part-Pres-S part|to verb|play-Inf-S det|another-Def-Ind noun|game-Acc .
+%gra:	1|5|DISCOURSE 2|1|PUNCT 3|5|NSUBJ 4|5|AUX 5|0|ROOT 6|7|MARK 7|5|XCOMP 8|9|DET 9|7|OBJ 10|5|PUNCT
+*CHI:	that [//] where they go ?
+%mor:	adv|where pron|they-Prs-Nom-P3 verb|go-Fin-Ind-Pres-P3 ?
+%gra:	1|3|ADVMOD 2|3|NSUBJ 3|0|ROOT 4|3|PUNCT
+*CHI:	that milk one .
+%com:	cassette stops
+%mor:	det|that-Def-Dem-Sing noun|milk noun|one .
+%gra:	1|3|DET 2|3|COMPOUND 3|0|ROOT 4|3|PUNCT
+*CHI:	where this ball go ?
+%mor:	adv|where det|this-Def-Dem-Sing noun|ball verb|go-Fin-Ind-Pres-S ?
+%gra:	1|4|ADVMOD 2|3|DET 3|4|NSUBJ 4|0|ROOT 5|4|PUNCT
+*CHI:	there .
+%mor:	adv|there .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	uhhuh .
+%mor:	intj|uhhuh .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	this girl [^ ns] .
+%mor:	det|this-Def-Dem-Sing noun|girl .
+%gra:	1|2|DET 2|0|ROOT 3|2|PUNCT
+*CHI:	where this girl go ?
+%mor:	adv|where det|this-Def-Dem-Sing noun|girl verb|go-Fin-Ind-Pres-S ?
+%gra:	1|4|ADVMOD 2|3|DET 3|4|NSUBJ 4|0|ROOT 5|4|PUNCT
+*INV:	I don't know .
+%mor:	pron|I-Prs-Nom-S1 aux|do-Fin-Ind-Pres-S1~part|not verb|know-Inf-S .
+%gra:	1|4|NSUBJ 2|4|AUX 3|4|ADVMOD 4|0|ROOT 5|4|PUNCT
+*CHI:	there .
+%mor:	adv|there .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	where this go ?
+%mor:	adv|where det|this-Def-Dem-Sing noun|go ?
+%gra:	1|3|ADVMOD 2|3|DET 3|0|ROOT 4|3|PUNCT
+*INV:	where does that girl go ?
+%mor:	adv|where aux|do-Fin-Ind-Pres-S3 det|that-Def-Dem-Sing noun|girl verb|go-Inf-S ?
+%gra:	1|5|ADVMOD 2|5|AUX 3|4|DET 4|5|NSUBJ 5|0|ROOT 6|5|PUNCT
+*CHI:	xxx go there .
+%mor:	verb|go-Fin-Imp-S adv|there .
+%gra:	1|0|ROOT 2|1|ADVMOD 3|1|PUNCT
+*CHI:	where this go then ?
+%mor:	adv|where pron|this-Dem-S1 verb|go-Fin-Ind-Pres-S adv|then ?
+%gra:	1|3|ADVMOD 2|3|NSUBJ 3|0|ROOT 4|3|ADVMOD 5|3|PUNCT
+*INV:	I don't know know .
+%mor:	pron|I-Prs-Nom-S1 aux|do-Fin-Ind-Pres-S1~part|not verb|know-Inf-S verb|know-Inf-S .
+%gra:	1|4|NSUBJ 2|4|AUX 3|4|ADVMOD 4|0|ROOT 5|4|CCOMP 6|4|PUNCT
+*CHI:	xxx go there .
+%mor:	verb|go-Fin-Imp-S adv|there .
+%gra:	1|0|ROOT 2|1|ADVMOD 3|1|PUNCT
+*INV:	uhhuh .
+%mor:	intj|uhhuh .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	where this go then ?
+%mor:	adv|where pron|this-Dem-S1 verb|go-Fin-Ind-Pres-S adv|then ?
+%gra:	1|3|ADVMOD 2|3|NSUBJ 3|0|ROOT 4|3|ADVMOD 5|3|PUNCT
+*INV:	I don't know .
+%mor:	pron|I-Prs-Nom-S1 aux|do-Fin-Ind-Pres-S1~part|not verb|know-Inf-S .
+%gra:	1|4|NSUBJ 2|4|AUX 3|4|ADVMOD 4|0|ROOT 5|4|PUNCT
+*CHI:	where these two doggies go and this one ?
+%mor:	adv|where det|this-Def-Dem-Plur num|two noun|doggie-Plur verb|go-Fin-Ind-Pres-P3 cconj|and det|this-Def-Dem-Sing noun|one ?
+%gra:	1|5|ADVMOD 2|4|DET 3|4|NUMMOD 4|5|NSUBJ 5|0|ROOT 6|8|CC 7|8|DET 8|5|CONJ 9|5|PUNCT
+*CHI:	xxx .
+*INV:	uhhuh .
+%mor:	intj|uhhuh .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	where these two doggies go ?
+%mor:	adv|where det|this-Def-Dem-Plur num|two noun|doggie-Plur verb|go-Fin-Ind-Pres-P3 ?
+%gra:	1|5|ADVMOD 2|4|DET 3|4|NUMMOD 4|5|NSUBJ 5|0|ROOT 6|5|PUNCT
+*INV:	I don't know .
+%mor:	pron|I-Prs-Nom-S1 aux|do-Fin-Ind-Pres-S1~part|not verb|know-Inf-S .
+%gra:	1|4|NSUBJ 2|4|AUX 3|4|ADVMOD 4|0|ROOT 5|4|PUNCT
+*CHI:	that one go there then .
+%mor:	sconj|that num|one verb|go-Fin-Ind-Pres-S adv|there adv|then .
+%gra:	1|3|MARK 2|3|NSUBJ 3|0|ROOT 4|3|ADVMOD 5|3|ADVMOD 6|3|PUNCT
+*INV:	uhhuh .
+%mor:	intj|uhhuh .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	and this [/] this doggie goes (..) that lady .
+%mor:	cconj|and det|this-Def-Dem-Sing noun|doggie verb|go-Fin-Ind-Pres-S3 det|that-Def-Dem-Sing noun|lady-Acc .
+%gra:	1|4|CC 2|3|DET 3|4|NSUBJ 4|0|ROOT 5|6|DET 6|4|OBJ 7|4|PUNCT
+*CHI:	where this go ?
+%mor:	adv|where det|this-Def-Dem-Sing noun|go ?
+%gra:	1|3|ADVMOD 2|3|DET 3|0|ROOT 4|3|PUNCT
+*CHI:	by that one .
+%mor:	adp|by det|that-Def-Dem-Sing noun|one .
+%gra:	1|3|CASE 2|3|DET 3|0|ROOT 4|3|PUNCT
+*CHI:	this pussy cat goes there .
+%mor:	det|this-Def-Dem-Sing noun|pussy noun|cat verb|go-Fin-Ind-Pres-S3 adv|there .
+%gra:	1|3|DET 2|3|COMPOUND 3|4|NSUBJ 4|0|ROOT 5|4|ADVMOD 6|4|PUNCT
+*CHI:	where this one go then ?
+%mor:	adv|where det|this-Def-Dem-Sing noun|one verb|go-Fin-Ind-Pres-S adv|then ?
+%gra:	1|4|ADVMOD 2|3|DET 3|4|NSUBJ 4|0|ROOT 5|4|ADVMOD 6|4|PUNCT
+*INV:	I don't know .
+%mor:	pron|I-Prs-Nom-S1 aux|do-Fin-Ind-Pres-S1~part|not verb|know-Inf-S .
+%gra:	1|4|NSUBJ 2|4|AUX 3|4|ADVMOD 4|0|ROOT 5|4|PUNCT
+*CHI:	that go there then .
+%mor:	pron|that-Dem verb|go-Fin-Ind-Pres-S adv|there adv|then .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|ADVMOD 4|2|ADVMOD 5|2|PUNCT
+*CHI:	and where this girl go ?
+%mor:	cconj|and adv|where det|this-Def-Dem-Sing noun|girl verb|go-Fin-Ind-Pres-S ?
+%gra:	1|5|CC 2|5|ADVMOD 3|4|DET 4|5|NSUBJ 5|0|ROOT 6|5|PUNCT
+*CHI:	go on there .
+%mor:	verb|go-Fin-Imp-S adp|on adv|there .
+%gra:	1|0|ROOT 2|3|CASE 3|1|OBL 4|1|PUNCT
+*INV:	uhhuh .
+%mor:	intj|uhhuh .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	where this one go ?
+%mor:	adv|where det|this-Def-Dem-Sing noun|one verb|go-Fin-Ind-Pres-S ?
+%gra:	1|4|ADVMOD 2|3|DET 3|4|NSUBJ 4|0|ROOT 5|4|PUNCT
+*CHI:	that go [=? goes] on there then .
+%mor:	pron|that-Dem verb|go-Fin-Ind-Pres-P3 adp|on adv|there adv|then .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|4|CASE 4|2|OBL 5|2|ADVMOD 6|2|PUNCT
+*CHI:	+< this is +...
+%mor:	pron|this-Dem-S1 aux|be-Fin-Ind-Pres-S3 +...
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|PUNCT
+*CHI:	try again .
+%mor:	verb|try-Fin-Imp-S adv|again .
+%gra:	1|0|ROOT 2|1|ADVMOD 3|1|PUNCT
+*CHI:	try again .
+%mor:	verb|try-Fin-Imp-S adv|again .
+%gra:	1|0|ROOT 2|1|ADVMOD 3|1|PUNCT
+*INV:	what ?
+%mor:	pron|what-Int-S1 ?
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	try again with these .
+%mor:	verb|try-Fin-Imp-S adv|again adp|with pron|this-Dem-P1 .
+%gra:	1|0|ROOT 2|1|ADVMOD 3|4|CASE 4|1|OBL 5|1|PUNCT
+*CHI:	that's a door .
+%mor:	pron|that-Dem~aux|be-Fin-Ind-Pres-S3 det|a-Ind-Art noun|door .
+%gra:	1|4|NSUBJ 2|4|COP 3|4|DET 4|0|ROOT 5|4|PUNCT
+*INV:	uhhuh .
+%mor:	intj|uhhuh .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	that's go there .
+%mor:	pron|that-Dem~aux|be-Fin-Ind-Pres-S3 verb|go-Inf-S adv|there .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|3|ADVMOD 5|3|PUNCT
+*CHI:	that's go on there .
+%mor:	pron|that-Dem~aux|be-Fin-Ind-Pres-S3 verb|go-Inf-S adp|on adv|there .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|5|CASE 5|3|OBL 6|3|PUNCT
+*CHI:	+< this is +...
+%mor:	pron|this-Dem-S1 aux|be-Fin-Ind-Pres-S3 +...
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|PUNCT
+*CHI:	where's milk one go ?
+%mor:	adv|where~aux|be-Fin-Ind-Pres-S3 noun|milk num|one verb|go-Inf-S ?
+%gra:	1|0|ROOT 2|1|COP 3|1|NSUBJ 4|5|NUMMOD 5|1|ADVCL-RELCL 6|1|PUNCT
+*INV:	on there ?
+%mor:	adp|on adv|there ?
+%gra:	1|2|CASE 2|0|ROOT 3|2|PUNCT
+*CHI:	is this a milk one ?
+%mor:	aux|be-Fin-Ind-Pres-S3 pron|this-Dem-S1 det|a-Ind-Art noun|milk noun|one ?
+%gra:	1|5|COP 2|5|NSUBJ 3|5|DET 4|5|COMPOUND 5|0|ROOT 6|5|PUNCT
+*INV:	he's a milk one , uhhuh .
+%mor:	pron|he-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 det|a-Ind-Art noun|milk noun|one cm|cm intj|uhhuh .
+%gra:	1|5|NSUBJ 2|5|COP 3|5|DET 4|5|COMPOUND 5|0|ROOT 6|7|PUNCT 7|5|DISCOURSE 8|5|PUNCT
+*CHI:	that's go there with the milk .
+%mor:	pron|that-Dem~aux|be-Fin-Ind-Pres-S3 verb|go-Inf-S adv|there adp|with det|the-Def-Art noun|milk .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|3|ADVMOD 5|7|CASE 6|7|DET 7|3|OBL 8|3|PUNCT
+*CHI:	that goes there with that doggie .
+%mor:	pron|that-Dem verb|go-Fin-Ind-Pres-S3 adv|there adp|with det|that-Def-Dem-Sing noun|doggie .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|ADVMOD 4|6|CASE 5|6|DET 6|2|OBL 7|2|PUNCT
+*CHI:	this girl goes there .
+%mor:	det|this-Def-Dem-Sing noun|girl verb|go-Fin-Ind-Pres-S3 adv|there .
+%gra:	1|2|DET 2|3|NSUBJ 3|0|ROOT 4|3|ADVMOD 5|3|PUNCT
+*INV:	uhhuh .
+%mor:	intj|uhhuh .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	where's this one ?
+%mor:	adv|where~aux|be-Fin-Ind-Pres-S3 det|this-Def-Dem-Sing noun|one ?
+%gra:	1|0|ROOT 2|1|COP 3|4|DET 4|1|NSUBJ 5|1|PUNCT
+*CHI:	that's him .
+%mor:	pron|that-Dem~aux|be-Fin-Ind-Pres-S3 pron|he-Prs-Acc-S3 .
+%gra:	1|3|NSUBJ 2|3|COP 3|0|ROOT 4|3|PUNCT
+*INV:	uhhuh .
+%mor:	intj|uhhuh .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	that's go on top on here .
+%mor:	pron|that-Dem~aux|be-Fin-Ind-Pres-S3 verb|go-Inf-S adp|on noun|top adp|on adv|here .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|5|CASE 5|3|OBL 6|7|CASE 7|3|OBL 8|3|PUNCT
+*CHI:	that's a window .
+%mor:	pron|that-Dem~aux|be-Fin-Ind-Pres-S3 det|a-Ind-Art noun|window .
+%gra:	1|4|NSUBJ 2|4|COP 3|4|DET 4|0|ROOT 5|4|PUNCT
+*INV:	it is , isn't it ?
+%mor:	pron|it-Prs-Nom-S3 aux|be-Fin-Ind-Pres-S3 cm|cm aux|be-Fin-Ind-Pres-S3~part|not pron|it-Prs-Nom-S3 ?
+%gra:	1|2|NSUBJ 2|4|REPARANDUM 3|2|PUNCT 4|0|ROOT 5|4|ADVMOD 6|4|NSUBJ 7|4|PUNCT
+*CHI:	that's another window .
+%mor:	pron|that-Dem~aux|be-Fin-Ind-Pres-S3 det|another-Def-Ind noun|window .
+%gra:	1|4|NSUBJ 2|4|COP 3|4|DET 4|0|ROOT 5|4|PUNCT
+*INV:	uhhuh .
+%mor:	intj|uhhuh .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	that's a door .
+%mor:	pron|that-Dem~aux|be-Fin-Ind-Pres-S3 det|a-Ind-Art noun|door .
+%gra:	1|4|NSUBJ 2|4|COP 3|4|DET 4|0|ROOT 5|4|PUNCT
+*CHI:	that's a pipe .
+%mor:	pron|that-Dem~aux|be-Fin-Ind-Pres-S3 det|a-Ind-Art noun|pipe .
+%gra:	1|4|NSUBJ 2|4|COP 3|4|DET 4|0|ROOT 5|4|PUNCT
+*INV:	it is , isn't it ?
+%mor:	pron|it-Prs-Nom-S3 aux|be-Fin-Ind-Pres-S3 cm|cm aux|be-Fin-Ind-Pres-S3~part|not pron|it-Prs-Nom-S3 ?
+%gra:	1|2|NSUBJ 2|4|REPARANDUM 3|2|PUNCT 4|0|ROOT 5|4|ADVMOD 6|4|NSUBJ 7|4|PUNCT
+*INV:	we can turn it all round .
+%mor:	pron|we-Prs-Nom-P1 aux|can-Fin-S verb|turn-Inf-S pron|it-Prs-Acc-S3 det|all-Def-Tot adv|round .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|3|OBJ 5|6|ADVMOD 6|3|ADVMOD 7|3|PUNCT
+*CHI:	yes .
+%mor:	intj|yes .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	can't we ?
+%mor:	aux|can-Fin-S~part|not pron|we-Prs-Nom-P1 ?
+%gra:	1|0|ROOT 2|1|ADVMOD 3|1|NSUBJ 4|1|PUNCT
+*CHI:	where this pussy cat go ?
+%mor:	adv|where det|this-Def-Dem-Sing noun|pussy noun|cat verb|go-Fin-Ind-Pres-S ?
+%gra:	1|5|ADVMOD 2|4|DET 3|4|COMPOUND 4|5|NSUBJ 5|0|ROOT 6|5|PUNCT
+*INV:	where can the pussy cat go ?
+%mor:	adv|where aux|can-Fin-S det|the-Def-Art noun|pussy noun|cat verb|go-Inf-S ?
+%gra:	1|6|ADVMOD 2|6|AUX 3|5|DET 4|5|COMPOUND 5|6|NSUBJ 6|0|ROOT 7|6|PUNCT
+*CHI:	xxx goes here .
+%mor:	verb|go-Fin-Ind-Pres-S3 adv|here .
+%gra:	1|0|ROOT 2|1|ADVMOD 3|1|PUNCT
+*INV:	uhhuh .
+%mor:	intj|uhhuh .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	where this pussy cat go ?
+%mor:	adv|where det|this-Def-Dem-Sing noun|pussy noun|cat verb|go-Fin-Ind-Pres-S ?
+%gra:	1|5|ADVMOD 2|4|DET 3|4|COMPOUND 4|5|NSUBJ 5|0|ROOT 6|5|PUNCT
+*CHI:	here .
+%mor:	adv|here .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	I like blue ones .
+%mor:	pron|I-Prs-Nom-S1 verb|like-Fin-Ind-Pres-S1 adj|blue-S1 noun|one-Plur-Acc .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|4|AMOD 4|2|OBJ 5|2|PUNCT
+*INV:	you like blue ones , don't you , yes .
+%mor:	pron|you-Prs-Nom-S2 verb|like-Fin-Ind-Pres-S2 adj|blue-S1 noun|one-Plur-Acc cm|cm aux|do-Fin-Ind-Pres-S2~part|not pron|you-Prs-Acc-S2 cm|cm intj|yes .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|4|AMOD 4|2|OBJ 5|6|PUNCT 6|2|PARATAXIS 7|6|ADVMOD 8|6|NSUBJ 9|10|PUNCT 10|2|DISCOURSE 11|2|PUNCT
+*CHI:	xxx .
+*CHI:	we got one this way .
+%mor:	pron|we-Prs-Nom-P1 verb|get-Fin-Ind-Past-P1-Irr num|one det|this-Def-Dem-Sing noun|way .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|OBJ 4|5|DET 5|2|OBL-UNMARKED 6|2|PUNCT
+*CHI:	blue ones .
+%mor:	adj|blue-S1 noun|one-Plur .
+%gra:	1|2|AMOD 2|0|ROOT 3|2|PUNCT
+*CHI:	Helen sleep at my hou(s)e now .
+%mor:	propn|Helen verb|sleep-Fin-Ind-Pres-S adp|at pron|my-Prs-Gen-S1 noun|house adv|now .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|5|CASE 4|5|NMOD-POSS 5|2|OBL 6|2|ADVMOD 7|2|PUNCT
+*CHI:	Helen sleep at xxx house .
+%mor:	propn|Helen verb|sleep-Fin-Ind-Pres-S adp|at noun|house .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|4|CASE 4|2|OBL 5|2|PUNCT
+*CHI:	xxx here .
+%mor:	adv|here .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	that one go there .
+%mor:	sconj|that num|one verb|go-Fin-Ind-Pres-S adv|there .
+%gra:	1|3|MARK 2|3|NSUBJ 3|0|ROOT 4|3|ADVMOD 5|3|PUNCT
+*INV:	uhhuh .
+%mor:	intj|uhhuh .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	this go here .
+%mor:	pron|this-Dem-S1 verb|go-Fin-Imp-S adv|here .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|ADVMOD 4|2|PUNCT
+*CHI:	that can go there .
+%mor:	pron|that-Dem aux|can-Fin-S verb|go-Inf-S adv|there .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|3|ADVMOD 5|3|PUNCT
+*CHI:	all the people .
+%mor:	det|all-Def-Tot det|the-Def-Art noun|person-Plur .
+%gra:	1|3|DET-PREDET 2|3|DET 3|0|ROOT 4|3|PUNCT
+*INV:	uhhuh , lots of people , aren't there ?
+%mor:	intj|uhhuh cm|cm noun|lot-Plur adp|of noun|person-Plur cm|cm aux|be-Fin-Ind-Pres-P3~part|not adv|there ?
+%gra:	1|9|DISCOURSE 2|1|PUNCT 3|9|DISLOCATED 4|5|CASE 5|3|NMOD 6|3|PUNCT 7|9|COP 8|9|ADVMOD 9|0|ROOT 10|9|PUNCT
+*CHI:	that one goes there .
+%mor:	sconj|that pron|one-Prs-S3 verb|go-Fin-Ind-Pres-S3 adv|there .
+%gra:	1|3|MARK 2|3|NSUBJ 3|0|ROOT 4|3|ADVMOD 5|3|PUNCT
+*CHI:	that one goes there .
+%mor:	sconj|that pron|one-Prs-S3 verb|go-Fin-Ind-Pres-S3 adv|there .
+%gra:	1|3|MARK 2|3|NSUBJ 3|0|ROOT 4|3|ADVMOD 5|3|PUNCT
+*CHI:	that's go there .
+%mor:	pron|that-Dem~aux|be-Fin-Ind-Pres-S3 verb|go-Inf-S adv|there .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|3|ADVMOD 5|3|PUNCT
+*CHI:	that's go there , don't it ?
+%mor:	pron|that-Dem~aux|be-Fin-Ind-Pres-S3 verb|go-Inf-S adv|there cm|cm aux|do-Fin-Imp-S~part|not pron|it-Prs-Nom-S3 ?
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|3|ADVMOD 5|6|PUNCT 6|3|PARATAXIS 7|6|ADVMOD 8|6|NSUBJ 9|3|PUNCT
+*INV:	uhhuh , quite right .
+%mor:	intj|uhhuh cm|cm adv|quite adj|right-S1 .
+%gra:	1|0|ROOT 2|4|PUNCT 3|4|ADVMOD 4|1|PARATAXIS 5|1|PUNCT
+*CHI:	over there .
+%mor:	adp|over adv|there .
+%gra:	1|2|CASE 2|0|ROOT 3|2|PUNCT
+*CHI:	over there , don't it ?
+%mor:	adp|over adv|there cm|cm aux|do-Fin-Imp-S~part|not pron|it-Prs-Nom-S3 ?
+%gra:	1|2|CASE 2|4|OBL 3|2|PUNCT 4|0|ROOT 5|4|ADVMOD 6|4|NSUBJ 7|4|PUNCT
+*INV:	uhhuh .
+%mor:	intj|uhhuh .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	where this one go ?
+%mor:	adv|where det|this-Def-Dem-Sing noun|one verb|go-Fin-Ind-Pres-S ?
+%gra:	1|4|ADVMOD 2|3|DET 3|4|NSUBJ 4|0|ROOT 5|4|PUNCT
+*CHI:	xxx .
+*INV:	she can go there .
+%mor:	pron|she-Prs-Nom-S3 aux|can-Fin-S verb|go-Inf-S adv|there .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|3|ADVMOD 5|3|PUNCT
+*CHI:	where's that go there ?
+%mor:	adv|where~aux|be-Fin-Ind-Pres-S3 pron|that-Dem verb|go-Inf-S adv|there ?
+%gra:	1|4|ADVMOD 2|4|AUX 3|4|NSUBJ 4|0|ROOT 5|4|ADVMOD 6|4|PUNCT
+*INV:	uhhuh .
+%mor:	intj|uhhuh .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	can't [!!] see now .
+%mor:	aux|can-Fin-S~part|not verb|see-Fin-Imp-S adv|now .
+%gra:	1|3|AUX 2|3|ADVMOD 3|0|ROOT 4|3|ADVMOD 5|3|PUNCT
+*INV:	uhhuh .
+%mor:	intj|uhhuh .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	I can see his [/] his feet though .
+%mor:	pron|I-Prs-Nom-S1 aux|can-Fin-S verb|see-Inf-S pron|his-Prs-Gen-S3 noun|foot-Plur-Acc adv|though .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|5|NMOD-POSS 5|3|OBJ 6|3|ADVMOD 7|3|PUNCT
+*INV:	you can see his feet , can't you ?
+%mor:	pron|you-Prs-Nom-S2 aux|can-Fin-S verb|see-Inf-S pron|his-Prs-Gen-S3 noun|foot-Plur-Acc cm|cm aux|can-Fin-S~part|not pron|you-Prs-Nom-S2 ?
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|5|NMOD-POSS 5|3|OBJ 6|7|PUNCT 7|3|PARATAXIS 8|7|ADVMOD 9|7|OBJ 10|3|PUNCT
+*CHI:	and legs .
+%mor:	cconj|and noun|leg-Plur .
+%gra:	1|2|CC 2|0|ROOT 3|2|PUNCT
+*INV:	socks .
+%mor:	noun|sock-Plur .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	that goes there .
+%mor:	pron|that-Dem verb|go-Fin-Ind-Pres-S3 adv|there .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|ADVMOD 4|2|PUNCT
+*INV:	and that goes there .
+%mor:	cconj|and pron|that-Dem verb|go-Fin-Ind-Pres-S3 adv|there .
+%gra:	1|3|CC 2|3|NSUBJ 3|0|ROOT 4|3|ADVMOD 5|3|PUNCT
+*INV:	that can go there .
+%mor:	pron|that-Dem aux|can-Fin-S verb|go-Inf-S adv|there .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|3|ADVMOD 5|3|PUNCT
+*INV:	and that can go there .
+%mor:	cconj|and pron|that-Dem aux|can-Fin-S verb|go-Inf-S adv|there .
+%gra:	1|4|CC 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|4|ADVMOD 6|4|PUNCT
+*INV:	and that can go there .
+%mor:	cconj|and pron|that-Dem aux|can-Fin-S verb|go-Inf-S adv|there .
+%gra:	1|4|CC 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|4|ADVMOD 6|4|PUNCT
+*CHI:	and this .
+%mor:	cconj|and pron|this-Dem-S1 .
+%gra:	1|2|CC 2|0|ROOT 3|2|PUNCT
+*INV:	that goes on top .
+%mor:	pron|that-Dem verb|go-Fin-Ind-Pres-S3 adp|on noun|top .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|4|CASE 4|2|OBL 5|2|PUNCT
+*INV:	I xxx show you some pictures .
+%mor:	pron|I-Prs-Nom-S1 verb|show-Fin-Ind-Pres-S1 pron|you-Prs-Acc-S2 det|some-Def-Ind noun|picture-Plur-Acc .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|IOBJ 4|5|DET 5|2|OBJ 6|2|PUNCT
+*CHI:	this one now .
+%mor:	det|this-Def-Dem-Sing noun|one adv|now .
+%gra:	1|2|DET 2|0|ROOT 3|2|ADVMOD 4|2|PUNCT
+*INV:	I'm going to show you some nice pictures now .
+%mor:	pron|I-Prs-Nom-S1~aux|be-Fin-Ind-Pres-S1 verb|go-Part-Pres-S part|to verb|show-Inf-S pron|you-Prs-Acc-S2 det|some-Def-Ind adj|nice-S1 noun|picture-Plur-Acc adv|now .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|5|MARK 5|3|XCOMP 6|5|IOBJ 7|9|DET 8|9|AMOD 9|5|OBJ 10|5|ADVMOD 11|3|PUNCT
+@Situation:	sequential pictures/ constrained
+*CHI:	I want this one now .
+%mor:	pron|I-Prs-Nom-S1 verb|want-Fin-Ind-Pres-S1 det|this-Def-Dem-Sing noun|one-Acc adv|now .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|4|DET 4|2|OBJ 5|2|ADVMOD 6|2|PUNCT
+*INV:	&-um .
+*CHI:	xxx .
+*INV:	look , what is lady doing ?
+%mor:	verb|look-Fin-Imp-S cm|cm pron|what-Int-S1 aux|be-Fin-Ind-Pres-S3 noun|lady verb|do-Part-Pres-S ?
+%gra:	1|0|ROOT 2|6|PUNCT 3|6|OBJ 4|6|AUX 5|6|NSUBJ 6|1|PARATAXIS 7|1|PUNCT
+*CHI:	this one's falling off , isn't it ?
+%mor:	det|this-Def-Dem-Sing noun|one~aux|be-Fin-Ind-Pres-S3 verb|fall-Part-Pres-S adp|off cm|cm aux|be-Fin-Ind-Pres-S3~part|not pron|it-Prs-Nom-S3 ?
+%gra:	1|2|DET 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|4|COMPOUND-PRT 6|7|PUNCT 7|4|PARATAXIS 8|7|ADVMOD 9|7|NSUBJ 10|4|PUNCT
+*INV:	she's falling off , isn't she ?
+%mor:	pron|she-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 verb|fall-Part-Pres-S adp|off cm|cm aux|be-Fin-Ind-Pres-S3~part|not pron|she-Prs-Nom-S3 ?
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|3|COMPOUND-PRT 5|6|PUNCT 6|3|PARATAXIS 7|6|ADVMOD 8|6|NSUBJ 9|3|PUNCT
+*INV:	what is this lady doing ?
+%mor:	pron|what-Int-S1 aux|be-Fin-Ind-Pres-S3 det|this-Def-Dem-Sing noun|lady verb|do-Part-Pres-S ?
+%gra:	1|0|ROOT 2|5|AUX 3|4|DET 4|5|NSUBJ 5|1|ACL-RELCL 6|1|PUNCT
+*CHI:	comb his hair like this .
+%mor:	verb|comb-Fin-Imp-S pron|his-Prs-Gen-S3 noun|hair-Acc adp|like pron|this-Dem-S1 .
+%gra:	1|0|ROOT 2|3|NMOD-POSS 3|1|OBJ 4|5|CASE 5|1|OBL 6|1|PUNCT
+*INV:	uhhuh .
+%mor:	intj|uhhuh .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	what does she do first d(o) you think ?
+%mor:	pron|what-Int-S1 aux|do-Fin-Ind-Pres-S3 pron|she-Prs-Nom-S3 verb|do-Inf-S adv|first aux|do-Fin-Ind-Pres-S2 pron|you-Prs-Nom-S2 verb|think-Inf-S ?
+%gra:	1|4|OBJ 2|4|AUX 3|4|NSUBJ 4|8|CCOMP 5|4|ADVMOD 6|8|AUX 7|8|NSUBJ 8|0|ROOT 9|8|PUNCT
+*CHI:	comb &=points .
+%mor:	noun|comb .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	she combs .
+%mor:	pron|she-Prs-Nom-S3 verb|comb-Fin-Ind-Pres-S3 .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|PUNCT
+*INV:	and what does she do then ?
+%mor:	cconj|and pron|what-Int-S1 aux|do-Fin-Ind-Pres-S3 pron|she-Prs-Nom-S3 verb|do-Inf-S adv|then ?
+%gra:	1|5|CC 2|5|OBJ 3|5|AUX 4|5|NSUBJ 5|0|ROOT 6|5|ADVMOD 7|5|PUNCT
+*CHI:	look in the mirror .
+%mor:	verb|look-Fin-Imp-S adp|in det|the-Def-Art noun|mirror .
+%gra:	1|0|ROOT 2|4|CASE 3|4|DET 4|1|OBL 5|1|PUNCT
+*INV:	uhhuh .
+%mor:	intj|uhhuh .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	and then ?
+%mor:	cconj|and adv|then ?
+%gra:	1|2|CC 2|0|ROOT 3|2|PUNCT
+*INV:	does she have her breakfast then ?
+%mor:	aux|do-Fin-Ind-Pres-S3 pron|she-Prs-Nom-S3 verb|have-Inf-S pron|her-Prs-Gen-S3 noun|breakfast-Acc adv|then ?
+%gra:	1|3|AUX 2|3|NSUBJ 3|0|ROOT 4|5|NMOD-POSS 5|3|OBJ 6|3|ADVMOD 7|3|PUNCT
+*INV:	and then ?
+%mor:	cconj|and adv|then ?
+%gra:	1|2|CC 2|0|ROOT 3|2|PUNCT
+*CHI:	then the tables .
+%mor:	adv|then det|the-Def-Art noun|table-Plur .
+%gra:	1|3|ADVMOD 2|3|DET 3|0|ROOT 4|3|PUNCT
+*CHI:	and the milk .
+%mor:	cconj|and det|the-Def-Art noun|milk .
+%gra:	1|3|CC 2|3|DET 3|0|ROOT 4|3|PUNCT
+*INV:	and what does she do then ?
+%mor:	cconj|and pron|what-Int-S1 aux|do-Fin-Ind-Pres-S3 pron|she-Prs-Nom-S3 verb|do-Inf-S adv|then ?
+%gra:	1|5|CC 2|5|OBJ 3|5|AUX 4|5|NSUBJ 5|0|ROOT 6|5|ADVMOD 7|5|PUNCT
+*CHI:	what is this one doing ?
+%mor:	pron|what-Int-S1 aux|be-Fin-Ind-Pres-S3 det|this-Def-Dem-Sing noun|one verb|do-Part-Pres-S ?
+%gra:	1|5|OBJ 2|5|AUX 3|4|DET 4|5|NSUBJ 5|0|ROOT 6|5|PUNCT
+*INV:	what is she doing ?
+%mor:	pron|what-Int-S1 aux|be-Fin-Ind-Pres-S3 pron|she-Prs-Nom-S3 verb|do-Part-Pres-S ?
+%gra:	1|4|OBJ 2|4|AUX 3|4|NSUBJ 4|0|ROOT 5|4|PUNCT
+*INV:	what do you think ?
+%mor:	pron|what-Int-S1 aux|do-Fin-Ind-Pres-S2 pron|you-Prs-Nom-S2 verb|think-Inf-S ?
+%gra:	1|4|OBJ 2|4|AUX 3|4|NSUBJ 4|0|ROOT 5|4|PUNCT
+*CHI:	xxx .
+*CHI:	this one now .
+%mor:	det|this-Def-Dem-Sing noun|one adv|now .
+%gra:	1|2|DET 2|0|ROOT 3|2|ADVMOD 4|2|PUNCT
+*INV:	this one now .
+%mor:	det|this-Def-Dem-Sing noun|one adv|now .
+%gra:	1|2|DET 2|0|ROOT 3|2|ADVMOD 4|2|PUNCT
+*INV:	this is a pussycat .
+%mor:	pron|this-Dem-S1 aux|be-Fin-Ind-Pres-S3 det|a-Ind-Art noun|pussycat .
+%gra:	1|4|NSUBJ 2|4|COP 3|4|DET 4|0|ROOT 5|4|PUNCT
+*INV:	what does the pussycat do ?
+%mor:	pron|what-Int-S1 aux|do-Fin-Ind-Pres-S3 det|the-Def-Art noun|pussycat verb|do-Inf-S ?
+%gra:	1|5|OBJ 2|5|AUX 3|4|DET 4|5|NSUBJ 5|0|ROOT 6|5|PUNCT
+*CHI:	he's swim [/] swimming [*] .
+%err:	frimming = swimming
+%mor:	pron|he-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 verb|swim-Part-Pres-S .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|3|PUNCT
+*CHI:	and another fish .
+%mor:	cconj|and det|another-Def-Ind noun|fish .
+%gra:	1|3|CC 2|3|DET 3|0|ROOT 4|3|PUNCT
+*INV:	and another fish , uhhuh .
+%mor:	cconj|and det|another-Def-Ind noun|fish cm|cm intj|uhhuh .
+%gra:	1|3|CC 2|3|DET 3|0|ROOT 4|5|PUNCT 5|3|DISCOURSE 6|3|PUNCT
+*CHI:	&-um <they're , they're> [/] they're glass , look .
+%mor:	pron|they-Prs-Nom-P3~aux|be-Fin-Ind-Pres-P3 noun|glass cm|cm verb|look-Fin-Imp-S .
+%gra:	1|3|NSUBJ 2|3|COP 3|0|ROOT 4|5|PUNCT 5|3|PARATAXIS 6|3|PUNCT
+*INV:	uhhuh .
+%mor:	intj|uhhuh .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	there's all glass on the floor .
+%mor:	pron|there-Int-S1~verb|be-Fin-Ind-Pres-S3 det|all-Def-Tot noun|glass adp|on det|the-Def-Art noun|floor .
+%gra:	1|2|EXPL 2|0|ROOT 3|4|DET 4|2|NSUBJ 5|7|CASE 6|7|DET 7|2|OBL 8|2|PUNCT
+*INV:	why d(o) you think there's glass on the floor ?
+%mor:	adv|why aux|do-Fin-Ind-Pres-S2 pron|you-Prs-Nom-S2 verb|think-Inf-S pron|there-Int-S1~verb|be-Fin-Ind-Pres-S3 noun|glass adp|on det|the-Def-Art noun|floor ?
+%gra:	1|4|ADVMOD 2|4|AUX 3|4|NSUBJ 4|0|ROOT 5|6|EXPL 6|4|CCOMP 7|6|NSUBJ 8|10|CASE 9|10|DET 10|6|OBL 11|4|PUNCT
+*CHI:	what ?
+%mor:	pron|what-Int-S1 ?
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	why is there glass on the floor .
+%mor:	adv|why verb|be-Fin-Ind-Pres-S3 pron|there-Dem-S1 noun|glass adp|on det|the-Def-Art noun|floor .
+%gra:	1|2|ADVMOD 2|0|ROOT 3|2|EXPL 4|2|NSUBJ 5|7|CASE 6|7|DET 7|2|OBL 8|2|PUNCT
+*CHI:	&-um xxx that one there .
+%mor:	sconj|that num|one adv|there .
+%gra:	1|2|MARK 2|0|ROOT 3|2|ADVMOD 4|2|PUNCT
+*CHI:	and another fish .
+%mor:	cconj|and det|another-Def-Ind noun|fish .
+%gra:	1|3|CC 2|3|DET 3|0|ROOT 4|3|PUNCT
+*INV:	uhhuh .
+%mor:	intj|uhhuh .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	and another fish .
+%mor:	cconj|and det|another-Def-Ind noun|fish .
+%gra:	1|3|CC 2|3|DET 3|0|ROOT 4|3|PUNCT
+*CHI:	<and the> [/] and the cat on there .
+%mor:	cconj|and det|the-Def-Art noun|cat adp|on adv|there .
+%gra:	1|3|CC 2|3|DET 3|0|ROOT 4|5|CASE 5|3|NMOD 6|3|PUNCT
+*INV:	uhhuh , the cat puts his paws in there .
+%mor:	intj|uhhuh cm|cm det|the-Def-Art noun|cat verb|put-Fin-Ind-Pres-S3 pron|his-Prs-Gen-S3 noun|paw-Plur-Acc adp|in adv|there .
+%gra:	1|5|DISCOURSE 2|1|PUNCT 3|4|DET 4|5|NSUBJ 5|0|ROOT 6|7|NMOD-POSS 7|5|OBJ 8|9|CASE 9|5|OBL 10|5|PUNCT
+*CHI:	I [/] I play this one now .
+%mor:	pron|I-Prs-Nom-S1 verb|play-Fin-Ind-Pres-S1 det|this-Def-Dem-Sing noun|one-Acc adv|now .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|4|DET 4|2|OBJ 5|2|ADVMOD 6|2|PUNCT
+*INV:	I'll show you some puppets now .
+%mor:	pron|I-Prs-Nom-S1~aux|will-Fin-S verb|show-Inf-S pron|you-Prs-Acc-S2 det|some-Def-Ind noun|puppet-Plur-Acc adv|now .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|3|IOBJ 5|6|DET 6|3|OBJ 7|3|ADVMOD 8|3|PUNCT
+@Situation:	puppets/ constrained
+*INV:	look .
+%mor:	verb|look-Fin-Imp-S .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	I want this one now .
+%mor:	pron|I-Prs-Nom-S1 verb|want-Fin-Ind-Pres-S1 det|this-Def-Dem-Sing noun|one-Acc adv|now .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|4|DET 4|2|OBJ 5|2|ADVMOD 6|2|PUNCT
+*INV:	uhhuh .
+%mor:	intj|uhhuh .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	his teeth .
+%mor:	pron|his-Prs-Gen-S3 noun|tooth-Plur .
+%gra:	1|2|NMOD-POSS 2|0|ROOT 3|2|PUNCT
+*INV:	he shows his teeth , doesn't he ?
+%mor:	pron|he-Prs-Nom-S3 verb|show-Fin-Ind-Pres-S3 pron|his-Prs-Gen-S3 noun|tooth-Plur-Acc cm|cm aux|do-Fin-Ind-Pres-S3~part|not pron|he-Prs-Nom-S3 ?
+%gra:	1|2|NSUBJ 2|0|ROOT 3|4|NMOD-POSS 4|2|OBJ 5|6|PUNCT 6|2|PARATAXIS 7|6|ADVMOD 8|6|NSUBJ 9|2|PUNCT
+*CHI:	uhhuh .
+%mor:	intj|uhhuh .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	shall [?] I put him under here ?
+%mor:	aux|shall-Fin-S pron|I-Prs-Nom-S1 verb|put-Inf-S pron|he-Prs-Acc-S3 adp|under adv|here ?
+%gra:	1|3|AUX 2|3|NSUBJ 3|0|ROOT 4|3|OBJ 5|6|CASE 6|3|OBL 7|3|PUNCT
+*INV:	uhhuh .
+%mor:	intj|uhhuh .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	look , you can put your hand here .
+%mor:	verb|look-Fin-Imp-S cm|cm pron|you-Prs-Nom-S2 aux|can-Fin-S verb|put-Inf-S pron|your-Prs-Gen-S2 noun|hand-Acc adv|here .
+%gra:	1|5|DISCOURSE 2|5|PUNCT 3|5|NSUBJ 4|5|AUX 5|0|ROOT 6|7|NMOD-POSS 7|5|OBJ 8|5|ADVMOD 9|5|PUNCT
+*CHI:	xxx .
+*CHI:	what do [?] you doing ?
+%mor:	pron|what-Int-S1 aux|do-Fin-Ind-Pres-S2 pron|you-Prs-Nom-S2 verb|do-Part-Pres-S ?
+%gra:	1|4|OBJ 2|4|AUX 3|4|NSUBJ 4|0|ROOT 5|4|PUNCT
+*INV:	what are you doing ?
+%mor:	pron|what-Int-S1 aux|be-Fin-Ind-Pres-S2 pron|you-Prs-Nom-S2 verb|do-Part-Pres-S ?
+%gra:	1|4|OBJ 2|4|AUX 3|4|NSUBJ 4|0|ROOT 5|4|PUNCT
+*INV:	you're naughty .
+%mor:	pron|you-Prs-Nom-S2~aux|be-Fin-Ind-Pres-S2 adj|naughty-S1 .
+%gra:	1|3|NSUBJ 2|3|COP 3|0|ROOT 4|3|PUNCT
+*CHI:	I xxx sharp teeth .
+%mor:	pron|I-Prs-Nom-S1 verb|sharp-Fin-Ind-Pres-S1 noun|tooth-Plur-Acc .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|OBJ 4|2|PUNCT
+*INV:	you are naughty .
+%mor:	pron|you-Prs-Nom-S2 aux|be-Fin-Ind-Pres-S2 adj|naughty-S1 .
+%gra:	1|3|NSUBJ 2|3|COP 3|0|ROOT 4|3|PUNCT
+*CHI:	I got sharp teef [: teeth] .
+%mor:	pron|I-Prs-Nom-S1 verb|get-Fin-Ind-Past-S1-Irr adj|sharp-S1 noun|tooth-Plur-Acc .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|4|AMOD 4|2|OBJ 5|2|PUNCT
+*INV:	no you haven't .
+%mor:	intj|no pron|you-Prs-Nom-S2 aux|have-Fin-Ind-Pres-S2~part|not .
+%gra:	1|3|DISCOURSE 2|3|NSUBJ 3|0|ROOT 4|3|ADVMOD 5|3|PUNCT
+*CHI:	&-um I have .
+%mor:	pron|I-Prs-Nom-S1 verb|have-Fin-Ind-Pres-S1 .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|PUNCT
+*INV:	you haven't got sharp teeth .
+%mor:	pron|you-Prs-Nom-S2 aux|have-Fin-Ind-Pres-S2~part|not verb|get-Part-Past-S-Irr adj|sharp-S1 noun|tooth-Plur-Acc .
+%gra:	1|4|NSUBJ 2|4|AUX 3|4|ADVMOD 4|0|ROOT 5|6|AMOD 6|4|OBJ 7|4|PUNCT
+*INV:	but tiger likes school .
+%mor:	cconj|but noun|tiger verb|like-Fin-Ind-Pres-S3 noun|school-Acc .
+%gra:	1|3|CC 2|3|NSUBJ 3|0|ROOT 4|3|OBJ 5|3|PUNCT
+*CHI:	I [//] let's do this one .
+%mor:	verb|let-Fin-Imp-S~pron|we-Prs-Acc-P1 verb|do-Inf-S det|this-Def-Dem-Sing noun|one-Acc .
+%gra:	1|0|ROOT 2|1|OBJ 3|1|XCOMP 4|5|DET 5|3|OBJ 6|1|PUNCT
+*INV:	shall I show you some other pictures ?
+%mor:	aux|shall-Fin-S pron|I-Prs-Nom-S1 verb|show-Inf-S pron|you-Prs-Acc-S2 det|some-Def-Ind adj|other-S1 noun|picture-Plur-Acc ?
+%gra:	1|3|AUX 2|3|NSUBJ 3|0|ROOT 4|3|IOBJ 5|7|DET 6|7|AMOD 7|3|OBJ 8|3|PUNCT
+*CHI:	uhhuh .
+%mor:	intj|uhhuh .
+%gra:	1|0|ROOT 2|1|PUNCT
+@Situation:	pictures/ constrained
+*CHI:	I want this one .
+%mor:	pron|I-Prs-Nom-S1 verb|want-Fin-Ind-Pres-S1 det|this-Def-Dem-Sing noun|one-Acc .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|4|DET 4|2|OBJ 5|2|PUNCT
+*CHI:	this .
+%mor:	pron|this-Dem-S1 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	look , here I've got some pictures .
+%mor:	verb|look-Fin-Imp-S cm|cm adv|here pron|I-Prs-Nom-S1~aux|have-Fin-Ind-Pres-S1 verb|get-Part-Past-S-Irr det|some-Def-Ind noun|picture-Plur-Acc .
+%gra:	1|0|ROOT 2|3|PUNCT 3|1|PARATAXIS 4|6|NSUBJ 5|6|AUX 6|3|ADVCL-RELCL 7|8|DET 8|6|OBJ 9|1|PUNCT
+*INV:	look , these children have lots of pets .
+%mor:	verb|look-Fin-Imp-S cm|cm det|this-Def-Dem-Plur noun|child-Plur verb|have-Fin-Ind-Pres-P3 noun|lot-Plur-Acc adp|of noun|pet-Plur .
+%gra:	1|0|ROOT 2|5|PUNCT 3|4|DET 4|5|NSUBJ 5|1|PARATAXIS 6|5|OBJ 7|8|CASE 8|6|NMOD 9|1|PUNCT
+*CHI:	I want xxx [=! cacket] .
+%mor:	pron|I-Prs-Nom-S1 verb|want-Fin-Ind-Pres-S1 .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|PUNCT
+*INV:	look , every day when John gets sleepy what does he do ?
+%mor:	verb|look-Fin-Imp-S cm|cm det|every-Def-Tot noun|day adv|when propn|John verb|get-Fin-Ind-Pres-S3 adj|sleepy-S1 pron|what-Int-S1 aux|do-Fin-Ind-Pres-S3 pron|he-Prs-Nom-S3 verb|do-Inf-S ?
+%gra:	1|0|ROOT 2|4|PUNCT 3|4|DET 4|1|OBL-UNMARKED 5|7|ADVMOD 6|7|NSUBJ 7|1|ADVCL 8|7|XCOMP 9|12|OBJ 10|12|AUX 11|12|NSUBJ 12|1|PARATAXIS 13|1|PUNCT
+*CHI:	sle::ep .
+%mor:	noun|sleep .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	every day when Mary gets hungry , what does she do ?
+%mor:	det|every-Def-Tot noun|day adv|when propn|Mary verb|get-Fin-Ind-Pres-S3 adj|hungry-S1 cm|cm pron|what-Int-S1 aux|do-Fin-Ind-Pres-S3 pron|she-Prs-Nom-S3 verb|do-Inf-S ?
+%gra:	1|2|DET 2|11|OBL-UNMARKED 3|5|ADVMOD 4|5|NSUBJ 5|11|ADVCL 6|5|XCOMP 7|5|PUNCT 8|11|OBJ 9|11|AUX 10|11|NSUBJ 11|0|ROOT 12|11|PUNCT
+*CHI:	sle::ep .
+%mor:	noun|sleep .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	this is Peter .
+%mor:	pron|this-Dem-S1 aux|be-Fin-Ind-Pres-S3 propn|Peter .
+%gra:	1|3|NSUBJ 2|3|COP 3|0|ROOT 4|3|PUNCT
+*INV:	and yesterday was Peter's birthday .
+%mor:	cconj|and noun|yesterday aux|be-Fin-Ind-Past-S3-Irr propn|Peter~part|s noun|birthday .
+%gra:	1|6|CC 2|6|NSUBJ 3|6|COP 4|6|NMOD-POSS 5|4|CASE 6|0|ROOT 7|6|PUNCT
+*INV:	and yesterday when William came home he saw that his brother +...
+%mor:	cconj|and noun|yesterday adv|when propn|William verb|come-Fin-Ind-Past-S3-Irr adv|home pron|he-Prs-Nom-S3 verb|see-Fin-Ind-Past-S3-Irr sconj|that pron|his-Prs-Gen-S3 noun|brother +...
+%gra:	1|8|CC 2|8|OBL-UNMARKED 3|5|ADVMOD 4|5|NSUBJ 5|8|ADVCL 6|5|ADVMOD 7|8|NSUBJ 8|0|ROOT 9|11|MARK 10|11|NMOD-POSS 11|8|CCOMP 12|8|PUNCT
+*CHI:	O .
+%mor:	noun|O .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	what was he doing ?
+%mor:	pron|what-Int-S1 aux|be-Fin-Ind-Past-S3-Irr pron|he-Prs-Nom-S3 verb|do-Part-Pres-S ?
+%gra:	1|4|OBJ 2|4|AUX 3|4|NSUBJ 4|0|ROOT 5|4|PUNCT
+*CHI:	playing .
+%mor:	verb|play-Part-Pres-S .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	uhhuh .
+%mor:	intj|uhhuh .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	these are Sally and Jane and they climbed up into this tree .
+%mor:	pron|this-Dem-P1 aux|be-Fin-Ind-Pres-P3 propn|Sally cconj|and propn|Jane cconj|and pron|they-Prs-Nom-P3 verb|climb-Fin-Ind-Past-P3 adp|up adp|into det|this-Def-Dem-Sing noun|tree .
+%gra:	1|3|NSUBJ 2|3|COP 3|0|ROOT 4|5|CC 5|3|CONJ 6|8|CC 7|8|NSUBJ 8|3|CONJ 9|8|COMPOUND-PRT 10|12|CASE 11|12|DET 12|8|OBL 13|3|PUNCT
+*INV:	if they fall out of the tree now +...
+%mor:	sconj|if pron|they-Prs-Nom-P3 verb|fall-Fin-Ind-Pres-P3 adp|out adp|of det|the-Def-Art noun|tree adv|now +...
+%gra:	1|3|MARK 2|3|NSUBJ 3|0|ROOT 4|7|CASE 5|4|FIXED 6|7|DET 7|3|OBL 8|3|ADVMOD 9|3|PUNCT
+*CHI:	O .
+%mor:	noun|O .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	James wanted to get some biscuits from the table .
+%mor:	propn|James verb|want-Fin-Ind-Past-S3 part|to verb|get-Inf-S det|some-Def-Ind noun|biscuit-Plur-Acc adp|from det|the-Def-Art noun|table .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|4|MARK 4|2|XCOMP 5|6|DET 6|4|OBJ 7|9|CASE 8|9|DET 9|4|OBL 10|2|PUNCT
+*INV:	so he stood on tiptoes and he stretched and he stretched but +...
+%mor:	adv|so pron|he-Prs-Nom-S3 verb|stand-Fin-Ind-Past-S3-Irr adp|on noun|tiptoe-Plur cconj|and pron|he-Prs-Nom-S3 verb|stretch-Fin-Ind-Past-S3 cconj|and pron|he-Prs-Nom-S3 verb|stretch-Fin-Ind-Past-S3 cconj|but +...
+%gra:	1|3|ADVMOD 2|3|NSUBJ 3|0|ROOT 4|5|CASE 5|3|OBL 6|8|CC 7|8|NSUBJ 8|3|CONJ 9|11|CC 10|11|NSUBJ 11|8|CONJ 12|3|CONJ 13|3|PUNCT
+*CHI:	O .
+%mor:	noun|O .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	they wanna go into bed , don't they ?
+%mor:	pron|they-Prs-Nom-P3 aux|wanna-Fin-Ind-Pres-P3 verb|go-Fin-Ind-Pres-P3 adp|into noun|bed cm|cm aux|do-Fin-Ind-Pres-P3~part|not pron|they-Prs-Nom-P3 ?
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|5|CASE 5|3|OBL 6|7|PUNCT 7|3|PARATAXIS 8|7|ADVMOD 9|7|NSUBJ 10|3|PUNCT
+*INV:	uhhuh .
+%mor:	intj|uhhuh .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	and this is Eddie and he didn't know how to tie his shoes .
+%mor:	cconj|and pron|this-Dem-S1 aux|be-Fin-Ind-Pres-S3 propn|Eddie cconj|and pron|he-Prs-Nom-S3 aux|do-Fin-Ind-Past-S3-Irr~part|not verb|know-Inf-S adv|how part|to verb|tie-Inf-S pron|his-Prs-Gen-S3 noun|shoe-Plur-Acc .
+%gra:	1|4|CC 2|4|NSUBJ 3|4|COP 4|0|ROOT 5|9|CC 6|9|NSUBJ 7|9|AUX 8|9|ADVMOD 9|4|CONJ 10|12|ADVMOD 11|12|MARK 12|9|CCOMP 13|14|NMOD-POSS 14|12|OBJ 15|4|PUNCT
+*INV:	so he asked if his mummie +...
+%mor:	adv|so pron|he-Prs-Nom-S3 verb|ask-Fin-Ind-Past-S3 sconj|if pron|his-Prs-Gen-S3 noun|mummie +...
+%gra:	1|3|ADVMOD 2|3|NSUBJ 3|0|ROOT 4|6|MARK 5|6|NMOD-POSS 6|3|CCOMP 7|3|PUNCT
+*CHI:	O .
+%mor:	noun|O .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	look .
+%mor:	verb|look-Fin-Imp-S .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	they wanna go on the bus , don't they ?
+%mor:	pron|they-Prs-Nom-P3 aux|wanna-Fin-Ind-Pres-P3 verb|go-Fin-Ind-Pres-P3 adp|on det|the-Def-Art noun|bus cm|cm aux|do-Fin-Ind-Pres-P3~part|not pron|they-Prs-Nom-P3 ?
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|6|CASE 5|6|DET 6|3|OBL 7|8|PUNCT 8|3|PARATAXIS 9|8|ADVMOD 10|8|NSUBJ 11|3|PUNCT
+*INV:	uhhuh .
+%mor:	intj|uhhuh .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	anyway .
+%mor:	intj|anyway .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	xxx .
+*CHI:	xxx that one xxx .
+%mor:	det|that-Def-Dem-Sing num|one .
+%gra:	1|2|DET 2|0|ROOT 3|2|PUNCT
+*CHI:	that one .
+%mor:	det|that-Def-Dem-Sing num|one .
+%gra:	1|2|DET 2|0|ROOT 3|2|PUNCT
+*INV:	what is that one &=points ?
+%mor:	pron|what-Int-S1 aux|be-Fin-Ind-Pres-S3 det|that-Def-Dem-Sing noun|one ?
+%gra:	1|0|ROOT 2|1|COP 3|4|DET 4|1|NSUBJ 5|1|PUNCT
+*CHI:	church one .
+%mor:	noun|church num|one .
+%gra:	1|0|ROOT 2|1|FLAT 3|1|PUNCT
+*CHI:	window .
+%mor:	noun|window .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	that one's a house .
+%mor:	sconj|that pron|one-Prs-S3~aux|be-Fin-Ind-Pres-S3 det|a-Ind-Art noun|house .
+%gra:	1|5|MARK 2|5|NSUBJ 3|5|COP 4|5|DET 5|0|ROOT 6|5|PUNCT
+*INV:	uhhuh .
+%mor:	intj|uhhuh .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	that one xxx .
+%mor:	det|that-Def-Dem-Sing num|one .
+%gra:	1|2|DET 2|0|ROOT 3|2|PUNCT
+*INV:	Mike lives in one of these houses .
+%mor:	propn|Mike verb|live-Fin-Ind-Pres-S3 adp|in num|one adp|of det|this-Def-Dem-Plur noun|house-Plur .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|4|CASE 4|2|OBL 5|7|CASE 6|7|DET 7|4|NMOD 8|2|PUNCT
+*INV:	and this is the house +...
+%mor:	cconj|and pron|this-Dem-S1 aux|be-Fin-Ind-Pres-S3 det|the-Def-Art noun|house +...
+%gra:	1|5|CC 2|5|NSUBJ 3|5|COP 4|5|DET 5|0|ROOT 6|5|PUNCT
+*CHI:	O .
+%mor:	noun|O .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	and what about [/] about this one ?
+%mor:	cconj|and pron|what-Int-S1 adp|about det|this-Def-Dem-Sing noun|one ?
+%gra:	1|2|CC 2|0|ROOT 3|5|CASE 4|5|DET 5|2|NMOD 6|2|PUNCT
+*INV:	it's a small house , isn't it ?
+%mor:	pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 det|a-Ind-Art adj|small-S1 noun|house cm|cm aux|be-Fin-Ind-Pres-S3~part|not pron|it-Prs-Nom-S3 ?
+%gra:	1|5|NSUBJ 2|5|COP 3|5|DET 4|5|AMOD 5|0|ROOT 6|7|PUNCT 7|5|PARATAXIS 8|7|ADVMOD 9|7|NSUBJ 10|5|PUNCT
+*INV:	look .
+%mor:	verb|look-Fin-Imp-S .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	mummie has made some cake .
+%mor:	noun|mummie aux|have-Fin-Ind-Pres-S3 verb|make-Part-Past-S-Irr det|some-Def-Ind noun|cake-Acc .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|5|DET 5|3|OBJ 6|3|PUNCT
+*INV:	and Christine has bought some cakes from the shop .
+%mor:	cconj|and propn|Christine aux|have-Fin-Ind-Pres-S3 verb|buy-Part-Past-S-Irr det|some-Def-Ind noun|cake-Plur-Acc adp|from det|the-Def-Art noun|shop .
+%gra:	1|4|CC 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|6|DET 6|4|OBJ 7|9|CASE 8|9|DET 9|4|OBL 10|4|PUNCT
+*INV:	and she's eating them .
+%mor:	cconj|and pron|she-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 verb|eat-Part-Pres-S pron|they-Prs-Acc-P3 .
+%gra:	1|4|CC 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|4|OBJ 6|4|PUNCT
+*INV:	these are Ron and Paul and they had a race .
+%mor:	pron|this-Dem-P1 aux|be-Fin-Ind-Pres-P3 propn|Ron cconj|and propn|Paul cconj|and pron|they-Prs-Nom-P3 verb|have-Fin-Ind-Past-P3-Irr det|a-Ind-Art noun|race-Acc .
+%gra:	1|3|NSUBJ 2|3|COP 3|0|ROOT 4|5|CC 5|3|CONJ 6|8|CC 7|8|NSUBJ 8|3|CONJ 9|10|DET 10|8|OBJ 11|3|PUNCT
+*INV:	these are Debbie and her sister .
+%mor:	pron|this-Dem-P1 aux|be-Fin-Ind-Pres-P3 propn|Debbie cconj|and pron|her-Prs-Gen-S3 noun|sister .
+%gra:	1|3|NSUBJ 2|3|COP 3|0|ROOT 4|6|CC 5|6|NMOD-POSS 6|3|CONJ 7|3|PUNCT
+*INV:	this is Cathy .
+%mor:	pron|this-Dem-S1 aux|be-Fin-Ind-Pres-S3 propn|Cathy .
+%gra:	1|3|NSUBJ 2|3|COP 3|0|ROOT 4|3|PUNCT
+*INV:	Cathy's balloon is big , Jack's is even bigger , but Tony's is &~t the +...
+%mor:	propn|Cathy~part|s noun|balloon aux|be-Fin-Ind-Pres-S3 adj|big-S1 cm|cm propn|Jack~part|s aux|be-Fin-Ind-Pres-S3 adv|even adj|big-Cmp-S1 cm|cm cconj|but propn|Tony~part|s aux|be-Fin-Ind-Pres-S3 det|the-Def-Art +...
+%gra:	1|3|NMOD-POSS 2|1|CASE 3|5|NSUBJ 4|5|COP 5|0|ROOT 6|11|PUNCT 7|11|NSUBJ 8|7|CASE 9|11|COP 10|11|ADVMOD 11|5|CONJ 12|17|PUNCT 13|17|CC 14|17|NSUBJ 15|14|CASE 16|17|COP 17|5|CONJ 18|5|PUNCT
+*CHI:	biggest .
+%mor:	adj|big-Sup-S1 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	uhhuh .
+%mor:	intj|uhhuh .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	I [/] I want this one now .
+%mor:	pron|I-Prs-Nom-S1 verb|want-Fin-Ind-Pres-S1 det|this-Def-Dem-Sing noun|one-Acc adv|now .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|4|DET 4|2|OBJ 5|2|ADVMOD 6|2|PUNCT
+*INV:	we're going to do this in a minute .
+%mor:	pron|we-Prs-Nom-P1~aux|be-Fin-Ind-Pres-P1 verb|go-Part-Pres-S part|to verb|do-Inf-S pron|this-Dem-S1 adp|in det|a-Ind-Art noun|minute .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|5|MARK 5|3|XCOMP 6|5|OBJ 7|9|CASE 8|9|DET 9|5|OBL 10|3|PUNCT
+*INV:	I show you some more pictures and then we do that one shall we ?
+%mor:	pron|I-Prs-Nom-S1 verb|show-Fin-Ind-Pres-S1 pron|you-Prs-Acc-S2 det|some-Def-Ind adj|more-Cmp-S1 noun|picture-Plur-Acc cconj|and adv|then pron|we-Prs-Nom-P1 verb|do-Fin-Ind-Pres-P1 det|that-Def-Dem-Sing pron|one-Prs-S3 aux|shall-Fin-S pron|we-Prs-Nom-P1 ?
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|IOBJ 4|6|DET 5|6|AMOD 6|2|OBJ 7|10|CC 8|10|ADVMOD 9|10|NSUBJ 10|2|CONJ 11|13|OBJ 12|13|NSUBJ 13|10|CCOMP 14|2|PARATAXIS 15|2|PUNCT
+@Situation:	AKS pictures/ constrained
+*INV:	look , what's happening here ?
+%mor:	verb|look-Fin-Imp-S cm|cm pron|what-Int-S1~aux|be-Fin-Ind-Pres-S3 verb|happen-Part-Pres-S adv|here ?
+%gra:	1|0|ROOT 2|5|PUNCT 3|5|NSUBJ 4|5|AUX 5|1|PARATAXIS 6|5|ADVMOD 7|1|PUNCT
+*CHI:	I want this one .
+%mor:	pron|I-Prs-Nom-S1 verb|want-Fin-Ind-Pres-S1 det|this-Def-Dem-Sing noun|one-Acc .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|4|DET 4|2|OBJ 5|2|PUNCT
+*CHI:	&-um the balloon , look .
+%mor:	det|the-Def-Art noun|balloon cm|cm verb|look-Fin-Imp-S .
+%gra:	1|2|DET 2|0|ROOT 3|4|PUNCT 4|2|PARATAXIS 5|2|PUNCT
+*INV:	uhhuh .
+%mor:	intj|uhhuh .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	that balloon .
+%mor:	det|that-Def-Dem-Sing noun|balloon .
+%gra:	1|2|DET 2|0|ROOT 3|2|PUNCT
+*INV:	what is happening ?
+%mor:	pron|what-Int-S1 aux|be-Fin-Ind-Pres-S3 verb|happen-Part-Pres-S ?
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|3|PUNCT
+*CHI:	it burst .
+%mor:	pron|it-Prs-Nom-S3 verb|burst-Fin-Ind-Past-S3-Irr .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|PUNCT
+*INV:	it burst , isn't it ?
+%mor:	pron|it-Prs-Nom-S3 verb|burst-Fin-Ind-Past-S3-Irr cm|cm aux|be-Fin-Ind-Pres-S3~part|not pron|it-Prs-Nom-S3 ?
+%gra:	1|2|NSUBJ 2|0|ROOT 3|4|PUNCT 4|2|PARATAXIS 5|4|ADVMOD 6|4|NSUBJ 7|2|PUNCT
+*CHI:	he's got another one .
+%mor:	pron|he-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 verb|get-Part-Past-S-Irr det|another-Def-Ind noun|one-Acc .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|5|DET 5|3|OBJ 6|3|PUNCT
+*INV:	he's got another one , hasn't he ?
+%mor:	pron|he-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 verb|get-Part-Past-S-Irr det|another-Def-Ind noun|one-Acc cm|cm aux|have-Fin-Ind-Pres-S3~part|not pron|he-Prs-Nom-S3 ?
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|5|DET 5|3|OBJ 6|7|PUNCT 7|3|PARATAXIS 8|7|ADVMOD 9|7|NSUBJ 10|3|PUNCT
+*CHI:	<that one> [/] that blow away , <doesn't> [?] it ?
+%mor:	pron|that-Dem verb|blow-Inf-S adv|away cm|cm aux|do-Fin-Ind-Pres-S3~part|not pron|it-Prs-Nom-S3 ?
+%gra:	1|2|NSUBJ 2|5|PARATAXIS 3|2|ADVMOD 4|5|PUNCT 5|0|ROOT 6|5|ADVMOD 7|5|NSUBJ 8|5|PUNCT
+*INV:	uhhuh .
+%mor:	intj|uhhuh .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	he's let go off it , <doesn't> [?] he ?
+%mor:	pron|he-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 verb|let-Part-Past-S-Irr verb|go-Inf-S adp|off pron|it-Prs-Acc-S3 cm|cm aux|do-Fin-Ind-Pres-S3~part|not pron|he-Prs-Nom-S3 ?
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|3|XCOMP 5|6|CASE 6|4|OBL 7|8|PUNCT 8|3|PARATAXIS 9|8|ADVMOD 10|8|NSUBJ 11|3|PUNCT
+*INV:	he did , yes .
+%mor:	pron|he-Prs-Nom-S3 aux|do-Fin-Ind-Past-S3-Irr cm|cm intj|yes .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|4|PUNCT 4|2|DISCOURSE 5|2|PUNCT
+*INV:	and what does he do ?
+%mor:	cconj|and pron|what-Int-S1 aux|do-Fin-Ind-Pres-S3 pron|he-Prs-Nom-S3 verb|do-Inf-S ?
+%gra:	1|5|CC 2|5|OBJ 3|5|AUX 4|5|NSUBJ 5|0|ROOT 6|5|PUNCT
+*CHI:	flew [?] up , <doesn't> [?] it ?
+%mor:	verb|fly-Fin-Ind-Past-S1-Irr adp|up cm|cm aux|do-Fin-Ind-Pres-S3~part|not pron|it-Prs-Nom-S3 ?
+%gra:	1|0|ROOT 2|1|COMPOUND-PRT 3|4|PUNCT 4|1|PARATAXIS 5|4|ADVMOD 6|4|NSUBJ 7|1|PUNCT
+*INV:	and the little boy is crying , isn't he ?
+%mor:	cconj|and det|the-Def-Art adj|little-S1 noun|boy aux|be-Fin-Ind-Pres-S3 verb|cry-Part-Pres-S cm|cm aux|be-Fin-Ind-Pres-S3~part|not pron|he-Prs-Nom-S3 ?
+%gra:	1|6|CC 2|4|DET 3|4|AMOD 4|6|NSUBJ 5|6|AUX 6|0|ROOT 7|8|PUNCT 8|6|PARATAXIS 9|8|ADVMOD 10|8|NSUBJ 11|6|PUNCT
+@Situation:	Jim's people/ unconstrained
+*INV:	now you can look in these pictures .
+%mor:	adv|now pron|you-Prs-Nom-S2 aux|can-Fin-S verb|look-Inf-S adp|in det|this-Def-Dem-Plur noun|picture-Plur .
+%gra:	1|4|ADVMOD 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|7|CASE 6|7|DET 7|4|OBL 8|4|PUNCT
+*INV:	they're big ones .
+%mor:	pron|they-Prs-Nom-P3~aux|be-Fin-Ind-Pres-P3 adj|big-S1 noun|one-Plur .
+%gra:	1|4|NSUBJ 2|4|COP 3|4|AMOD 4|0|ROOT 5|4|PUNCT
+*INV:	look .
+%mor:	verb|look-Fin-Imp-S .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	this one .
+%mor:	det|this-Def-Dem-Sing noun|one .
+%gra:	1|2|DET 2|0|ROOT 3|2|PUNCT
+*CHI:	he [/] he xxx in there , <doesn't> [?] he .
+%mor:	pron|he-Prs-Nom-S3 adp|in adv|there cm|cm aux|do-Fin-Ind-Pres-S3~part|not pron|he-Prs-Nom-S3 .
+%gra:	1|5|NSUBJ 2|3|CASE 3|1|NMOD 4|1|PUNCT 5|0|ROOT 6|5|ADVMOD 7|5|NSUBJ 8|5|PUNCT
+*INV:	uhhuh .
+%mor:	intj|uhhuh .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	<he's> [//] we got all the pictures now .
+%mor:	pron|we-Prs-Nom-P1 verb|get-Fin-Ind-Past-P1-Irr det|all-Def-Tot det|the-Def-Art noun|picture-Plur-Acc adv|now .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|5|DET-PREDET 4|5|DET 5|2|OBJ 6|2|ADVMOD 7|2|PUNCT
+*CHI:	got all the pictures .
+%mor:	verb|get-Fin-Ind-Past-S1-Irr det|all-Def-Tot det|the-Def-Art noun|picture-Plur-Acc .
+%gra:	1|0|ROOT 2|4|DET-PREDET 3|4|DET 4|1|OBJ 5|1|PUNCT
+*INV:	look , they are the same .
+%mor:	verb|look-Fin-Imp-S cm|cm pron|they-Prs-Nom-P3 aux|be-Fin-Ind-Pres-P3 det|the-Def-Art adj|same-S1 .
+%gra:	1|0|ROOT 2|6|PUNCT 3|6|NSUBJ 4|6|COP 5|6|DET 6|1|PARATAXIS 7|1|PUNCT
+*CHI:	uhhuh .
+%mor:	intj|uhhuh .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	xxx that one .
+%mor:	det|that-Def-Dem-Sing num|one .
+%gra:	1|2|DET 2|0|ROOT 3|2|PUNCT
+*CHI:	all the same , <don't> [?] it ?
+%mor:	det|all-Def-Tot det|the-Def-Art adj|same-S1 cm|cm aux|do-Fin-Imp-S~part|not pron|it-Prs-Nom-S3 ?
+%gra:	1|3|DET-PREDET 2|3|DET 3|0|ROOT 4|5|PUNCT 5|3|PARATAXIS 6|5|ADVMOD 7|5|NSUBJ 8|3|PUNCT
+*INV:	they're all the same .
+%mor:	pron|they-Prs-Nom-P3~aux|be-Fin-Ind-Pres-P3 det|all-Def-Tot det|the-Def-Art adj|same-S1 .
+%gra:	1|5|NSUBJ 2|5|COP 3|5|DET-PREDET 4|5|DET 5|0|ROOT 6|5|PUNCT
+*INV:	it's the same boy .
+%mor:	pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 det|the-Def-Art adj|same-S1 noun|boy .
+%gra:	1|5|NSUBJ 2|5|COP 3|5|DET 4|5|AMOD 5|0|ROOT 6|5|PUNCT
+*CHI:	look , that [/] that one's smiling .
+%mor:	verb|look-Fin-Imp-S cm|cm sconj|that pron|one-Prs-S3~part|s noun|smile-Ger .
+%gra:	1|0|ROOT 2|6|PUNCT 3|6|MARK 4|6|NMOD-POSS 5|4|CASE 6|1|PARATAXIS 7|1|PUNCT
+*INV:	he's smiling , yes .
+%mor:	pron|he-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 verb|smile-Part-Pres-S cm|cm intj|yes .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|5|PUNCT 5|3|DISCOURSE 6|3|PUNCT
+*CHI:	some more pictures .
+%mor:	det|some-Def-Ind adj|more-Cmp-S1 noun|picture-Plur .
+%gra:	1|3|DET 2|3|AMOD 3|0|ROOT 4|3|PUNCT
+*CHI:	he's holding that , isn't he ?
+%mor:	pron|he-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 verb|hold-Part-Pres-S pron|that-Dem cm|cm aux|be-Fin-Ind-Pres-S3~part|not pron|he-Prs-Nom-S3 ?
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|3|OBJ 5|6|PUNCT 6|3|PARATAXIS 7|6|ADVMOD 8|6|NSUBJ 9|3|PUNCT
+*INV:	he's holding that , yes .
+%mor:	pron|he-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 verb|hold-Part-Pres-S pron|that-Dem cm|cm intj|yes .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|3|OBJ 5|6|PUNCT 6|3|DISCOURSE 7|3|PUNCT
+*INV:	it's a newspaper .
+%mor:	pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 det|a-Ind-Art noun|newspaper .
+%gra:	1|4|NSUBJ 2|4|COP 3|4|DET 4|0|ROOT 5|4|PUNCT
+*INV:	that's a different one .
+%mor:	pron|that-Dem~aux|be-Fin-Ind-Pres-S3 det|a-Ind-Art adj|different-S1 noun|one .
+%gra:	1|5|NSUBJ 2|5|COP 3|5|DET 4|5|AMOD 5|0|ROOT 6|5|PUNCT
+*CHI:	he's waiting for his dinner , isn't he ?
+%mor:	pron|he-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 verb|wait-Part-Pres-S adp|for pron|his-Prs-Gen-S3 noun|dinner cm|cm aux|be-Fin-Ind-Pres-S3~part|not pron|he-Prs-Nom-S3 ?
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|6|CASE 5|6|NMOD-POSS 6|3|OBL 7|8|PUNCT 8|3|PARATAXIS 9|8|ADVMOD 10|8|NSUBJ 11|3|PUNCT
+*INV:	he's waiting for his dinner , yes .
+%mor:	pron|he-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 verb|wait-Part-Pres-S adp|for pron|his-Prs-Gen-S3 noun|dinner cm|cm intj|yes .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|6|CASE 5|6|NMOD-POSS 6|3|OBL 7|8|PUNCT 8|3|DISCOURSE 9|3|PUNCT
+*CHI:	that's the same .
+%mor:	pron|that-Dem~aux|be-Fin-Ind-Pres-S3 det|the-Def-Art adj|same-S1 .
+%gra:	1|4|NSUBJ 2|4|COP 3|4|DET 4|0|ROOT 5|4|PUNCT
+*CHI:	that's the same , isn't it ?
+%mor:	pron|that-Dem~aux|be-Fin-Ind-Pres-S3 det|the-Def-Art adj|same-S1 cm|cm aux|be-Fin-Ind-Pres-S3~part|not pron|it-Prs-Nom-S3 ?
+%gra:	1|4|NSUBJ 2|4|COP 3|4|DET 4|0|ROOT 5|6|PUNCT 6|4|PARATAXIS 7|6|ADVMOD 8|6|NSUBJ 9|4|PUNCT
+*INV:	it's the same boy but mummie's bringing him some dinner now .
+%mor:	pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 det|the-Def-Art adj|same-S1 noun|boy cconj|but noun|mummie~aux|be-Fin-Ind-Pres-S3 verb|bring-Part-Pres-S pron|he-Prs-Acc-S3 det|some-Def-Ind noun|dinner-Acc adv|now .
+%gra:	1|5|NSUBJ 2|5|COP 3|5|DET 4|5|AMOD 5|0|ROOT 6|9|CC 7|9|NSUBJ 8|9|AUX 9|5|CONJ 10|9|IOBJ 11|12|DET 12|9|OBJ 13|9|ADVMOD 14|5|PUNCT
+*CHI:	that's the same .
+%mor:	pron|that-Dem~aux|be-Fin-Ind-Pres-S3 det|the-Def-Art adj|same-S1 .
+%gra:	1|4|NSUBJ 2|4|COP 3|4|DET 4|0|ROOT 5|4|PUNCT
+*INV:	that's the same but now the little boy is all dirty .
+%mor:	pron|that-Dem~aux|be-Fin-Ind-Pres-S3 det|the-Def-Art adj|same-S1 cconj|but adv|now det|the-Def-Art adj|little-S1 noun|boy aux|be-Fin-Ind-Pres-S3 adv|all adj|dirty-S1 .
+%gra:	1|4|NSUBJ 2|4|COP 3|4|DET 4|0|ROOT 5|12|CC 6|12|ADVMOD 7|9|DET 8|9|AMOD 9|12|NSUBJ 10|12|COP 11|12|ADVMOD 12|4|CONJ 13|4|PUNCT
+*CHI:	what dat [: that] one doing ?
+%mor:	pron|what-Int-S1 det|that-Def-Dem-Sing noun|one verb|do-Ger-S ?
+%gra:	1|0|ROOT 2|3|DET 3|4|NSUBJ 4|1|ACL-RELCL 5|1|PUNCT
+*INV:	what he's doing [^ ns] ?
+%mor:	pron|what-Int-S1 pron|he-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 verb|do-Part-Pres-S ?
+%gra:	1|0|ROOT 2|4|NSUBJ 3|4|AUX 4|1|ACL-RELCL 5|1|PUNCT
+*INV:	he's been naughty .
+%mor:	pron|he-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 aux|be-Part-Past-S-Irr adj|naughty-S1 .
+%gra:	1|4|NSUBJ 2|4|AUX 3|4|COP 4|0|ROOT 5|4|PUNCT
+*INV:	look , his jumper is torn .
+%mor:	verb|look-Fin-Imp-S cm|cm pron|his-Prs-Gen-S3 noun|jumper aux|be-Fin-Ind-Pres-S3 adj|torn-S1 .
+%gra:	1|0|ROOT 2|6|PUNCT 3|4|NMOD-POSS 4|6|NSUBJ 5|6|COP 6|1|PARATAXIS 7|1|PUNCT
+*INV:	and he's all dirty .
+%mor:	cconj|and pron|he-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 adv|all adj|dirty-S1 .
+%gra:	1|5|CC 2|5|NSUBJ 3|5|COP 4|5|ADVMOD 5|0|ROOT 6|5|PUNCT
+*CHI:	what dat [: that] one doing ?
+%mor:	pron|what-Int-S1 det|that-Def-Dem-Sing noun|one verb|do-Ger-S ?
+%gra:	1|0|ROOT 2|3|DET 3|4|NSUBJ 4|1|ACL-RELCL 5|1|PUNCT
+*INV:	which one ?
+%mor:	det|which-Def-Int noun|one ?
+%gra:	1|2|DET 2|0|ROOT 3|2|PUNCT
+*INV:	this one ?
+%mor:	det|this-Def-Dem-Sing noun|one ?
+%gra:	1|2|DET 2|0|ROOT 3|2|PUNCT
+*INV:	he's put up his tent .
+%mor:	pron|he-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 verb|put-Part-Past-S-Irr adp|up pron|his-Prs-Gen-S3 noun|tent-Acc .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|3|COMPOUND-PRT 5|6|NMOD-POSS 6|3|OBJ 7|3|PUNCT
+*INV:	he's sleeping in it .
+%mor:	pron|he-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 verb|sleep-Part-Pres-S adp|in pron|it-Prs-Acc-S3 .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|5|CASE 5|3|OBL 6|3|PUNCT
+*CHI:	what dat [: that] one doing ?
+%mor:	pron|what-Int-S1 det|that-Def-Dem-Sing noun|one verb|do-Ger-S ?
+%gra:	1|0|ROOT 2|3|DET 3|4|NSUBJ 4|1|ACL-RELCL 5|1|PUNCT
+*INV:	he's watching television .
+%mor:	pron|he-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 verb|watch-Part-Pres-S noun|television-Acc .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|3|OBJ 5|3|PUNCT
+*INV:	that's a television .
+%mor:	pron|that-Dem~aux|be-Fin-Ind-Pres-S3 det|a-Ind-Art noun|television .
+%gra:	1|4|NSUBJ 2|4|COP 3|4|DET 4|0|ROOT 5|4|PUNCT
+*CHI:	it's not on though .
+%mor:	pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 part|not adp|on adv|though .
+%gra:	1|4|NSUBJ 2|4|COP 3|4|ADVMOD 4|0|ROOT 5|4|ADVMOD 6|4|PUNCT
+*INV:	no , it's not on .
+%mor:	intj|no cm|cm pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 part|not adp|on .
+%gra:	1|6|DISCOURSE 2|1|PUNCT 3|6|NSUBJ 4|6|COP 5|6|ADVMOD 6|0|ROOT 7|6|PUNCT
+*INV:	and she doesn't know where to go .
+%mor:	cconj|and pron|she-Prs-Nom-S3 aux|do-Fin-Ind-Pres-S3~part|not verb|know-Inf-S adv|where part|to verb|go-Inf-S .
+%gra:	1|5|CC 2|5|NSUBJ 3|5|AUX 4|5|ADVMOD 5|0|ROOT 6|5|OBJ 7|8|MARK 8|6|ACL 9|5|PUNCT
+*CHI:	<he's> [//] hers [?] got big shoes on .
+%mor:	pron|her-Prs-S3 verb|get-Fin-Ind-Past-S3-Irr adj|big-S1 noun|shoe-Plur-Acc adp|on .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|4|AMOD 4|2|OBJ 5|2|OBL 6|2|PUNCT
+*CHI:	what that one doing then ?
+%mor:	pron|what-Int-S1 det|that-Def-Dem-Sing noun|one verb|do-Ger-S adv|then ?
+%gra:	1|0|ROOT 2|3|DET 3|4|NSUBJ 4|1|ACL-RELCL 5|4|ADVMOD 6|1|PUNCT
+*INV:	he's putting a light on .
+%mor:	pron|he-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 verb|put-Part-Pres-S det|a-Ind-Art noun|light-Acc adp|on .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|5|DET 5|3|OBJ 6|3|OBL 7|3|PUNCT
+*CHI:	he wanna smoke .
+%mor:	pron|he-Prs-Nom-S3 verb|wanna-Fin-Ind-Pres-S noun|smoke-Acc .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|OBJ 4|2|PUNCT
+*INV:	he wants to smoke , uhhuh .
+%mor:	pron|he-Prs-Nom-S3 verb|want-Fin-Ind-Pres-S3 part|to verb|smoke-Inf-S cm|cm intj|uhhuh .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|4|MARK 4|2|XCOMP 5|6|PUNCT 6|2|DISCOURSE 7|2|PUNCT
+*CHI:	he's not naughty now .
+%mor:	pron|he-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 part|not adj|naughty-S1 adv|now .
+%gra:	1|4|NSUBJ 2|4|COP 3|4|ADVMOD 4|0|ROOT 5|4|ADVMOD 6|4|PUNCT
+*INV:	he's not naughty , no .
+%mor:	pron|he-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 part|not adj|naughty-S1 cm|cm intj|no .
+%gra:	1|4|NSUBJ 2|4|COP 3|4|ADVMOD 4|0|ROOT 5|6|PUNCT 6|4|DISCOURSE 7|4|PUNCT
+*CHI:	he [/] he's <doing like> [/] doing like that , isn't he ?
+%mor:	pron|he-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 verb|do-Part-Pres-S adp|like pron|that-Dem cm|cm aux|be-Fin-Ind-Pres-S3~part|not pron|he-Prs-Nom-S3 ?
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|5|CASE 5|3|OBL 6|7|PUNCT 7|3|PARATAXIS 8|7|ADVMOD 9|7|NSUBJ 10|3|PUNCT
+*INV:	yes .
+%mor:	intj|yes .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	he's sleeping in his house now .
+%mor:	pron|he-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 verb|sleep-Part-Pres-S adp|in pron|his-Prs-Gen-S3 noun|house adv|now .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|6|CASE 5|6|NMOD-POSS 6|3|OBL 7|3|ADVMOD 8|3|PUNCT
+*INV:	yes , yes and he's smiling .
+%mor:	intj|yes cm|cm intj|yes cconj|and pron|he-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 verb|smile-Part-Pres-S .
+%gra:	1|3|DISCOURSE 2|1|PUNCT 3|0|ROOT 4|7|CC 5|7|NSUBJ 6|7|AUX 7|3|CONJ 8|3|PUNCT
+*INV:	look at him .
+%mor:	verb|look-Fin-Imp-S adp|at pron|he-Prs-Acc-S3 .
+%gra:	1|0|ROOT 2|3|CASE 3|1|OBL 4|1|PUNCT
+*CHI:	he [/] &-um he's all dressed up .
+%mor:	pron|he-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 adv|all verb|dress-Part-Past-S adp|up .
+%gra:	1|4|NSUBJ-PASS 2|4|AUX-PASS 3|4|ADVMOD 4|0|ROOT 5|4|COMPOUND-PRT 6|4|PUNCT
+*INV:	he's dressed up , isn't he , uhhuh .
+%mor:	pron|he-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 verb|dress-Part-Past-S adp|up cm|cm aux|be-Fin-Ind-Pres-S3~part|not pron|he-Prs-Nom-S3 cm|cm intj|uhhuh .
+%gra:	1|3|NSUBJ-PASS 2|3|AUX-PASS 3|0|ROOT 4|3|COMPOUND-PRT 5|8|PUNCT 6|8|COP 7|8|ADVMOD 8|3|PARATAXIS 9|10|PUNCT 10|8|DISCOURSE 11|3|PUNCT
+*INV:	and she's running .
+%mor:	cconj|and pron|she-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 verb|run-Part-Pres-S .
+%gra:	1|4|CC 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|4|PUNCT
+*CHI:	what he's doing [^ ns] ?
+%mor:	pron|what-Int-S1 pron|he-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 verb|do-Part-Pres-S ?
+%gra:	1|0|ROOT 2|4|NSUBJ 3|4|AUX 4|1|ACL-RELCL 5|1|PUNCT
+*INV:	he has switched the television off now .
+%mor:	pron|he-Prs-Nom-S3 aux|have-Fin-Ind-Pres-S3 verb|switch-Part-Past-S det|the-Def-Art noun|television-Acc adp|off adv|now .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|5|DET 5|3|OBJ 6|3|COMPOUND-PRT 7|3|ADVMOD 8|3|PUNCT
+*INV:	he's going out .
+%mor:	pron|he-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 verb|go-Part-Pres-S adp|out .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|3|ADVMOD 5|3|PUNCT
+*CHI:	what dat [: that] one doing ?
+%mor:	pron|what-Int-S1 det|that-Def-Dem-Sing noun|one verb|do-Ger-S ?
+%gra:	1|0|ROOT 2|3|DET 3|4|NSUBJ 4|1|ACL-RELCL 5|1|PUNCT
+*INV:	he's going in a lift .
+%mor:	pron|he-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 verb|go-Part-Pres-S adp|in det|a-Ind-Art noun|lift .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|6|CASE 5|6|DET 6|3|OBL 7|3|PUNCT
+*CHI:	what dat [: that] one doing ?
+%mor:	pron|what-Int-S1 det|that-Def-Dem-Sing noun|one verb|do-Ger-S ?
+%gra:	1|0|ROOT 2|3|DET 3|4|NSUBJ 4|1|ACL-RELCL 5|1|PUNCT
+*INV:	he's coming out off a lift .
+%mor:	pron|he-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 verb|come-Part-Pres-S adv|out adp|off det|a-Ind-Art noun|lift .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|3|ADVMOD 5|7|CASE 6|7|DET 7|3|OBL 8|3|PUNCT
+*CHI:	<what's> [/] what's these two doing ?
+%mor:	pron|what-Int-S1~aux|be-Fin-Ind-Pres-S3 det|this-Def-Dem-Plur num|two verb|do-Part-Pres-S ?
+%gra:	1|5|OBJ 2|5|AUX 3|4|DET 4|5|NSUBJ 5|0|ROOT 6|5|PUNCT
+*INV:	they're talking to each other .
+%mor:	pron|they-Prs-Nom-P3~aux|be-Fin-Ind-Pres-P3 verb|talk-Part-Pres-S adp|to det|each-Def-Rcp adj|other-S1 .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|5|CASE 5|3|OBL 6|5|FIXED 7|3|PUNCT
+*CHI:	&-um .
+*INV:	he's not very happy , is he ?
+%mor:	pron|he-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 part|not adv|very adj|happy-S1 cm|cm aux|be-Fin-Ind-Pres-S3 pron|he-Prs-Nom-S3 ?
+%gra:	1|5|NSUBJ 2|5|COP 3|5|ADVMOD 4|5|ADVMOD 5|0|ROOT 6|7|PUNCT 7|5|PARATAXIS 8|7|NSUBJ 9|5|PUNCT
+*CHI:	no .
+%mor:	intj|no .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	he can't mend his bicycle .
+%mor:	pron|he-Prs-Nom-S3 aux|can-Fin-S~part|not verb|mend-Inf-S pron|his-Prs-Gen-S3 noun|bicycle-Acc .
+%gra:	1|4|NSUBJ 2|4|AUX 3|4|ADVMOD 4|0|ROOT 5|6|NMOD-POSS 6|4|OBJ 7|4|PUNCT
+*CHI:	no .
+%mor:	intj|no .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	he's going down there xxx .
+%mor:	pron|he-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 verb|go-Part-Pres-S adp|down adv|there .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|3|COMPOUND-PRT 5|3|ADVMOD 6|3|PUNCT
+*INV:	right .
+%mor:	adj|right-S1 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	these are stairs .
+%mor:	pron|this-Dem-P1 aux|be-Fin-Ind-Pres-P3 noun|stair-Plur .
+%gra:	1|3|NSUBJ 2|3|COP 3|0|ROOT 4|3|PUNCT
+*INV:	right .
+%mor:	adj|right-S1 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	they're [?] xxx stairs [?] . [+ PI]
+%mor:	pron|they-Prs-Nom-P3~aux|be-Fin-Ind-Pres-P3 noun|stair-Plur .
+%gra:	1|3|NSUBJ 2|3|COP 3|0|ROOT 4|3|PUNCT
+*CHI:	xxx here .
+%mor:	adv|here .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	uhhuh .
+%mor:	intj|uhhuh .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	her is going up .
+%mor:	pron|her-Prs-Acc-S3 aux|be-Fin-Ind-Pres-S3 verb|go-Part-Pres-S adp|up .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|3|ADVMOD 5|3|PUNCT
+*INV:	uhhuh .
+%mor:	intj|uhhuh .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	this one is .
+%mor:	det|this-Def-Dem-Sing noun|one aux|be-Fin-Ind-Pres-S3 .
+%gra:	1|2|DET 2|3|NSUBJ 3|0|ROOT 4|3|PUNCT
+*INV:	it is , isn't it ?
+%mor:	pron|it-Prs-Nom-S3 aux|be-Fin-Ind-Pres-S3 cm|cm aux|be-Fin-Ind-Pres-S3~part|not pron|it-Prs-Nom-S3 ?
+%gra:	1|2|NSUBJ 2|4|REPARANDUM 3|2|PUNCT 4|0|ROOT 5|4|ADVMOD 6|4|NSUBJ 7|4|PUNCT
+*INV:	and now it's coming down again .
+%mor:	cconj|and adv|now pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 verb|come-Part-Pres-S adp|down adv|again .
+%gra:	1|5|CC 2|5|ADVMOD 3|5|NSUBJ 4|5|AUX 5|0|ROOT 6|5|ADVMOD 7|5|ADVMOD 8|5|PUNCT
+*CHI:	he wanna go up , don't she ?
+%mor:	pron|he-Prs-Nom-S3 aux|wanna-Fin-Ind-S3 verb|go-Inf-S adp|up cm|cm aux|do-Fin-Imp-S~part|not pron|she-Prs-Nom-S3 ?
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|3|COMPOUND-PRT 5|6|PUNCT 6|3|PARATAXIS 7|6|ADVMOD 8|6|NSUBJ 9|3|PUNCT
+*INV:	uhhuh , she wants to go up .
+%mor:	intj|uhhuh cm|cm pron|she-Prs-Nom-S3 verb|want-Fin-Ind-Pres-S3 part|to verb|go-Inf-S adp|up .
+%gra:	1|4|DISCOURSE 2|1|PUNCT 3|4|NSUBJ 4|0|ROOT 5|6|MARK 6|4|XCOMP 7|6|ADVMOD 8|4|PUNCT
+*CHI:	that .
+%mor:	pron|that-Dem .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	xxx .
+*INV:	pardon ?
+%mor:	noun|pardon ?
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	this bike xxx .
+%mor:	det|this-Def-Dem-Sing noun|bike .
+%gra:	1|2|DET 2|0|ROOT 3|2|PUNCT
+*INV:	uhhuh , there's his bike and he hasta pump it up .
+%mor:	intj|uhhuh cm|cm pron|there-Int-S1~verb|be-Fin-Ind-Pres-S3 pron|his-Prs-Gen-S3 noun|bike cconj|and pron|he-Prs-Nom-S3 aux|hast-Fin-S3 verb|pump-Fin-Ind-S pron|it-Prs-Acc-S3 adp|up .
+%gra:	1|4|DISCOURSE 2|1|PUNCT 3|4|EXPL 4|0|ROOT 5|6|NMOD-POSS 6|4|NSUBJ 7|10|CC 8|10|NSUBJ 9|10|AUX 10|4|CONJ 11|10|OBJ 12|10|COMPOUND-PRT 13|4|PUNCT
+*CHI:	xxx pump his seat up as well .
+%mor:	verb|pump-Fin-Imp-S pron|his-Prs-Gen-S3 noun|seat-Acc adp|up adv|as adv|well .
+%gra:	1|0|ROOT 2|3|NMOD-POSS 3|1|OBJ 4|1|COMPOUND-PRT 5|1|ADVMOD 6|5|FIXED 7|1|PUNCT
+*INV:	uhhuh .
+%mor:	intj|uhhuh .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	the baby in a [?] pra [/] pram is poor , look .
+%mor:	det|the-Def-Art noun|baby adp|in det|a-Ind-Art noun|pram aux|be-Fin-Ind-Pres-S3 adj|poor-S1 cm|cm verb|look-Fin-Imp-S .
+%gra:	1|2|DET 2|7|NSUBJ 3|5|CASE 4|5|DET 5|2|NMOD 6|7|COP 7|0|ROOT 8|9|PUNCT 9|7|PARATAXIS 10|7|PUNCT
+*INV:	uhhuh .
+%mor:	intj|uhhuh .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	anyway he go to hospital now .
+%mor:	adv|anyway pron|he-Prs-Nom-S3 verb|go-Fin-Ind-Pres-S adp|to noun|hospital adv|now .
+%gra:	1|3|ADVMOD 2|3|NSUBJ 3|0|ROOT 4|5|CASE 5|3|OBL 6|3|ADVMOD 7|3|PUNCT
+*INV:	he hasta go to hospital ?
+%mor:	pron|he-Prs-Nom-S3 x|hasta verb|go-Fin-S adp|to noun|hospital ?
+%gra:	1|3|NSUBJ 2|3|ADVMOD 3|0|ROOT 4|5|CASE 5|3|OBL 6|3|PUNCT
+*INV:	oh dear .
+%mor:	intj|oh adj|dear-S1 .
+%gra:	1|2|DISCOURSE 2|0|ROOT 3|2|PUNCT
+*INV:	have you ever been in hospital ?
+%mor:	aux|have-Fin-Ind-Pres-S2 pron|you-Prs-Nom-S2 adv|ever aux|be-Part-Past-S-Irr adp|in noun|hospital ?
+%gra:	1|6|AUX 2|6|NSUBJ 3|6|ADVMOD 4|6|COP 5|6|CASE 6|0|ROOT 7|6|PUNCT
+*CHI:	a long long time ago with Sally .
+%mor:	det|a-Ind-Art adj|long-S1 adj|long-S1 noun|time adv|ago adp|with propn|Sally .
+%gra:	1|4|DET 2|3|ADVMOD 3|4|AMOD 4|5|OBL-UNMARKED 5|0|ROOT 6|7|CASE 7|5|OBL 8|5|PUNCT
+*INV:	with Sally ?
+%mor:	adp|with propn|Sally ?
+%gra:	1|2|CASE 2|0|ROOT 3|2|PUNCT
+*INV:	did you bang your head or why did you hafta go to hospital ?
+%mor:	aux|do-Fin-Ind-Past-S2-Irr pron|you-Prs-Nom-S2 verb|bang-Inf-S pron|your-Prs-Gen-S2 noun|head-Acc cconj|or adv|why aux|do-Fin-Ind-Past-S2-Irr pron|you-Prs-Nom-S2 intj|hafta verb|go-Inf-S adp|to noun|hospital ?
+%gra:	1|3|AUX 2|3|NSUBJ 3|0|ROOT 4|5|NMOD-POSS 5|3|OBJ 6|11|CC 7|11|ADVMOD 8|11|AUX 9|11|NSUBJ 10|11|DISCOURSE 11|3|CONJ 12|13|CASE 13|11|OBL 14|3|PUNCT
+*CHI:	xxx like [/] like that .
+%mor:	adp|like pron|that-Dem .
+%gra:	1|2|CASE 2|0|ROOT 3|2|PUNCT
+*INV:	really ?
+%mor:	adv|really ?
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	on the chair ?
+%mor:	adp|on det|the-Def-Art noun|chair ?
+%gra:	1|3|CASE 2|3|DET 3|0|ROOT 4|3|PUNCT
+*CHI:	&=nods .
+*INV:	oh dear .
+%mor:	intj|oh adj|dear-S1 .
+%gra:	1|2|DISCOURSE 2|0|ROOT 3|2|PUNCT
+*INV:	did it hurt ?
+%mor:	aux|do-Fin-Ind-Past-S3-Irr pron|it-Prs-Acc-S3 verb|hurt-Inf-S ?
+%gra:	1|3|AUX 2|3|NSUBJ 3|0|ROOT 4|3|PUNCT
+*CHI:	&=nods .
+*INV:	yes , I can imagine .
+%mor:	intj|yes cm|cm pron|I-Prs-Nom-S1 aux|can-Fin-S verb|imagine-Inf-S .
+%gra:	1|5|DISCOURSE 2|1|PUNCT 3|5|NSUBJ 4|5|AUX 5|0|ROOT 6|5|PUNCT
+*CHI:	what that baby doing over there ?
+%mor:	pron|what-Int-S1 det|that-Def-Dem-Sing noun|baby verb|do-Ger-Pres-S adp|over adv|there ?
+%gra:	1|0|ROOT 2|3|DET 3|4|NSUBJ 4|1|ACL-RELCL 5|6|CASE 6|4|OBL 7|1|PUNCT
+*INV:	uhhuh .
+%mor:	intj|uhhuh .
+%gra:	1|0|ROOT 2|1|PUNCT
+*CHI:	<all o , all> [/] all over .
+%mor:	det|all-Def-Tot adv|over .
+%gra:	1|2|ADVMOD 2|0|ROOT 3|2|PUNCT
+*INV:	all over ?
+%mor:	det|all-Def-Tot adv|over ?
+%gra:	1|2|ADVMOD 2|0|ROOT 3|2|PUNCT
+*INV:	it hasta go to hospital , hasn't it ?
+%mor:	pron|it-Prs-Nom-S3 x|hasta verb|go-Fin-Imp-S adp|to noun|hospital cm|cm aux|have-Fin-Ind-Pres-S3~part|not pron|it-Prs-Nom-S3 ?
+%gra:	1|3|NSUBJ 2|3|ADVMOD 3|0|ROOT 4|5|CASE 5|3|OBL 6|7|PUNCT 7|3|PARATAXIS 8|7|ADVMOD 9|7|OBJ 10|3|PUNCT
+*CHI:	and the blue one here .
+%mor:	cconj|and det|the-Def-Art adj|blue-S1 noun|one adv|here .
+%gra:	1|4|CC 2|4|DET 3|4|AMOD 4|0|ROOT 5|4|ADVMOD 6|4|PUNCT
+*INV:	there's a blue one there , isn't it ?
+%mor:	pron|there-Int-S1~verb|be-Fin-Ind-Pres-S3 det|a-Ind-Art adj|blue-S1 noun|one adv|there cm|cm aux|be-Fin-Ind-Pres-S3~part|not pron|it-Prs-Nom-S3 ?
+%gra:	1|2|EXPL 2|0|ROOT 3|5|DET 4|5|AMOD 5|2|NSUBJ 6|2|ADVMOD 7|8|PUNCT 8|2|PARATAXIS 9|8|ADVMOD 10|8|NSUBJ 11|2|PUNCT
+*CHI:	<he's> [/] he's xxx .
+%mor:	pron|he-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|PUNCT
+*INV:	now she's ill in bed , isn't she ?
+%mor:	adv|now pron|she-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 adj|ill-S1 adp|in noun|bed cm|cm aux|be-Fin-Ind-Pres-S3~part|not pron|she-Prs-Nom-S3 ?
+%gra:	1|4|ADVMOD 2|4|NSUBJ 3|4|COP 4|0|ROOT 5|6|CASE 6|4|OBL 7|8|PUNCT 8|4|PARATAXIS 9|8|ADVMOD 10|8|NSUBJ 11|4|PUNCT
+*INV:	and the doctor's coming .
+%mor:	cconj|and det|the-Def-Art noun|doctor~aux|be-Fin-Ind-Pres-S3 verb|coming-Part-Pres-S .
+%gra:	1|5|CC 2|3|DET 3|5|NSUBJ 4|5|AUX 5|0|ROOT 6|5|PUNCT
+*CHI:	all spots , isn't he ?
+%mor:	det|all-Def-Tot noun|spot-Plur cm|cm aux|be-Fin-Ind-Pres-S3~part|not pron|he-Prs-Nom-S3 ?
+%gra:	1|2|DET 2|4|NSUBJ 3|2|PUNCT 4|6|COP 5|6|ADVMOD 6|0|ROOT 7|6|PUNCT
+*INV:	uhhuh , they're all spots .
+%mor:	intj|uhhuh cm|cm pron|they-Prs-Nom-P3~aux|be-Fin-Ind-Pres-P3 adv|all noun|spot-Plur .
+%gra:	1|6|DISCOURSE 2|1|PUNCT 3|6|NSUBJ 4|6|COP 5|6|ADVMOD 6|0|ROOT 7|6|PUNCT
+*INV:	that's right .
+%mor:	pron|that-Dem~aux|be-Fin-Ind-Pres-S3 adj|right-S1 .
+%gra:	1|3|NSUBJ 2|3|COP 3|0|ROOT 4|3|PUNCT
+*INV:	and that's all the pictures .
+%mor:	cconj|and pron|that-Dem~aux|be-Fin-Ind-Pres-S3 det|all-Def-Tot det|the-Def-Art noun|picture-Plur .
+%gra:	1|6|CC 2|6|NSUBJ 3|6|COP 4|6|DET-PREDET 5|6|DET 6|0|ROOT 7|6|PUNCT
+*CHI:	one here .
+%mor:	num|one adv|here .
+%gra:	1|0|ROOT 2|1|ADVMOD 3|1|PUNCT
+*CHI:	one on here .
+%mor:	num|one adp|on adv|here .
+%gra:	1|0|ROOT 2|3|CASE 3|1|NMOD 4|1|PUNCT
+*INV:	there's another one , isn't there ?
+%mor:	pron|there-Int-S1~verb|be-Fin-Ind-Pres-S3 det|another-Def-Ind noun|one cm|cm aux|be-Fin-Ind-Pres-S3~part|not adv|there ?
+%gra:	1|2|EXPL 2|0|ROOT 3|4|DET 4|2|NSUBJ 5|6|PUNCT 6|8|COP 7|6|ADVMOD 8|2|PARATAXIS 9|2|PUNCT
+*INV:	look , that's the baby in the pram .
+%mor:	verb|look-Fin-Imp-S cm|cm pron|that-Dem~aux|be-Fin-Ind-Pres-S3 det|the-Def-Art noun|baby adp|in det|the-Def-Art noun|pram .
+%gra:	1|0|ROOT 2|6|PUNCT 3|6|NSUBJ 4|6|COP 5|6|DET 6|1|PARATAXIS 7|9|CASE 8|9|DET 9|6|NMOD 10|1|PUNCT
+*CHI:	he's better now , isn't it ?
+%mor:	pron|he-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 adj|good-Cmp-S1 adv|now cm|cm aux|be-Fin-Ind-Pres-S3~part|not pron|it-Prs-Nom-S3 ?
+%gra:	1|3|NSUBJ 2|3|COP 3|0|ROOT 4|3|ADVMOD 5|6|PUNCT 6|3|PARATAXIS 7|6|ADVMOD 8|6|NSUBJ 9|3|PUNCT
+*INV:	where is the other one ?
+%mor:	adv|where aux|be-Fin-Ind-Pres-S3 det|the-Def-Art adj|other-S1 noun|one ?
+%gra:	1|0|ROOT 2|1|COP 3|5|DET 4|5|AMOD 5|1|NSUBJ 6|1|PUNCT
+*CHI:	is he .
+%mor:	aux|be-Fin-Ind-Pres-S3 pron|he-Prs-Nom-S3 .
+%gra:	1|0|ROOT 2|1|NSUBJ 3|1|PUNCT
+*INV:	I don't know .
+%mor:	pron|I-Prs-Nom-S1 aux|do-Fin-Ind-Pres-S1~part|not verb|know-Inf-S .
+%gra:	1|4|NSUBJ 2|4|AUX 3|4|ADVMOD 4|0|ROOT 5|4|PUNCT
+*INV:	here he is .
+%mor:	adv|here pron|he-Prs-Nom-S3 aux|be-Fin-Ind-Pres-S3 .
+%gra:	1|0|ROOT 2|1|NSUBJ 3|1|COP 4|1|PUNCT
+*CHI:	no , not that one .
+%mor:	intj|no cm|cm part|not det|that-Def-Dem-Sing num|one .
+%gra:	1|5|DISCOURSE 2|1|PUNCT 3|5|ADVMOD 4|5|DET 5|0|ROOT 6|5|PUNCT
+*INV:	no ?
+%mor:	intj|no ?
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	which other one ?
+%mor:	det|which-Def-Int adj|other-S1 noun|one ?
+%gra:	1|3|DET 2|3|AMOD 3|0|ROOT 4|3|PUNCT
+*CHI:	I want this one .
+%mor:	pron|I-Prs-Nom-S1 verb|want-Fin-Ind-Pres-S1 det|this-Def-Dem-Sing noun|one-Acc .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|4|DET 4|2|OBJ 5|2|PUNCT
+*CHI:	not the stripy one .
+%mor:	part|not det|the-Def-Art adj|stripy-S1 noun|one .
+%gra:	1|4|ADVMOD 2|4|DET 3|4|AMOD 4|0|ROOT 5|4|PUNCT
+*INV:	the stripy one .
+%mor:	det|the-Def-Art adj|stripy-S1 noun|one .
+%gra:	1|3|DET 2|3|AMOD 3|0|ROOT 4|3|PUNCT
+*CHI:	with &~th baby on it .
+%mor:	adp|with noun|baby adp|on pron|it-Prs-Acc-S3 .
+%gra:	1|4|MARK 2|4|NSUBJ 3|4|CASE 4|0|ROOT 5|4|PUNCT
+*INV:	with the baby on it ?
+%mor:	adp|with det|the-Def-Art noun|baby adp|on pron|it-Prs-Acc-S3 ?
+%gra:	1|5|MARK 2|3|DET 3|5|NSUBJ 4|5|CASE 5|0|ROOT 6|5|PUNCT
+*CHI:	xxx .
+*INV:	they're nice these pictures , aren't they ?
+%mor:	pron|they-Prs-Nom-P3~aux|be-Fin-Ind-Pres-P3 adj|nice-S1 det|this-Def-Dem-Plur noun|picture-Plur cm|cm aux|be-Fin-Ind-Pres-P3~part|not pron|they-Prs-Nom-P3 ?
+%gra:	1|3|NSUBJ 2|3|COP 3|0|ROOT 4|5|DET 5|3|OBL-UNMARKED 6|7|PUNCT 7|3|PARATAXIS 8|7|ADVMOD 9|7|NSUBJ 10|3|PUNCT
+*CHI:	do you show me another pictures ?
+%mor:	aux|do-Fin-Ind-Pres-S2 pron|you-Prs-Nom-S2 verb|show-Inf-S pron|I-Prs-Acc-S1 det|another-Def-Ind noun|picture-Plur-Acc ?
+%gra:	1|3|AUX 2|3|NSUBJ 3|0|ROOT 4|3|IOBJ 5|6|DET 6|3|OBJ 7|3|PUNCT
+*INV:	I haven't got any other pictures .
+%mor:	pron|I-Prs-Nom-S1 aux|have-Fin-Ind-Pres-S1~part|not verb|get-Part-Past-S-Irr det|any-Def-Ind adj|other-S1 noun|picture-Plur-Acc .
+%gra:	1|4|NSUBJ 2|4|AUX 3|4|ADVMOD 4|0|ROOT 5|7|DET 6|7|AMOD 7|4|OBJ 8|4|PUNCT
+*INV:	do you wanna go back to the other children and play ?
+%mor:	aux|do-Fin-Ind-Pres-S2 pron|you-Prs-Nom-S2 part|wana verb|go-Inf-S adv|back adp|to det|the-Def-Art adj|other-S1 noun|child-Plur cconj|and verb|play-Inf-S ?
+%gra:	1|4|AUX 2|4|NSUBJ 3|4|ADVMOD 4|0|ROOT 5|4|ADVMOD 6|9|CASE 7|9|DET 8|9|AMOD 9|4|OBL 10|11|CC 11|4|CONJ 12|4|PUNCT
+@End
