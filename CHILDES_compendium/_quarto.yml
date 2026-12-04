@@ -1,5 +1,0 @@
-project:
-  title: "CHILDES Group 7"
-  execute-dir: project
-  render:
-    - CHILDES_submission.qmd
