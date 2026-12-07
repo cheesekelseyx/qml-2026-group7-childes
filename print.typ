@@ -1,4 +1,6 @@
 #set page(numbering: "1", number-align: center)
+#show link: set text(fill: rgb("#0969da"))
+#show link.where(dest: "https://github.com/cheesekelseyx/qml-2026-group7-childes"): underline
 #show raw.where(block: true): set text(size: 8pt)
 #show raw.where(block: true): set block(breakable: true, fill: luma(247), inset: 7pt)
 #show raw.where(block: true): set par(justify: false, leading: 0.32em)
