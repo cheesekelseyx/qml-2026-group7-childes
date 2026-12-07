@@ -83,7 +83,7 @@ We fit a Bayesian lognormal regression with each child's MLUw as the response, a
 
 ## Open Research statement
 
-The source transcripts and corpus documentation are available from the [Fletcher Corpus in CHILDES](https://talkbank.org/childes/access/Eng-UK/Fletcher.html), with the persistent identifier <https://doi.org/10.21415/T51P55>. The materials for this analysis are supplied in `CHILDES_Group7_compendium.zip`. The project repository is [qml-2026-group7-childes](https://github.com/cheesekelseyx/qml-2026-group7-childes).
+The source transcripts and corpus documentation are available from the [Fletcher Corpus in CHILDES](https://talkbank.org/childes/access/Eng-UK/Fletcher.html), with the persistent identifier <https://doi.org/10.21415/T51P55>. The materials for this analysis are supplied in `CHILDES_Group7_compendium.zip`. The project repository is [qml-2026-group7-childes](https://github.com/cheesekelseyx/qml-2026-group7-childes). [Read the report online](https://cheesekelseyx.github.io/qml-2026-group7-childes/).
 
 The compendium contains the report source (`CHILDES_submission.qmd`), bibliography and styles, the 48 transcripts in `Fletcher/3/` and `Fletcher/5/`, and `fletcher_results/`. The results folder holds the child-level dataset, utterance cleaning table, fitted model and R session information. The report is available as `submission.pdf` and a self-contained `submission.html`.
 

@@ -6,11 +6,14 @@
 
 **Repository:** [cheesekelseyx/qml-2026-group7-childes](https://github.com/cheesekelseyx/qml-2026-group7-childes).
 
+**Online report:** [Read the report online](https://cheesekelseyx.github.io/qml-2026-group7-childes/).
+
 This project compares mean length of utterance in words (MLUw) between 24 three-year-olds and 24 five-year-olds in the Fletcher Corpus, accounting for sex with a Bayesian lognormal regression. The PDF and HTML are generated from `CHILDES_submission.qmd`. The HTML has expandable code blocks, and the PDF displays the code in full.
 
 ## Files
 
 - `submission.pdf` and `submission.html`: the report in two formats.
+- `index.html`: the same HTML report used as the GitHub Pages homepage.
 - `CHILDES_submission.qmd`: the report and executable R analysis.
 - `_quarto.yml`: project settings. The QMD header defines the output formats, with layout in `print.typ` and `report.css`.
 - `references.bib` and `apa.csl`: bibliography and citation style.
